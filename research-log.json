@@ -1,6 +1,6 @@
 {
  "about": "Memory for the daily opportunity researcher. Programs already on the tracker live in data.json; this file records everything else that was checked, so later runs don't repeat the work.",
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "rejected": [
   {
    "name": "Optimist International Oratorical Contest",
@@ -1611,6 +1611,496 @@
    "reason": "In-person regional tournament in Charlottesville, VA on Feb 27, 2027; registration deadline, cost and out-of-region eligibility not posted.",
    "recheck_after": "2026-12-28",
    "date": "2026-11-28"
+  },
+  {
+   "name": "Pathways to Quantum Global Industry Challenge (PQIC)",
+   "url": "https://www.pqic.org/pathways-challenge",
+   "reason": "2026 deadline passed (Aug 30, 2026); open to ages 13-18 worldwide, so recheck for the 2027 cycle.",
+   "recheck_after": "2027-05-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Lexington Informatics Tournament (LIT)",
+   "url": "https://lit.lhsmathcs.org/",
+   "reason": "2026 contest ran Jul 31-Aug 4, 2026; no 2027 date posted.",
+   "recheck_after": "2027-05-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "WAICY 2026 (World Artificial Intelligence Competition for Youth)",
+   "url": "https://www.waicy.org/waicy-2026/",
+   "reason": "Submission form closes Nov 29, 2026 at 5 pm ET, so it is effectively past; open worldwide to ages 6-18, so recheck for the next cycle.",
+   "recheck_after": "2027-08-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "International Quantum Olympiad (IQO)",
+   "url": "https://quantumolympiad.com/",
+   "reason": "Fee-driven: qualifying teams must pay USD 3,500 for the Grand Finale (Malaysia); registration closes Dec 5, 2026.",
+   "recheck_after": "2099-01-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Hack Club Stardance",
+   "url": "https://stardance.hackclub.com/",
+   "reason": "Free online summer build program (ages 13-18), but the 2026 run (Jun 1-Oct 31) is over; recheck for summer 2027.",
+   "recheck_after": "2027-05-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Stanford ProCo",
+   "url": "https://www.stanfordacm.org/proco",
+   "reason": "In-person contest for Bay Area high schoolers; 2027 date and registration not posted.",
+   "recheck_after": "2026-12-29",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "TeamsCode programming contests",
+   "url": "https://www.teamscode.org/contests/",
+   "reason": "No upcoming contest posted (last was Aug 23, 2026).",
+   "recheck_after": "2026-12-29",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Weber State AI Hackathon 2027",
+   "url": "https://hackathon.weber.edu/",
+   "reason": "Save-the-date only (Mar 20, 2027, Ogden UT); eligibility and registration not yet posted.",
+   "recheck_after": "2026-12-29",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "TJ Invitational Open in Informatics (TJIOI)",
+   "url": "https://activities.tjhsst.edu/tjioi/",
+   "reason": "Official page could not be loaded to verify dates or eligibility.",
+   "recheck_after": "2026-12-29",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "The Andover Computing Open (TACO)",
+   "url": "https://www.andovercomputingopen.org/",
+   "reason": "Official page blocked automated access, so dates and eligibility could not be verified.",
+   "recheck_after": "2026-12-29",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "MIT Blueprint (HackMIT high school hackathon)",
+   "url": "https://blueprint.hackmit.org/",
+   "reason": "Official page did not render content, so 2027 dates and eligibility could not be verified.",
+   "recheck_after": "2026-12-29",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Physics Unlimited Explorer Competition",
+   "url": "http://physicsu.org/explorer",
+   "reason": "Official page shows nothing after the 2023 edition; current cycle can't be verified",
+   "recheck_after": "2026-12-29",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Online Physics Olympiad (OPhO) 2027",
+   "url": "https://opho.physoly.org/",
+   "reason": "2027 dates not posted (2026 contest was Aug 21-23); can't verify current cycle",
+   "recheck_after": "2027-04-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Perimeter Institute ISSYP (International Summer School for Young Physicists)",
+   "url": "https://perimeterinstitute.ca/issyp",
+   "reason": "Official page wouldn't load (bot block); 2027 deadline and eligibility unverified",
+   "recheck_after": "2026-12-29",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Columbia Junior Science Journal 2026-27",
+   "url": "http://www.cjsj.org/guidelines",
+   "reason": "Deadline passed (Sep 30, 2026); recheck when the 2027-28 call opens",
+   "recheck_after": "2027-06-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "The Young Researcher (journal)",
+   "url": "http://www.theyoungresearcher.com/faq.html",
+   "reason": "Journal on hiatus and not reading submissions",
+   "recheck_after": "2027-11-29",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "GLOBE International Virtual Science Symposium",
+   "url": "https://www.globe.gov/news-events/meetings_symposia/virtual-conferences",
+   "reason": "GLOBE says no 2027 Virtual Science Symposium is planned",
+   "recheck_after": "2027-09-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Memorial Sloan Kettering (HOPP) Summer Student Program 2027",
+   "url": "https://www.mskcc.org/education-training/summer-student",
+   "reason": "Requires permanent residence in NY/NJ/CT within 25 miles of MSK's Manhattan campus and legal work authorization (deadline Feb 5, 2027)",
+   "recheck_after": "2099-01-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "UT Austin Summer High School Research Academy (FRI)",
+   "url": "https://fri.cns.utexas.edu/community-outreach/summer-high-school-research-academy",
+   "reason": "Texas residency listed as required/prioritized; no housing provided",
+   "recheck_after": "2099-01-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "National Youth Science Camp 2027",
+   "url": "https://www.nysacademy.org/programs/nyscamp/apply/",
+   "reason": "2027 information and eligibility not yet posted ('coming soon')",
+   "recheck_after": "2026-12-29",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "UChicago Research in the Biological Sciences (RIBS) 2027",
+   "url": "https://summer.uchicago.edu/courses/research-in-the-biological-sciences/",
+   "reason": "Deadline not posted (apps open early Dec 2026); $15,200 fee-driven program; international eligibility unstated",
+   "recheck_after": "2026-12-29",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Northwestern CIERA REACH 2027",
+   "url": "https://sites.northwestern.edu/cierahs/",
+   "reason": "Exact 2027 deadline not posted (apps expected Jan to early Mar 2027); eligibility unstated",
+   "recheck_after": "2026-12-29",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "ACS Project SEED",
+   "url": "https://www.acs.org/education/students/highschool/seed/apply.html",
+   "reason": "Official page wouldn't load; paid stipend program (H-4 can't take paid work)",
+   "recheck_after": "2026-12-29",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Physics Cup (TalTech)",
+   "url": "https://physicscup.ee/",
+   "reason": "Only 2026 edition info posted; 2027 dates and eligibility unverified",
+   "recheck_after": "2026-12-29",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Stanford Clinical Neuroscience Immersion Experience (CNI-X) 2027",
+   "url": "https://med.stanford.edu/psychiatry/special-initiatives/CNIX.html",
+   "reason": "Fee-driven program ($2,100 virtual / $3,850 in person; deadline Feb 1, 2027; some scholarships)",
+   "recheck_after": "2099-01-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "ASM Agar Art Contest",
+   "url": "https://asm.org/events/asm-agar-art-contest/contest-details",
+   "reason": "2026 contest closed (winners announced in December); next cycle opens in fall 2027",
+   "recheck_after": "2027-09-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "US Medicine & Disease Olympiad (USMDO)",
+   "url": "https://www.usmdo.org/",
+   "reason": "Only the 2026 cycle is posted (exam Aug 2, 2026); the 2027 dates and organizer details can't be verified",
+   "recheck_after": "2026-12-29",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "International Neuroscience Olympiad (INO) 2026-27",
+   "url": "https://www.ino-global.net/",
+   "reason": "Registration for 2026-27 is closed; youth-run organization",
+   "recheck_after": "2027-08-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Hippocrates Prize for Poetry and Medicine (Young Poets)",
+   "url": "https://www.hippocrates-poetry.org/enter-the-hippocrates-prize",
+   "reason": "No 2026 prize; no current cycle or 2027 dates posted",
+   "recheck_after": "2026-12-29",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "High School Health Research Forum challenges (HSHRC / CAAC)",
+   "url": "https://hshrf.org/hshrf-competitions",
+   "reason": "Not accepting submissions; the 2026 season is listed as forthcoming with no dates",
+   "recheck_after": "2026-12-29",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "VitaVentures digital health pitch competition",
+   "url": "https://vitaventures.org/",
+   "reason": "Student-run; applications 'opening soon' with no dates, rules or contact",
+   "recheck_after": "2026-12-29",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "NSPC Health Science Competition",
+   "url": "https://nspc.com/news/nspcs-health-science-competition-underway-for-long-island-high-schools/",
+   "reason": "Limited to Long Island, NY high schools",
+   "recheck_after": "2099-01-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Child Mind Institute Youth Mental Health Academy 2027-28",
+   "url": "https://childmind.org/youth-mental-health-academy/",
+   "reason": "Must live or attend school in California",
+   "recheck_after": "2099-01-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "UAMS Rural Pathways high school Community Health Worker training",
+   "url": "https://communityhealth.uams.edu/rural-pathways/",
+   "reason": "Rural pilot for Madison/Carroll County schools (Huntsville, Eureka Springs, Kingston); not Benton County",
+   "recheck_after": "2099-01-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "City of Hope Eugene and Ruth Roberts Summer Student Academy 2027",
+   "url": "https://robertsacademy.cityofhope.org/",
+   "reason": "Official pages would not load; an aggregator reports Feb 1, 2027 deadline and U.S. citizen/PR only",
+   "recheck_after": "2026-12-29",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "University of Kentucky MIMG High School Summer Fellowship",
+   "url": "https://medicine.uky.edu/departments/microbiology/high-school-summer-fellowship",
+   "reason": "Only the 2026 cycle is posted (closed Apr 5, 2026); in person in Lexington, KY, and the paid stipend conflicts with H-4",
+   "recheck_after": "2027-02-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "MDI Biological Laboratory high school programs",
+   "url": "https://mdibl.org/education/fellowships-training/undergraduate-and-high-school-programs/",
+   "reason": "No 2027 deadline posted; residents must be 18+ and commuters need their own housing in Maine",
+   "recheck_after": "2026-12-29",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Stanford Genomics Research Internship Program (GRIPS)",
+   "url": "https://med.stanford.edu/genetics/education/GRIPS.html",
+   "reason": "Local residents only (five Bay Area counties)",
+   "recheck_after": "2099-01-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Lasker Foundation Video/Essay Contest",
+   "url": "https://laskerfoundation.org/education/video-contest/",
+   "reason": "For medical, graduate and postdoctoral trainees only; not high school",
+   "recheck_after": "2099-01-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Yale Sherwin B. Nuland Summer Institute in Bioethics",
+   "url": "https://bioethics.yale.edu/programs/sherwin-b-nuland-summer-institute-bioethics",
+   "reason": "College and professional participants; no high school track or 2027 dates posted",
+   "recheck_after": "2099-01-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Carle Illinois Global Health Innovation Grand Challenge 2027",
+   "url": "https://medicine.illinois.edu/about/global-consortium/global-health-innovation-grand-challenge-2027",
+   "reason": "For university student teams",
+   "recheck_after": "2099-01-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Cleveland Clinic Lerner Discovery Accelerator Summer Internship",
+   "url": "https://www.lerner.ccf.org/education/undergraduate-high-school-programs/application/",
+   "reason": "Structured internship is for undergraduates only; high schoolers can only arrange independent research with a PI",
+   "recheck_after": "2099-01-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Harvard Student Agencies Case Competition (HSACC) 2026",
+   "url": "https://highschoolcasecomp.org/",
+   "reason": "Registration for the 2026 cycle closed Oct 17, 2026 and the competition ends Dec 6, 2026. Check the 2027 cycle (registration opened in August last time).",
+   "recheck_after": "2027-08-10",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Stevens Management Consulting Challenge",
+   "url": "https://www.stevens.edu/school-business/stevens-management-consulting-challenge",
+   "reason": "The 2026 registration deadline (Oct 30) has passed.",
+   "recheck_after": "2027-09-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Stevens Trading Day 2027",
+   "url": "https://www.stevens.edu/school-business-high-school-programs-trading-day",
+   "reason": "Sophomores and juniors can enter, but the official page would not load and the registration page lists no dates or deadline, so this could not be verified.",
+   "recheck_after": "2026-12-29",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "SIFMA Foundation Capitol Hill Challenge 2027",
+   "url": "https://resources.smgny.net/CHC/CHC%202027%20Rules-FINAL.pdf",
+   "reason": "Schools join by SIFMA Foundation invitation only, with priority for Title I schools. Students cannot apply.",
+   "recheck_after": "2027-09-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "University of Tulsa Investment Smackdown",
+   "url": "https://utulsa.edu/academics/business/opportunities/investment-competitions/",
+   "reason": "High school teams are eligible, but the 2027 date, deadline and fee are not posted and the registration page fails to load. Tulsa is near Bentonville, so it is worth rechecking.",
+   "recheck_after": "2026-12-29",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Kutztown National High School Sport Business Case Competition",
+   "url": "https://www.kutztown.edu/academics/colleges-and-departments/business/department-of-sport-management/ku-sport-business-institute/natl-high-school-sport-bus-case-competition.html",
+   "reason": "The page still shows only 2026 details (in person in Pennsylvania, $300 team fee). The 2027 cycle is not posted.",
+   "recheck_after": "2026-12-29",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Ivey High School Case Competitions 2027",
+   "url": "https://www.ivey.uwo.ca/high-school-case-competitions/",
+   "reason": "The events are in person in Canada only, applications are not open yet, and no deadline or rules for non-Canadian students are posted.",
+   "recheck_after": "2026-12-29",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Northwestern Economics Tournament (NET) 2027",
+   "url": "https://economics.northwestern.edu/undergraduate/student-orgs/net/",
+   "reason": "Registration for NET 2027 opens in January 2027, and no date, format or deadline is posted yet.",
+   "recheck_after": "2027-01-15",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Harvard Crimson Global Quiz Bowl (Economics & Business), run by AlgoEd",
+   "url": "https://www.algoed.co/thc/econ-bus",
+   "reason": "A commercial competition that charges $35-55 per student for each category entered.",
+   "recheck_after": "2099-01-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Global Youth Entrepreneurship Competition (GYEC) 2027",
+   "url": "https://www.gyezone.com/",
+   "reason": "The official site shows no readable 2027 dates, deadline, fees or eligibility, so this could not be verified.",
+   "recheck_after": "2026-12-29",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Junior Achievement Company of the Year / National JA Titan Challenge",
+   "url": "https://jausa.ja.org/events/opportunity/national-ja-titan-challenge",
+   "reason": "Only local JA Area staff can nominate teams, after the team completes a JA program. Students cannot apply directly.",
+   "recheck_after": "2027-08-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Knowledge Matters Virtual Business All-Access Scholarship Challenge",
+   "url": "https://www.knowledgematters.com/high-school/competitions/all-access/",
+   "reason": "Students can enter only if their school or district holds a paid Virtual Business All-Access license.",
+   "recheck_after": "2099-01-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "PersonalFinanceLab Financial Literacy Challenge",
+   "url": "https://www.personalfinancelab.com/financial-literacy-challenge/student/",
+   "reason": "Only the April 2026 dates are posted; 2027 is not yet announced. The prizes are small ($50 gift cards).",
+   "recheck_after": "2027-02-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Columbia University Freedom and Citizenship",
+   "url": "https://freedomandcitizenship.columbia.edu/eligibility",
+   "reason": "Students must live in New York City.",
+   "recheck_after": "2099-01-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Bridgewater College Future Scholars Institute (Knowledge for Freedom)",
+   "url": "https://www.bridgewater.edu/academics/future-scholars-institute/",
+   "reason": "Limited to students from specific Virginia/West Virginia counties within a 75-minute drive.",
+   "recheck_after": "2099-01-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Dickinson College Knowledge for Freedom seminar",
+   "url": "https://housedivided.dickinson.edu/sites/teagle/",
+   "reason": "Limited to students from south central Pennsylvania.",
+   "recheck_after": "2099-01-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Valdosta State Knowledge for Freedom",
+   "url": "https://www.valdosta.edu/knowledgeforfreedom/",
+   "reason": "Program ended (grant over); was limited to South Georgia Wiregrass counties.",
+   "recheck_after": "2099-01-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Stony Brook Academy of Civic Life",
+   "url": "https://www.stonybrook.edu/commcms/academyofciviclife/about_us/partnerships.php",
+   "reason": "Limited to students from Suffolk County, NY districts.",
+   "recheck_after": "2099-01-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Cornell Knowledge for Freedom summer course",
+   "url": "https://government.cornell.edu/news/new-summer-course-spark-civic-engagement-high-schoolers",
+   "reason": "Limited to Cornell Upward Bound and local Ithaca-region students.",
+   "recheck_after": "2099-01-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "UT Austin McCombs summer high school programs (MFEA, Subiendo, DYNAMC)",
+   "url": "https://www.mccombs.utexas.edu/undergraduate-programs/bba/academics/summer-high-school-programs/",
+   "reason": "Texas high school students only.",
+   "recheck_after": "2099-01-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "SUNY Oneonta Biological Field Station high school internship",
+   "url": "https://suny.oneonta.edu/biological-field-station/internships",
+   "reason": "New York State residents only.",
+   "recheck_after": "2099-01-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "UW Evans NextGen Summer Policy Academy",
+   "url": "https://evans.uw.edu/undergraduate-programs/public-service-leadership-pathways/summer-policy-academy/",
+   "reason": "College juniors only; also requires U.S. citizenship or permanent residency.",
+   "recheck_after": "2099-01-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Dartmouth Community High School Program",
+   "url": "https://admissions.dartmouth.edu/apply/counselors/community-high-school-program",
+   "reason": "Not summer; limited to high schools within 50 miles of Dartmouth.",
+   "recheck_after": "2099-01-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Howard University High School Summer Enrichment Pre-Business Program",
+   "url": "https://business.howard.edu/undergraduate/student-life/high-school-summer-enrichment-pre-business-program",
+   "reason": "Fee-driven ($2,000 tuition, limited waivers); 2027 dates not posted.",
+   "recheck_after": "2027-02-01",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Cornell Engineering CATALYST Academy",
+   "url": "https://research.engineering.cornell.edu/diversity/summer/high_school/catalyst/index.cfm",
+   "reason": "Official pages would not load; could not verify current cycle.",
+   "recheck_after": "2026-12-29",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "MSU FRIB Physics of Atomic Nuclei (PAN)",
+   "url": "https://frib.msu.edu/public/frib-outreach/pan",
+   "reason": "Could not open official page to verify (fetch blocked).",
+   "recheck_after": "2026-12-29",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "UIUC Grainger Young Scholars Summer STEMM Research Program",
+   "url": "https://wyse.grainger.illinois.edu/summer-programs/young-scholars-summer-research",
+   "reason": "Could not open official page to verify (fetch blocked).",
+   "recheck_after": "2026-12-29",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "NC State Engineering Place residential programs (rising 11th/12th)",
+   "url": "https://engr.ncsu.edu/theengineeringplace/summerprograms/hs-residential/",
+   "reason": "Could not open official page to verify (fetch blocked).",
+   "recheck_after": "2026-12-29",
+   "date": "2026-11-29"
   }
  ],
  "sources": [
@@ -3543,6 +4033,511 @@
    "url": "https://www.thomasedisonpitch.org/",
    "what": "Edison Pitch key dates/contact",
    "date": "2026-11-28"
+  },
+  {
+   "url": "https://joincpi.org/contests",
+   "what": "Competitive Programming Initiative list of partnered high school programming contests",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://highschoolopportunity.org/categories/competitions/stem",
+   "what": "HSO STEM competitions list (CS/cyber/AI/data subset)",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://learn.modernagecoders.com/us-coding-math-and-ai-competitions-calendar",
+   "what": "Aggregator calendar of US coding/AI competitions Dec 2026-Jun 2027",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://hackathons.hackclub.com/",
+   "what": "Hack Club directory of high school hackathons",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://nationalcyberleague.org/competition/faq",
+   "what": "NCL eligibility and fees (official)",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://nationalcyberleague.org/2ee78798f2f680258c31dbaed4771e4e",
+   "what": "NCL January 2026 newsletter with Spring 2026 dates",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://imlco.org/en/",
+   "what": "IMLC official page: rounds, eligibility, fees",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://calico.cs.berkeley.edu/faq/",
+   "what": "CALICO official FAQ: eligibility and format",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://uscc.cyberquests.org/",
+   "what": "USCC Cyber Quests Fall 2026 official page",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.sju.edu/departments/dss/analyticscompetition",
+   "what": "SJU high school analytics competition official page",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.coe.miami.edu/events/horizon-ai-hackathon/2027/",
+   "what": "Horizon AI Hackathon 2027 official page",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://k12.utdallas.edu/contest/",
+   "what": "UT Dallas Battle of the Brains contest page",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.arskillsusa.org/",
+   "what": "SkillsUSA Arkansas SLSC 2027 dates and contacts",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.skillsusa.org/wp-content/uploads/2023/07/Career-Cluster-Descriptions-and-SkillsUSA-Competitions_2022-2023.pdf",
+   "what": "SkillsUSA IT-cluster contest list",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://cyber.org/national-cyber-cup",
+   "what": "National Cyber Cup eligibility (U.S. citizens)",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.waicy.org/waicy-2026/",
+   "what": "WAICY 2026 deadline and eligibility",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.pqic.org/pathways-challenge",
+   "what": "Pathways to Quantum challenge official page",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://quantumolympiad.com/",
+   "what": "International Quantum Olympiad official page (fees)",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.cosmic.nyc/blog/best-summer-research-programs-for-high-school-students-in-2027",
+   "what": "Aggregator list of 39 summer research programs 2027 (used to find ASSIP, MSK, Duke STAR, CIERA REACH, UT HSRA)",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.learnstem.org/blog/summer-research-programs-for-high-schoolers",
+   "what": "Aggregator 2027 summer research list (found Univ. of Utah HS research internship)",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.stemforothers.org/blog/science-competitions-for-high-school-students",
+   "what": "Aggregator list of 25 science competitions 2026-27",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.futureforward.app/blog/science-fair-stem-compete-calendar-2027/",
+   "what": "Science fair / STEM competition calendar 2027",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.yriscience.com/blog/scholarships-for-high-school-research",
+   "what": "Research scholarship/award amounts and citizenship notes",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://science.gmu.edu/assip/faqs",
+   "what": "ASSIP FAQ: non-citizens may apply",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.summer.ucsb.edu/programs/research-mentorship-program/admissions",
+   "what": "UCSB RMP 2027 deadlines and eligibility",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://sip.ucsc.edu/files/2026/11/SIP-2027-Tuition-Fees.pdf",
+   "what": "UCSC SIP 2027 tuition and fees",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.price.utah.edu/k12/high-school-summer-research-internship",
+   "what": "Univ. of Utah HS research internship 2027 details",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.sigmaxi.org/meetings-events/student-research-showcase/competition-timeline",
+   "what": "Sigma Xi SRS timeline (2026)",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://emerginginvestigators.org/submissions/faq",
+   "what": "JEI fee and international policy",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://uwaterloo.ca/centre-advanced-science-education/science-contests/chemistry-high-school-exams",
+   "what": "Avogadro / Chem 13 News 2027 dates",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.theearthprize.org/rules",
+   "what": "Earth Prize rules: no geographic restrictions, free",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.arkansasenvirothon.net/registration",
+   "what": "Arkansas Envirothon 2027 registration",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://education.ucdavis.edu/ysp-application",
+   "what": "UC Davis YSP: permanent residency required",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://dcri.org/education/dukes-star-program/star-program-undergraduate-high-school-students",
+   "what": "Duke STAR: citizen/PR only, 18+",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://astronomycamp.org/apply/",
+   "what": "UArizona Astronomy Camp 2027 teen sessions",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.lumiere-education.com/post/10-medical-competitions-for-high-school-students",
+   "what": "Aggregator list of medical competitions (used for leads only)",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.lumiere-education.com/post/12-best-biology-competitions-for-high-school-students",
+   "what": "Aggregator list of biology competitions (leads only)",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://horizoninspires.com/blog/medical-research-opportunities-for-high-school-students/",
+   "what": "Aggregator table of 34 medical research programs with eligibility notes (leads only)",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://horizoninspires.com/blog/genetics-summer-programs-for-high-school-students/",
+   "what": "Aggregator list of genetics programs (leads only)",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://highschoolopportunity.org/categories/internships/medical",
+   "what": "HSO medical internships index (names only, no details)",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.alcsi.org/innovation-challenge",
+   "what": "Official ALCSI Lung Cancer Innovation Challenge 2027 page",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://med.stanford.edu/neurosurgery/education/JClub/HarrisInternship.html",
+   "what": "Official Stanford Harris Internship page",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://med.stanford.edu/content/dam/sm/neurosurgery/documents/neurosurgery_Harris_Student_Internship_Packet.pdf",
+   "what": "Stanford Harris intern packet (on-site logistics)",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.houstonmethodist.org/academic-institute/education/research/summer-internship-program/highschoolresearchinternship/",
+   "what": "Official Houston Methodist HS internship page",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://dcri.org/education/dukes-star-program/star-program-undergraduate-high-school-students",
+   "what": "Official Duke STAR page (citizen/PR rule)",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.nei.nih.gov/about/education-and-outreach/eye-future-teen-video-contest/eligibility-criteria-rules-and-requirements",
+   "what": "Official NEI contest eligibility rules",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://imholympiad.org/rules/",
+   "what": "Official IMHO 2027 rules",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.sigmaxi.org/meetings-events/student-research-showcase",
+   "what": "Official Sigma Xi showcase page (fees, eligibility)",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.sigmaxi.org/meetings-events/student-research-showcase/competition-timeline",
+   "what": "Sigma Xi 2026 timeline",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.mskcc.org/education-training/summer-student",
+   "what": "Official MSK summer student program page",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://med.stanford.edu/psychiatry/special-initiatives/CNIX.html",
+   "what": "Official CNI-X page",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://asm.org/events/asm-agar-art-contest/contest-details",
+   "what": "ASM Agar Art contest details",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.usmdo.org/",
+   "what": "USMDO site",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.ino-global.net/",
+   "what": "International Neuroscience Olympiad site",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.hippocrates-poetry.org/enter-the-hippocrates-prize",
+   "what": "Hippocrates Prize entry page",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://hshrf.org/hshrf-competitions",
+   "what": "HSHRF competitions page",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://childmind.org/youth-mental-health-academy/",
+   "what": "Child Mind YMHA page",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://communityhealth.uams.edu/rural-pathways/",
+   "what": "UAMS Rural Pathways page",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://talkbusiness.net/2026/11/high-school-students-train-as-community-health-workers",
+   "what": "News on Arkansas high school CHW training (Ignite pilot, Huntsville)",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://medicine.uky.edu/departments/microbiology/high-school-summer-fellowship",
+   "what": "UK MIMG high school fellowship page",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://mdibl.org/education/fellowships-training/high-school-summer-fellowship-faqs/",
+   "what": "MDIBL high school FAQ",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://med.stanford.edu/genetics/education/GRIPS.html",
+   "what": "Stanford GRIPS page",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://laskerfoundation.org/education/video-contest/",
+   "what": "Lasker video contest eligibility",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.lerner.ccf.org/education/undergraduate-high-school-programs/application/",
+   "what": "Cleveland Clinic Lerner application page",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://medicine.illinois.edu/about/global-consortium/global-health-innovation-grand-challenge-2027",
+   "what": "Carle Illinois Global Health Innovation Grand Challenge 2027",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.economicsarkansas.org/for_teachers/stock_market_game.html",
+   "what": "Arkansas Stock Market Game 2026-27 sessions, cost, prizes",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.knowledgematters.com/high-school/competitions/",
+   "what": "Knowledge Matters 2026-27 Virtual Business Challenge dates (DECA/FBLA/BPA/FCCLA and open challenges)",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.knowledgematters.com/high-school/competitions/all-access/",
+   "what": "VB All-Access Scholarship Challenge eligibility (requires school license)",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://rapunzl.com/blog/investing-competitions-high-school-2026-27",
+   "what": "Aggregator list of 12 investing competitions for 2026-27",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.internationalfinanceacademy.com/blog/free-competitions-for-high-school-students-2026-27",
+   "what": "Aggregator list of free business competitions for 2026-27",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://rapunzl.com/national-scholarship",
+   "what": "Rapunzl National Scholarship Competition dates and prizes",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://rapunzl.com/rules",
+   "what": "Rapunzl official rules (legal US resident requirement)",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.ithaca.edu/academics/school-business/high-school-investment-competition",
+   "what": "Ithaca College HS Investment Competition 2026-27 rules and dates",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://highschoolcasecomp.org/",
+   "what": "HSACC 2026 dates and fees",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.stevens.edu/school-business/school-of-business-contests-for-high-school-students",
+   "what": "Stevens high school contests index",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.stevens.edu/school-business/stevens-management-consulting-challenge",
+   "what": "Stevens Management Consulting Challenge dates and fee",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.stevens.edu/page-basic/high-school-entrepreneurship-and-artificial-intelligence-ai-video-pitch",
+   "what": "Stevens AI Video Pitch 2026-27 dates, eligibility and fee",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://resources.smgny.net/CHC/CHC%202027%20Rules-FINAL.pdf",
+   "what": "Capitol Hill Challenge 2027 rules (invitation only)",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://utulsa.edu/academics/business/opportunities/investment-competitions/",
+   "what": "University of Tulsa Investment Smackdown overview",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://jausa.ja.org/events/opportunity/national-ja-titan-challenge",
+   "what": "National JA Titan Challenge nomination process",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.clemson.edu/ethics/programs/highschoolcasecompetition/",
+   "what": "Clemson HS Ethics Case Competition 2027 dates and contact",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.clemson.edu/ethics/documents/hsecc26-information-packet.pdf",
+   "what": "Clemson 2026 info packet: fees, prizes, out-of-state teams",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://boundlearn.com/young-founders-lab/blog/13-case-competitions-for-high-school-students",
+   "what": "Aggregator list of high school case competitions",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.ivey.uwo.ca/high-school-case-competitions/",
+   "what": "Ivey HSCC 2027 locations and dates",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://economics.northwestern.edu/undergraduate/student-orgs/net/",
+   "what": "Northwestern Economics Tournament 2027 status",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.entrepreneursclub.org/",
+   "what": "ECVC 2027 deadline, eligibility and prizes",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.algoed.co/thc/econ-bus",
+   "what": "Harvard Crimson Global Quiz Bowl (Econ & Business) fees and dates",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.gyezone.com/",
+   "what": "GYEC 2027 site (no readable dates)",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.personalfinancelab.com/financial-literacy-challenge/student/",
+   "what": "PersonalFinanceLab FinLit Challenge (2026 dates only)",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.eduavenues.com/blog/best-free-summer-programs",
+   "what": "Aggregator of free summer programs (no new names)",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://orieladmissions.com/free-summer-programs-for-high-school-students/",
+   "what": "Aggregator; notes TASS paused for 2027",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://patagoniaeducation.com/free-summer-programs-high-school/",
+   "what": "Aggregator (no new names)",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://horizoninspires.com/blog/best-physics-summer-programs-for-high-school-students/",
+   "what": "Free physics programs list (FRIB PAN, UIUC Young Scholars, PGSS, Fermilab PRISM)",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://joinsucceed.com/guides/best-stem-summer-programs",
+   "what": "STEM summer list (no new names)",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://pioneeracademics.com/news/unc-summer-programs-guide/",
+   "what": "UNC programs guide (SELF, RMSA leads, unverified)",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://winshipcancer.emory.edu/education-and-training/undergraduate-and-pre-college-programs/summer-scholars.php",
+   "what": "Emory Winship SSRP official page",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://colfa.utsa.edu/interdisciplinary/knowledge-for-freedom/",
+   "what": "UTSA Knowledge for Freedom official page",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://www.mtech.edu/metallurgical-materials-engineering/summer-program/index.html",
+   "what": "Montana Tech MET summer program page",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://mtech.edu/news/2026/02/applications-open-for-montana-techs-free-metallurgical-and-materials-engineering-summer-program-for-high-school-students.html",
+   "what": "Montana Tech 2026 announcement (cost, deadline, contact)",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://uscga.edu/admissions/aim/",
+   "what": "Coast Guard AIM dates/cost",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://uscga.edu/admissions/aim/apply-to-aim/",
+   "what": "Coast Guard AIM eligibility (citizenship)",
+   "date": "2026-11-29"
   }
  ],
  "queries": [
@@ -6089,6 +7084,634 @@
   {
    "q": "Thomas Edison Pitch Contest 2027 guidebook eligibility deadline",
    "date": "2026-11-28"
+  },
+  {
+   "q": "Stanford ProCo programming competition high school 2027",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "NeurIPS 2026 high school projects track call for submissions",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Lexington Informatics Tournament LIT 2027 online competitive programming",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "quantum computing challenge high school students 2027 competition",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "CALICO informatics competition Berkeley high school spring 2027",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "TJIOI 2027 TJ Invitational Open in Informatics",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "TeamsCode spring 2027 contest middle high school programming",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Andover Computing Open TACO 2027 programming contest",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "HSCTF 2027 high school capture the flag",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "National Cyber League high school students spring 2027 season registration",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "high school AI hackathon spring 2027 university hosted students grades 9-12 register",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "IBM Quantum Challenge 2026 OR Quantum Coalition high school OR iQuHACK 2027",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "National Cyber League spring 2026 season registration closes individual game dates",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "high school data science competition 2027 deadline national prize students grades 9-12 dataset challenge",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "machine learning competition for high school students 2027 submission deadline cash prize open internationally",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Junior Science and Engineering cybersecurity high school competition 2027 Cyber Quest OR Cyber Challenge registration deadline",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Bebras OR Code Breaker OR MITRE high school cybersecurity competition 2027",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "International Olympiad in Artificial Intelligence alternative Junior AI olympiad 2027 online round registration",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "quantum competition OR challenge high school 2027 registration deadline QubitxQubit OR qBraid OR Quantum Olympiad",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Hack Club 2026 2027 program teens build ship prize high school hackathon",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "PClassic Philadelphia Classic OR Montgomery Blair programming contest 2027 high school",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "high school programming contest spring 2027 university Oklahoma OR Missouri OR Texas OR Tennessee",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "SkillsUSA Arkansas 2027 state leadership skills conference cyber security programming contest",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "high school app design challenge 2027 submit mobile app students national award deadline",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "NSA OR National Cryptologic high school codebreaking challenge 2027 OR Cipher competition high school 2027",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "SkillsUSA championships Cyber Security Computer Programming high school contest description",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "CYBER.ORG National Cyber Cup 2027 high school registration",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Saint Joseph's University High School Analytics and Data Visualization Competition 2027",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "WAICY 2027 World Artificial Intelligence Competition for Youth registration deadline",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "HackMIT Blueprint 2027 high school hackathon applications",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Perimeter Institute ISSYP 2027 International Summer School for Young Physicists application",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Physics Unlimited Explorer Competition 2027 University of Chicago high school",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Journal of Emerging Investigators high school submission guidelines eligibility",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Arkansas Envirothon 2027 high school team competition",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "\"ISSYP\" 2026 OR 2027 Perimeter deadline grade 11 international students apply",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "National High School Journal of Science submission free peer review high school students",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "UCSB Research Mentorship Program 2027 application deadline international students",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Online Physics Olympiad OPhO 2027 open contest registration",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "nhsjs.com submission guidelines fee high school authors",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "UChicago Research in the Biological Sciences RIBS 2027 high school application deadline",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "ACS Project SEED 2027 high school student application eligibility",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Sigma Xi Student Research Showcase 2027 high school division deadline",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "GLOBE International Virtual Science Symposium 2027 high school research report deadline",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "University of Waterloo Avogadro chemistry exam 2027 date students outside Canada",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "The Earth Prize 2027 registration deadline ages 13-19 environmental sustainability competition",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Columbia Junior Science Journal 2027 submission deadline high school research",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Princeton University Physics Competition PUPC 2026 online part dates registration",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "free residential summer research program rising seniors 2027 physics OR chemistry OR materials science university faculty mentor application January",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Rose-Hulman OR Missouri S&T OR Oklahoma State high school summer research apprenticeship 2027",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Young Scientists Journal submit high school research 2026 2027",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "National Youth Science Camp 2027 delegate application Arkansas",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "UC Davis Young Scholars Program 2027 application deadline eligibility",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "UC Santa Cruz Science Internship Program SIP 2027 application deadline",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Institute for Student Astronomical Research astronomy research seminar high school double star published 2027",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "\"The Young Researcher\" journal high school submission deadline free",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "high school astronomy research summer program 2027 application deadline telescope observing students grades 10-12",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "chemistry summer research program for high school students 2027 university lab application deadline",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Sigma Xi Student Research Showcase awards high school prize amount",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "George Mason ASSIP Aspiring Scientists Summer Internship Program 2027 eligibility deadline",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Memorial Sloan Kettering Summer Student Program 2027 high school eligibility",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Northwestern CIERA REACH astronomy high school summer 2027",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Duke Clinical Research Institute STAR program high school 2027 application",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "high school student research paper competition 2027 physics chemistry biology submission deadline cash prize free entry",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Society for Science science fair deadlines 2026-27 calendar national competitions list research high school spring 2027",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Oklahoma OR Missouri OR Kansas university summer research program for high school juniors 2027 lab mentorship apply",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Texas A&M OR UT Southwestern OR Rice University summer high school research internship 2027 out-of-state students welcome",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "USIYPT 2027 U.S. Invitational Young Physicists Tournament problems teams",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "University of Arizona Astronomy Camp 2027 teen session application high school",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "University of Utah high school summer research internship engineering 2027 rising seniors",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "2027 high school research symposium abstract submission open to students nationwide virtual poster presentation STEM",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Memorial Sloan Kettering HOPP Summer Student Program high school 2027 application",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "City of Hope Eugene and Ruth Roberts Summer Student Academy 2027 high school eligibility",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "bioethics essay contest high school students 2027 prize deadline university center for bioethics",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Stanford Clinical Neuroscience Immersion Experience CNI-X 2027 application deadline",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "ASM Agar Art contest 2026 high school category deadline",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "health science olympiad OR medical olympiad for high school students 2027 USA registration",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "global health case competition for high school students 2027 university hosted",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Mayo Clinic high school summer research program 2027 eligibility",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Yale Sherwin Nuland Summer Institute in Bioethics high school students 2027",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "free virtual medical school pipeline program high school juniors 2027 apply international students eligible",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Arkansas Colleges of Health Education high school summer camp 2027 Fort Smith medical",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "neuroscience summer program high school students free 2027 rising seniors application January",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "genetics OR genomics summer program high school students 2027 free stipend application deadline national",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Hippocrates Young Poets Prize for Poetry and Medicine 2027 deadline",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "health policy case competition high school students 2027 national virtual team",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "high school bioethics symposium Kent Place Ethics Institute 2027",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Engineering World Health high school design competition 2027",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "National Eye Institute Eye on the Future teen video contest 2027",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Vision Global Health community pitch competition high school Harvard 2027",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "NSPC Health Science Competition CSTL 2027 high school",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "high school public health essay contest 2027 grades 9-12 cash prize",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "synthetic biology OR biotechnology competition high school 2027 international students team registration deadline",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Lasker Foundation video contest 2026 2027 eligibility high school",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Medic Mentor essay competition 2027 international students",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "MDI Biological Laboratory OR Marine Biological Laboratory high school summer program 2027 application",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Kansas City University Joplin campus high school students summer program health careers 2027",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Sigma Xi Student Research Showcase 2027 high school division deadline",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Oklahoma State University Center for Health Sciences Tulsa high school summer academy 2027 out-of-state",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "pathwaystoscience high school summer biomedical research program 2027 open nationwide housing provided",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "high school summer research Tennessee Memphis Nashville biomedical program 2027 juniors stipend residential",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Stanford Harris Neuroscience Internship high school neurosurgery application",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Houston Methodist Summer High School Research Internship 2027 application",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "University of Kentucky College of Medicine Summer Research Training Fellowship high school students 2027",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Duke Clinical Research Institute STAR summer training academic research high school 2027",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "neuroscience OR anatomy OR physiology olympiad high school online exam 2027 free open to all US students",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "iGEM 2027 competition high school team registration deadline fee",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "medical humanities OR narrative medicine writing contest high school students 2027",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Cleveland Clinic Lerner Research Institute high school summer internship 2027 deadline",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "healthcare innovation challenge for high school students 2027 submit idea prize university",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "mental health youth competition 2027 high school students national awards apply deadline",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Washington Regional Medical Center Fayetteville teen volunteer program ages 16",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Northwest Health Bentonville Springdale junior volunteer program high school students",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "International Youth Neuroscience Association competition OR olympiad 2027 high school",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "UAMS Institute for Community Health Innovation high school community health worker summer training 2027",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "H&R Block Budget Challenge 2026-2027 high school scholarship eligibility",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Knowledge Matters Virtual Business Challenge 2026-27 high school dates",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Economics Arkansas Stock Market Game 2026 fall session high school",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "\"Virtual Business All-Access Scholarship Challenge\" Knowledge Matters spring 2027",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "high school entrepreneurship competition 2027 national finals scholarship prize application open juniors",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "high school investment challenge 2027 university finance club national portfolio competition",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Stevens Institute \"Trading Day\" high school 2027 registration",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Harvard Student Agencies case competition high school 2027",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Stevens \"Management Consulting Challenge\" high school 2027",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Stevens \"Video Pitch Competition\" high school business artificial intelligence 2027 deadline",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Capitol Hill Challenge SIFMA Foundation 2027 high school eligibility",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "University of Tulsa high school investment competition 2027 registration",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "University of Tulsa \"Investment Smackdown\" 2026 OR 2027 high school date",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Junior Achievement national student competition 2027 high school \"Company of the Year\" OR \"JA Titan\" OR \"innovation challenge\"",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "personal finance competition high school 2027 scholarship national financial literacy contest deadline",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "high school business plan competition 2027 university college of business Missouri OR Oklahoma OR Texas OR Kansas students",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Federal Reserve Bank high school student competition 2027 -\"Fed Challenge\" essay video economics contest",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "\"high school\" \"case competition\" 2027 business virtual registration deadline January OR February 2027",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "\"PersonalFinanceLab\" financial literacy challenge 2027 high school",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Kutztown National High School Sport Business Case Competition 2027",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Clemson high school ethics case competition FAQ eligibility out-of-state teams information packet",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Ivey Business School high school case competition 2027 application",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "economics bowl OR economics tournament high school 2027 university undergraduate economics association online registration",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "youth startup pitch competition 2027 high school founders cash prize apply by January 2027 national U.S.",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Global Youth Entrepreneurship Challenge GYEC 2027 high school deadline",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Northwest Arkansas OR Arkansas high school students \"pitch\" OR \"business plan\" competition 2027 Walton College OR Brewer Family Entrepreneurship Hub youth",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "list of tuition-free summer programs for high school juniors 2027 university residential no cost",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Columbia University Freedom and Citizenship summer program 2027 application rising seniors",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "free philosophy summer institute high school students 2027 university apply",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "George Mason ASSIP Aspiring Scientists Summer Internship 2027 application high school",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Knowledge for Freedom summer seminar Teagle Foundation list of college programs high school rising seniors 2027",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "\"no cost to participants\" summer program \"rising seniors\" university 2027 engineering OR science OR humanities national application",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "site:edu \"summer\" \"high school\" \"free of charge\" residential program \"juniors\" 2027 application deadline engineering",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "site:edu summer institute high school juniors \"all expenses\" OR \"fully funded\" public policy OR government OR democracy 2027",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "site:edu free summer research program high school students \"international students\" eligible 2027 apply",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Montana Tech metallurgical materials engineering summer camp high school metcamp",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "university engineering summer program high school \"out-of-state\" students \"free\" housing meals provided rising seniors apply February 2027",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Coast Guard Academy Introduction Mission AIM 2027 application deadline eligibility citizenship",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "US Merchant Marine Academy Summer Seminar 2027 application high school juniors",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "\"summer\" program high school students 2027 \"no tuition\" university neuroscience OR bioengineering OR physics residential selective juniors national",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "free summer computer science program rising seniors 2027 university \"Google\" OR \"funded\" residential underrepresented OR first-generation apply",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "Cornell Engineering Catalyst Academy 2027 rising seniors application",
+   "date": "2026-11-29"
+  },
+  {
+   "q": "SUNY Oneonta Biological Field Station high school summer internship 2027",
+   "date": "2026-11-29"
   }
  ]
 }
