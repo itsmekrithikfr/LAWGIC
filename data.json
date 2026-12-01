@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "items": [
   {
    "id": "samsung",
@@ -228,7 +228,7 @@
    "act": "Register on Dec 1 if you want it (first come, 20 per track); email engrcamp@uark.edu if you want to confirm there is no citizenship requirement.",
    "url": "https://engineering.uark.edu/summer-camps/engineering-summer-academy.php",
    "added": "2026-11-25",
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "contact": "engrcamp@uark.edu",
    "question": "I'm a junior at Bentonville public schools on an H-4 dependent visa; is there any citizenship or residency requirement to attend the Engineering Summer Academy?",
    "contact_checked": "2026-11-27"
@@ -253,7 +253,7 @@
    "act": "Email PI Tahir Khan (TM-Khan@wiu.edu) to ask about eligibility for an out-of-state H-4 student, complete the one-sitting application by Dec 1, and have a recommender submit the form by Dec 15.",
    "url": "https://www.wiu.edu/news/newsrelease.php?release_id=21522",
    "added": "2026-11-26",
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "contact": "TM-Khan@wiu.edu",
    "question": "I'm an incoming 12th grader from Arkansas on an H-4 dependent visa; am I eligible for the WIU GenCyber camp as an out-of-state, non-citizen student?",
    "contact_checked": "2026-11-27"
@@ -279,7 +279,7 @@
    "act": "Use the 'find a sponsor' link on the FRA East Coast Region page right away, or skip this year.",
    "url": "https://fra-ecregion.org/americanism-essay-contest",
    "added": "2026-11-27",
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "contact_url": "https://fra-ecregion.org/americanism-essay-contest",
    "question": "Can an 11th grader in Bentonville, Arkansas who is on an H-4 visa (not a citizen or green card holder) still enter by Dec 1, and which branch or Member-at-Large can sponsor him?",
    "contact_checked": "2026-11-27",
@@ -309,7 +309,33 @@
    "question": "Could you confirm whether a two-person team from an Arkansas public high school with no existing moot court program (or an independent team) may register for a 2027 virtual regional, and whether there are any citizenship or residency requirements for competitors?",
    "contact_checked": "2026-11-28",
    "added": "2026-11-28",
-   "checked": "2026-11-30"
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "nscda-cec-2027",
+   "name": "NSCDA Congressional Seminar Essay Contest 2026-27",
+   "org": "National Society of the Colonial Dames of America / Workshops Foundation",
+   "fields": [
+    "writing",
+    "policy"
+   ],
+   "kind": "Essay contest (prize: DC seminar)",
+   "deadline": "2026-12-01",
+   "dlabel": "Dec 1, 2026 (TODAY)",
+   "status": "ask",
+   "tier": "C",
+   "prestige": 4,
+   "diff": "Moderate · selected by state societies",
+   "hours": "4–6 h",
+   "cost": "Free · full tuition plus travel support to the June 21–26, 2027 Congressional Seminar in DC",
+   "note": "Grades 9–12 write a 750-word essay on how the Founders handled consent of the governed through representation in the Constitution, and what should change today. Winners get a funded week in Washington with a Mock Congress. The official PDFs state no citizenship rule, and the deadline is today.",
+   "act": "If you can, write the 750-word essay today and submit it through the NSCDA online Dropbox, and email CEC@nscda.org to confirm eligibility.",
+   "url": "https://nscda.org/wp-content/uploads/2026/08/Letter-to-Teachers-2027.pdf",
+   "contact": "CEC@nscda.org",
+   "question": "Is a high school junior who attends a public school in Arkansas on an H-4 dependent visa (not a citizen or permanent resident) eligible for the Congressional Seminar Essay Contest and the seminar scholarship?",
+   "contact_checked": "2026-12-01",
+   "added": "2026-12-01",
+   "checked": "2026-12-01"
   },
   {
    "id": "nasc-scholarship",
@@ -331,7 +357,7 @@
    "act": "Apply only if you're a current student council officer and the council is NASC-affiliated. If so, have the adviser verify your account and submit by Dec 2.",
    "url": "http://nasc.principals.org/scholarship/",
    "added": "2026-11-30",
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "contact_url": "https://nasc.principals.org/contact/",
    "question": "Is a student council officer on an H-4 dependent visa (not a U.S. citizen or permanent resident) attending a U.S. public high school eligible for the NASC Scholarship?",
    "contact_checked": "2026-11-30"
@@ -368,7 +394,7 @@
    ],
    "kind": "competition",
    "deadline": "2026-12-05",
-   "dlabel": "Dec 5, 2026 (entries due Saturday before the Dec 11-13 tournament; final contest in May)",
+   "dlabel": "Dec 5, 2026 (entries due Saturday before the Dec 11-13 tournament; judge must be entered by the Monday before)",
    "status": "ok",
    "tier": "C",
    "prestige": 2,
@@ -379,7 +405,7 @@
    "act": "Form a 4-8 person team with an adult judge and submit the registration form by Dec 5, 2026, or aim for the spring/May contest.",
    "url": "https://www.internationalmocktrial.com/compete",
    "added": "2026-11-28",
-   "checked": "2026-11-30"
+   "checked": "2026-12-01"
   },
   {
    "id": "schol",
@@ -398,12 +424,12 @@
    "diff": "Gold Key ~top 5–7%, National Medal ~1%",
    "hours": "5–15 h",
    "cost": "$15 per entry, $40 portfolio (waivers)",
-   "note": "The Critical Essay and Journalism categories suit policy writing, and you can enter work you've already written. Open to anyone who attends school and lives in the U.S. Regional results come out Jan 27 and national results Mar 31.",
+   "note": "The Critical Essay and Journalism categories suit policy writing, and you can enter work you've already written. Open to students in grades 7-12, age 13 and up, who reside in the U.S., U.S. territories or military bases, or Canada (excluding Quebec); no citizenship rule. Regional results come out Jan 27 and national results Mar 31.",
    "act": "Submit by Dec 6, 2026, 10:59 PM CST through the Heartland Writing Region (AR001W), which Crystal Bridges Museum runs for Arkansas. Pick Critical Essay or Journalism and enter work you've already written.",
    "url": "https://www.artandwriting.org/awards/how-to-enter/calendar/",
    "added": "2026-11-23",
    "seed": true,
-   "checked": "2026-11-30"
+   "checked": "2026-12-01"
   },
   {
    "id": "arc-rocketry-27",
@@ -425,7 +451,7 @@
    "act": "Find at least two teammates and a school or club sponsor this week, then register the team and pay the $195 fee at apply.rocketrychallenge.org before Dec 6.",
    "url": "https://www.rocketrychallenge.org/how-to-compete/",
    "added": "2026-11-25",
-   "checked": "2026-11-30"
+   "checked": "2026-12-01"
   },
   {
    "id": "nasa-dwu-hs-27",
@@ -447,7 +473,7 @@
    "act": "Ask a teacher to act as team sponsor and register the team on the NASA challenge page by Dec 8. Have each member create a NASA Gateway account and get a signed parent permission form.",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/2026-2027-dwu-high-school-engineering-challenge/",
    "added": "2026-11-25",
-   "checked": "2026-11-30"
+   "checked": "2026-12-01"
   },
   {
    "id": "nassp-student-service-grant",
@@ -469,7 +495,7 @@
    "act": "Confirm membership in NHS or an NASC-affiliated student council, create an account, get verified by the adviser, and submit the proposal by Dec 8, 2026.",
    "url": "https://nasc.principals.org/leadership-development/nassp-student-service-grants/",
    "added": "2026-11-27",
-   "checked": "2026-11-30"
+   "checked": "2026-12-01"
   },
   {
    "id": "leda",
@@ -494,6 +520,28 @@
    "seed": true
   },
   {
+   "id": "georgetown-tourn-series-27",
+   "name": "Georgetown Invitational Tournament Series & National Championship",
+   "org": "Georgetown University Debate",
+   "fields": [
+    "policy"
+   ],
+   "kind": "Online debate league / championship",
+   "deadline": "2026-12-09",
+   "dlabel": "Dec 9, 2026, 12:00 AM (PF entry deadline on Tabroom); online qualifier Dec 11-12, 2026 (elims Dec 13 if needed); championship May 2027",
+   "status": "ok",
+   "tier": "C",
+   "prestige": 3,
+   "diff": "Medium",
+   "hours": "Weekend online tournaments",
+   "cost": "$100 per school + $140 per PF team ($100 per LD debater); hired judge $250 per team needing coverage",
+   "note": "A series of online qualifying tournaments with Public Forum (Varsity/JV/Novice), LD, Congress and public speaking. Points from the best three of five qualifiers earn a spot at the championship, whose final rounds are held in person on Capitol Hill (brochure says May 22-24; Tabroom lists the Live Championships as May 28-30, so confirm). The December qualifier (Dec 11-12, 2026) is online on NSDA Campus. The brochure says the series is open to everyone, including international participants.",
+   "act": "Enter a PF team with a partner on Tabroom (GTS #2 December) before the Dec 9, 2026 PF entry deadline, or target the Jan 29-31, 2027 qualifier.",
+   "url": "https://debate.georgetown.edu/georgetown-tournament-series-and-national-championship/",
+   "added": "2026-11-28",
+   "checked": "2026-12-01"
+  },
+  {
    "id": "kemper-hr-essay",
    "name": "Kemper Human Rights Essay Contest 2026",
    "org": "Kemper Human Rights Education Foundation",
@@ -514,7 +562,7 @@
    "act": "Start now because it is due Dec 10. Get a teacher to sign the cover-page statement, then email the Word file to kemperhumanrights@gmail.com.",
    "url": "https://khref.org/2026-winning-essays/",
    "added": "2026-11-28",
-   "checked": "2026-11-30"
+   "checked": "2026-12-01"
   },
   {
    "id": "rsi",
@@ -541,7 +589,7 @@
    "contact_url": "https://www.cee.org/form/contact-rsi",
    "question": "RSI's application has one pool for U.S. citizens and permanent residents and another for international students sponsored by their home country. Since I attend a U.S. school but am neither, which application should I use?",
    "contact_checked": "2026-11-26",
-   "checked": "2026-11-30"
+   "checked": "2026-12-01"
   },
   {
    "id": "usaco",
@@ -560,34 +608,34 @@
    "diff": "Gold is hard; Platinum or camp is elite",
    "hours": "Ongoing practice",
    "cost": "Free",
-   "note": "Four online contests move you up from Bronze to Platinum, ending with the US Open in March or April. The 2026–27 schedule isn't posted on usaco.org yet (as of Nov 30; usaco.org still shows the 2025-26 schedule); last season's first contest was Jan 9–12. Reaching Platinum is a strong signal for computer science.",
+   "note": "Four online contests move you up from Bronze to Platinum, ending with the US Open in March or April. The 2026–27 schedule isn't posted on usaco.org yet (as of Dec 1, 2026; usaco.org still shows the 2025-26 schedule); last season's first contest was Jan 9–12. Contests are open to all; to be a finalist you must be a US citizen or a resident of the USA during the first half of the school year. Reaching Platinum is a strong signal for computer science.",
    "act": "Next step: create an account at usaco.org and check its schedule page for the first 2026–27 contest window.",
    "url": "https://usaco.org/",
    "added": "2026-11-23",
    "seed": true,
-   "checked": "2026-11-30"
+   "checked": "2026-12-01"
   },
   {
-   "id": "georgetown-tourn-series-27",
-   "name": "Georgetown Invitational Tournament Series & National Championship",
-   "org": "Georgetown University Debate",
+   "id": "mathleague-org-online-qualifiers-2027",
+   "name": "mathleague.org Online Qualifiers → US National Championship 2027",
+   "org": "mathleague.org",
    "fields": [
-    "policy"
+    "math"
    ],
-   "kind": "Online debate league / championship",
-   "deadline": "2026-12-11",
-   "dlabel": "Next online qualifier Dec 11-13, 2026 (Tabroom entry for it not yet posted as of Nov 30; confirm); championship May 22-24, 2027",
+   "kind": "competition",
+   "deadline": "2026-12-12",
+   "dlabel": "Next open online qualifier Dec 12, 2026; more Jan–Apr 2027 (confirm sign-up cutoff)",
    "status": "ok",
    "tier": "C",
    "prestige": 3,
-   "diff": "Medium",
-   "hours": "Weekend online tournaments",
-   "cost": "Registration fees (amount not listed)",
-   "note": "A series of online qualifying tournaments with Public Forum (Varsity/JV/Novice), LD, Congress and World Schools. Points from the best three of five qualifiers earn a spot at the championship, whose final rounds are held in person on Capitol Hill. The brochure says the series is open to everyone, including international participants.",
-   "act": "Register on Tabroom for the Dec 11-13, 2026 or Jan 29-31, 2027 online qualifier, with a PF partner.",
-   "url": "https://debate.georgetown.edu/georgetown-tournament-series-and-national-championship/",
-   "added": "2026-11-28",
-   "checked": "2026-11-30"
+   "diff": "Medium · top 10 in the US per grade invited to Nationals",
+   "hours": "2–6 h per contest",
+   "cost": "US$30 or less per qualifier",
+   "note": "These are paid online qualifying contests (A0/B0/C2/D0 rounds from Dec 2026 to Apr 2027). Students from states with no state-specific contest, including Arkansas, sign up for the 'XX' versions, which are open to any state or country. The top 10 per grade in the US are invited to the National Championship in St. Louis on May 22, 2027.",
+   "act": "Sign up for an 'XX' online qualifier on mathleague.org's high school events page (for example Jan 23 or Mar 20, 2027).",
+   "url": "https://www.mathleague.org/hsevents.php",
+   "added": "2026-12-01",
+   "checked": "2026-12-01"
   },
   {
    "id": "imlc-2027",
@@ -610,7 +658,7 @@
    "act": "Register at imlco.org and submit Qualification Round solutions before Dec 13, 2026, 23:59 UTC.",
    "url": "https://imlco.org/en/",
    "added": "2026-11-29",
-   "checked": "2026-11-30"
+   "checked": "2026-12-01"
   },
   {
    "id": "grodd",
@@ -632,7 +680,7 @@
    "act": "Polish one strong poem and submit it free through Submittable before Dec 15.",
    "url": "https://kenyonreview.org/submit/patricia-grodd/",
    "added": "2026-11-25",
-   "checked": "2026-11-25",
+   "checked": "2026-12-01",
    "contact_url": "https://kenyonreview.org/contact/",
    "question": "I'm a high school junior at a U.S. public school on an H-4 dependent visa; is there any citizenship or residency requirement for the Patricia Grodd Poetry Prize?",
    "contact_checked": "2026-11-27"
@@ -659,7 +707,7 @@
    "act": "Register and submit on ieo-official.org before Dec 15, 2026; read the 2026/27 regulations PDF first.",
    "url": "https://ieo-official.org/essaychallenge",
    "added": "2026-11-25",
-   "checked": "2026-11-25"
+   "checked": "2026-12-01"
   },
   {
    "id": "ithaca-hs-invest-2027",
@@ -681,7 +729,7 @@
    "act": "Form a team of 3 to 6 students, ask a teacher to be faculty advisor, and register everyone together with school emails by Dec 15, 2026.",
    "url": "https://www.ithaca.edu/academics/school-business/high-school-investment-competition",
    "added": "2026-11-29",
-   "checked": "2026-11-29"
+   "checked": "2026-12-01"
   },
   {
    "id": "psa-student-poetry27",
@@ -703,7 +751,7 @@
    "act": "Submit one unpublished poem online by Dec 15, 2026.",
    "url": "https://poetrysociety.org/awards/annual-awards/student-poetry-award-2027",
    "added": "2026-11-30",
-   "checked": "2026-11-30"
+   "checked": "2026-12-01"
   },
   {
    "id": "mit-zero-robotics-27",
@@ -803,6 +851,51 @@
    "checked": "2026-11-29"
   },
   {
+   "id": "hoover-1776-reimagined",
+   "name": "Hoover Institution '1776 Reimagined: A Revolution Without the Declaration' Essay Contest",
+   "org": "Hoover Institution (Stanford University), USA@250 series",
+   "fields": [
+    "policy",
+    "writing"
+   ],
+   "kind": "Essay contest",
+   "deadline": "2026-12-18",
+   "dlabel": "Dec 18, 2026 (11:59 pm PT)",
+   "status": "ok",
+   "tier": "A",
+   "prestige": 7,
+   "diff": "Hard · 1 winner + 1 runner-up per division",
+   "hours": "8–12 h",
+   "cost": "Free · $2,500 prize ($1,000 runner-up)",
+   "note": "A Hoover essay contest of 1,000 words or fewer on whether the American Revolution could have succeeded without the Declaration of Independence, and how history would differ. The high school division winner gets $2,500 and may be invited to a Hoover event. The rule is 'Students enrolled in a US high school or college', with no citizenship requirement stated. AI drafting is prohibited.",
+   "act": "Write and submit the essay through the Google Form on the contest page before Dec 18, 2026, 11:59 pm PT.",
+   "url": "https://www.hoover.org/1776-reimagined-revolution-without-declaration",
+   "added": "2026-12-01",
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "gama-adc-2027",
+   "name": "GAMA Aviation Design Challenge 2027",
+   "org": "General Aviation Manufacturers Association (with Fly to Learn)",
+   "fields": [
+    "eng"
+   ],
+   "kind": "Competition (team)",
+   "deadline": "2026-12-18",
+   "dlabel": "Dec 18, 2026 (team registration); entries due Apr 23, 2027",
+   "status": "ok",
+   "tier": "B",
+   "prestige": 5,
+   "diff": "Medium · first 150 U.S. high schools, 1 team per school",
+   "hours": "30–50 h",
+   "cost": "Free (curriculum + X-Plane software) · 1st place: all-expenses-paid CubCrafters manufacturing trip",
+   "note": "High school teams complete the Fly to Learn curriculum in X-Plane 12 and then design and fly a modified aircraft. Open to any U.S. high school team of 3+ students that includes at least two genders. Registration is capped at the first 150 schools.",
+   "act": "Ask a physics or engineering teacher to submit GAMA's registration form for your school before Dec 18, 2026.",
+   "url": "https://gama.aero/opportunities-in-ga/aviation-challenge/",
+   "added": "2026-12-01",
+   "checked": "2026-12-01"
+  },
+  {
    "id": "ncfl-grand-nationals",
    "name": "NCFL Grand National Tournament",
    "org": "National Catholic Forensic League",
@@ -826,6 +919,53 @@
    "contact_url": "https://www.ncfl.org/executive-council.html",
    "question": "Our Bentonville, Arkansas public high school is not near any NCFL local league; can we enter as an independent school or individual member, and are students on H-4 visas eligible to compete?",
    "contact_checked": "2026-11-28"
+  },
+  {
+   "id": "mit-wtp-2027",
+   "name": "MIT Women's Technology Program (WTP-ME) 2027",
+   "org": "MIT",
+   "fields": [
+    "eng"
+   ],
+   "kind": "Summer program (4-week residential)",
+   "deadline": "2026-12-21",
+   "dlabel": "Dec 21, 2026",
+   "status": "ask",
+   "tier": "B",
+   "prestige": 8,
+   "diff": "Very hard · small cohort",
+   "hours": "10–15 h to apply; 4 weeks",
+   "cost": "Free to apply; free if family AGI ≤ $120k, sliding scale up to $20,000",
+   "note": "A 4-week mechanical engineering program at MIT for current 11th graders who live in the U.S. year-round, with no stated citizenship rule. It is described as a women-focused community that also includes other underserved students in engineering, so it is unclear whether a male applicant would be considered.",
+   "act": "Confirm eligibility with WTP before investing time, since the application closes Dec 21, 2026.",
+   "url": "https://wtp.mit.edu/application/",
+   "contact_url": "https://wtp.mit.edu/contact",
+   "question": "Could you please tell me whether WTP-ME 2027 considers applications from male students, and whether an H-4 visa holder who lives in the U.S. year-round is eligible?",
+   "contact_checked": "2026-12-01",
+   "added": "2026-12-01",
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "mit-mystery-hunt-2027",
+   "name": "MIT Mystery Hunt 2027",
+   "org": "MIT Puzzle Club",
+   "fields": [
+    "math"
+   ],
+   "kind": "competition",
+   "deadline": "2026-12-21",
+   "dlabel": "Dec 21, 2026 for in-person teams; remote teams can register until the Jan 15, 2027 kickoff",
+   "status": "ok",
+   "tier": "C",
+   "prestige": 2,
+   "diff": "Very hard puzzles · team event, no formal awards for remote teams",
+   "hours": "10–40 h over one weekend",
+   "cost": "Free (donations welcome)",
+   "note": "This is the famous puzzle hunt, Jan 15–18, 2027, and it's free. Anyone can form or join a team, and fully remote teams can play everything except the in-person events. Only teams with a current MIT student can win. Minors on campus must be with a parent or guardian.",
+   "act": "Join or form a remote team (for example with your VEX or math teammates) and register on mitmh2027.com before Jan 15, 2027.",
+   "url": "https://mitmh2027.com/",
+   "added": "2026-12-01",
+   "checked": "2026-12-01"
   },
   {
    "id": "yip-policy-fellowship",
@@ -1041,6 +1181,51 @@
    "seed": true
   },
   {
+   "id": "rube-goldberg-2027",
+   "name": "Rube Goldberg Machine Contest 2027 (High School Division)",
+   "org": "Rube Goldberg Institute",
+   "fields": [
+    "eng"
+   ],
+   "kind": "Competition (team)",
+   "deadline": "2027-01-01",
+   "dlabel": "Jan 1, 2027 (register for best chance at a live regional)",
+   "status": "ok",
+   "tier": "C",
+   "prestige": 3,
+   "diff": "Moderate",
+   "hours": "40–80 h",
+   "cost": "$100 team fee (scholarships available)",
+   "note": "Teams of 1–15 high schoolers build a chain-reaction machine for a set task. They compete at live or Zoom regionals from Jan 1 to Apr 18, 2027, and the World Championship is May 22, 2027 in Rialto, CA. The contest runs international regionals, so it is not restricted by citizenship.",
+   "act": "Find a coach and register the team before Jan 1, 2027 to get a live regional.",
+   "url": "https://www.rubegoldberg.org/rube-goldberg-contests/the-rube-goldberg-machine-contest/",
+   "added": "2026-12-01",
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "ocar-essay-2027",
+   "name": "OCAR Oxford Essay Prize 2027",
+   "org": "Oxford Centre for Advanced Research (private company; not affiliated with Oxford University)",
+   "fields": [
+    "writing",
+    "policy"
+   ],
+   "kind": "International essay competition",
+   "deadline": "2027-01-03",
+   "dlabel": "Jan 3, 2027 (free registration by Dec 20, 2026)",
+   "status": "ok",
+   "tier": "C",
+   "prestige": 1,
+   "diff": "Moderate · open enrollment",
+   "hours": "10–15 h",
+   "cost": "Free (GBP 5 late registration) · small cash prizes plus OCAR course credits",
+   "note": "A free essay prize with six prompts in economics, policy under uncertainty, digital technology and democracy, ethics, and AI. Students aged 14–18 worldwide can enter. Most of the prize money is tuition credit for OCAR's own paid courses, with only GBP 300–500 in cash for the top places.",
+   "act": "Register free by Dec 20, then submit an essay on the democracy or policy prompt by Jan 3.",
+   "url": "https://oxford-research.uk.com/essay-competition",
+   "added": "2026-12-01",
+   "checked": "2026-12-01"
+  },
+  {
    "id": "ssrp",
    "name": "Rockefeller University Summer Science Research Program",
    "org": "Rockefeller University · New York City",
@@ -1224,6 +1409,28 @@
    "url": "https://dcri.org/education/dukes-star-program/star-program-undergraduate-high-school-students",
    "added": "2026-11-29",
    "checked": "2026-11-29"
+  },
+  {
+   "id": "jenks-online-async-jan2027",
+   "name": "JHS Online January Asynchronous (Original Oratory)",
+   "org": "Jenks High School (Oklahoma), NSDA Campus",
+   "fields": [
+    "writing"
+   ],
+   "kind": "Online tournament",
+   "deadline": "2027-01-06",
+   "dlabel": "Jan 6, 2027",
+   "status": "ok",
+   "tier": "C",
+   "prestige": 2,
+   "diff": "Easy–moderate",
+   "hours": "3–5 h",
+   "cost": "$5 per entry",
+   "note": "A low-cost asynchronous online tournament on Jan 7–10, 2027, with a Varsity Original Oratory division (memorized speech of up to 10 minutes). Entry is through a school's Tabroom account. It's useful as a low-stakes run of his OO before bigger tournaments.",
+   "act": "Ask the coach to enter his OO in the Varsity division on Tabroom before Jan 6, 2027 at 8 pm CST.",
+   "url": "https://www.tabroom.com/index/tourn/events.mhtml?event_id=387908&tourn_id=40804",
+   "added": "2026-12-01",
+   "checked": "2026-12-01"
   },
   {
    "id": "sumac",
@@ -2055,6 +2262,51 @@
    "checked": "2026-11-28"
   },
   {
+   "id": "icw-iip-2027",
+   "name": "Invention Convention Independent Inventor Program 2027 (path to U.S. Nationals)",
+   "org": "The Henry Ford / Invention Convention Worldwide",
+   "fields": [
+    "eng",
+    "research"
+   ],
+   "kind": "Competition (individual or team invention)",
+   "deadline": "2027-01-22",
+   "dlabel": "Jan 22, 2027 (intent to participate); entry due Mar 31, 2027",
+   "status": "ok",
+   "tier": "B",
+   "prestige": 5,
+   "diff": "Moderate · judged entries qualify for Nationals",
+   "hours": "20–40 h",
+   "cost": "Free to enter IIP; attending Nationals costs about $365 per inventor",
+   "note": "Arkansas has no Invention Convention affiliate, so U.S. students here can enter through the Independent Inventor Program. Judging runs April 6–16 and qualifiers are invited to U.S. Nationals at The Henry Ford on June 9, 2027. It is open to K-12 students in the United States, with no stated citizenship rule.",
+   "act": "Submit the intent-to-participate form on the IIP page by Jan 22, 2027.",
+   "url": "https://inhub.thehenryford.org/icw/participants/independent-inventor-program",
+   "added": "2026-12-01",
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "recf-adc-rogers-2027",
+   "name": "Aerial Drone Competition - Lisa Academy Rogers Tournament (RECF)",
+   "org": "REC Foundation / Robolink",
+   "fields": [
+    "eng"
+   ],
+   "kind": "Competition (team drone robotics)",
+   "deadline": "2027-01-22",
+   "dlabel": "Jan 22, 2027 (registration/payment); event Feb 6, 2027",
+   "status": "ok",
+   "tier": "C",
+   "prestige": 3,
+   "diff": "Event full · waitlist open",
+   "hours": "30–60 h",
+   "cost": "$70 entry + drone kit",
+   "note": "This is the REC Foundation's drone competition, the drone counterpart to VEX. A local qualifier is held in Rogers, AR on Feb 6, 2027 for elementary, middle and high school teams. The event is full (24/24 teams) and only the waitlist is open. No citizenship rule applies.",
+   "act": "Ask your VEX coach whether the team can register a drone team on RECFevents and join the waitlist before Jan 22, 2027.",
+   "url": "https://recfevents.org/Events/Details/319",
+   "added": "2026-12-01",
+   "checked": "2026-12-01"
+  },
+  {
    "id": "nasa-moon-base-challenge",
    "name": "NASA Moon Base Challenge 2027 (High School Division)",
    "org": "NASA",
@@ -2490,6 +2742,30 @@
    "contact_checked": "2026-11-29"
   },
   {
+   "id": "oxford-agora-2027",
+   "name": "Oxford Agora Global Essay and Defence Prize 2027",
+   "org": "Oxford Global Education (independent; not run by the University of Oxford)",
+   "fields": [
+    "writing",
+    "policy",
+    "med"
+   ],
+   "kind": "International essay competition",
+   "deadline": "2027-01-31",
+   "dlabel": "Jan 31, 2027 (23:59 GMT)",
+   "status": "ok",
+   "tier": "C",
+   "prestige": 2,
+   "diff": "Moderate · open enrollment",
+   "hours": "10–15 h",
+   "cost": "Free · $1,000 Grand Laureate, $500 Senior Laureate",
+   "note": "A free essay contest from a private education company, with ten questions across AI, medicine and genetics, climate, government and economics, and history. Students aged 14–18 from any country enter the Senior cohort. Finalists then defend their essays in an \"Oxford Defence\" round.",
+   "act": "Pick a Government/Democracy/Economy or AI question and submit before Jan 31.",
+   "url": "https://oxfordglobaleducation.com/oxford-agora",
+   "added": "2026-12-01",
+   "checked": "2026-12-01"
+  },
+  {
    "id": "ags",
    "name": "Arkansas Governor's School",
    "org": "State of Arkansas · Arkansas Tech University",
@@ -2726,6 +3002,50 @@
    "checked": "2026-11-30"
   },
   {
+   "id": "cemc-fermat-2027",
+   "name": "CEMC Fermat Mathematics Contest 2027 (Grade 11)",
+   "org": "Centre for Education in Mathematics and Computing, University of Waterloo",
+   "fields": [
+    "math"
+   ],
+   "kind": "competition",
+   "deadline": "2027-02-02",
+   "dlabel": "Feb 2, 2027 (school order deadline outside Canada; contest Feb 23–24, 2027)",
+   "status": "ok",
+   "tier": "B",
+   "prestige": 5,
+   "diff": "Medium-hard · top 25% get Certificate of Distinction",
+   "hours": "5–15 h",
+   "cost": "$6 per student + small school processing/shipping fee",
+   "note": "This is Waterloo's 60-minute, 25-question contest for Grade 11. US schools write it on Feb 23–24, 2027, on paper or online at school. The top 25% get a Certificate of Distinction, and each school's top scorer may get a medal. Any school can order it, with no citizenship rule.",
+   "act": "Ask your math teacher or counselor to order the Fermat for Bentonville High through CEMC before Feb 2, 2027.",
+   "url": "https://cemc.uwaterloo.ca/contests/pcf",
+   "added": "2026-12-01",
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "chapman-holocaust-2027",
+   "name": "Sala and Aron Samueli Holocaust Art & Writing Contest 2027",
+   "org": "Chapman University Rodgers Center for Holocaust Education",
+   "fields": [
+    "writing"
+   ],
+   "kind": "Writing contest (prose/poetry/film/art)",
+   "deadline": "2027-02-03",
+   "dlabel": "Feb 3, 2027 (digital; postmark Feb 1)",
+   "status": "ok",
+   "tier": "C",
+   "prestige": 5,
+   "diff": "Moderate · up to 3 entries per school",
+   "hours": "8–12 h",
+   "cost": "Free · $400 1st / $200 2nd per category",
+   "note": "One of the largest national Holocaust-education writing contests, with a grades 9–12 division. Prose entries are 500 words or fewer and must build on a survivor's testimony about \"the courage it takes to begin again.\" The guide says the contest is open to students in the U.S. and internationally, but each school may submit only 3 entries.",
+   "act": "Ask your English or history teacher to submit your prose entry as one of the school's 3 entries before Feb 3.",
+   "url": "https://www.chapman.edu/research/institutes-and-centers/holocaust-education/holocaust-art-and-writing-contest/index.aspx",
+   "added": "2026-12-01",
+   "checked": "2026-12-01"
+  },
+  {
    "id": "quill-scroll",
    "name": "Quill and Scroll Writing, Visual & Multimedia Contest",
    "org": "Quill and Scroll (Univ. of Iowa)",
@@ -2919,6 +3239,28 @@
    "checked": "2026-11-25"
   },
   {
+   "id": "cooper-hewitt-nhsdc-2027",
+   "name": "Cooper Hewitt National High School Design Competition 2027",
+   "org": "Cooper Hewitt, Smithsonian Design Museum",
+   "fields": [
+    "eng"
+   ],
+   "kind": "Competition (individual or team of up to 3)",
+   "deadline": "2027-02-08",
+   "dlabel": "Feb 8, 2027",
+   "status": "ok",
+   "tier": "B",
+   "prestige": 6,
+   "diff": "Hard · a handful of finalists nationally",
+   "hours": "10–20 h",
+   "cost": "Free · finalists get mentoring and paid trips to NYC and D.C.; winner gets about $500 in prizes",
+   "note": "The 2027 prompt is to design something that helps people connect. It is open to students in grades 9–12 anywhere in the United States, and the page does not mention citizenship. Finalists receive a mentor call, Mentor Weekend in NYC and Judging Weekend in D.C., with travel covered.",
+   "act": "Draft a concept, then submit between Jan 5 and Feb 8, 2027 (11:59 pm ET) and check the official rules once they are posted.",
+   "url": "https://www.cooperhewitt.org/design-competition-design-challenge/",
+   "added": "2026-12-01",
+   "checked": "2026-12-01"
+  },
+  {
    "id": "nfpw-ar-hs-comm",
    "name": "NFPW / Arkansas Press Women High School Communications Contest 2027",
    "org": "National Federation of Press Women (Arkansas affiliate)",
@@ -2942,6 +3284,29 @@
    "contact_checked": "2026-11-28",
    "added": "2026-11-28",
    "checked": "2026-11-28"
+  },
+  {
+   "id": "crimson-gec-2027",
+   "name": "Harvard Crimson Global Essay Competition 2027",
+   "org": "The Harvard Crimson",
+   "fields": [
+    "writing",
+    "policy"
+   ],
+   "kind": "International essay competition",
+   "deadline": "2027-02-10",
+   "dlabel": "Feb 10, 2027 (register; early bird Dec 15, 2026; essay due Feb 23)",
+   "status": "ok",
+   "tier": "C",
+   "prestige": 4,
+   "diff": "Moderate · regional round then global final",
+   "hours": "8–15 h",
+   "cost": "$15 early / $20 regular entry fee",
+   "note": "A timed essay contest run by Harvard's student newspaper, with creative, argumentative and journalistic categories. Students aged 10–18 in secondary school worldwide can enter, through regional pools (North America for U.S. students). Prompts come out Jan 30, regional essays are due Feb 23 and global finals Mar 19.",
+   "act": "Register by Dec 15 for the $15 early rate, then write your regional essay after prompts drop Jan 30.",
+   "url": "https://www.essaycomp.org/faq",
+   "added": "2026-12-01",
+   "checked": "2026-12-01"
   },
   {
    "id": "christophers-poster-2027",
@@ -3038,6 +3403,28 @@
    "url": "https://science.gmu.edu/assip",
    "added": "2026-11-29",
    "checked": "2026-11-29"
+  },
+  {
+   "id": "mu-alpha-theta-log1-2027",
+   "name": "Mu Alpha Theta National Log1 Contest & Mathematical Minutes Video Contest",
+   "org": "Mu Alpha Theta (National High School & Two-Year College Mathematics Honor Society)",
+   "fields": [
+    "math"
+   ],
+   "kind": "competition",
+   "deadline": "2027-02-14",
+   "dlabel": "Register by Feb 14, 2027 (before Round 1 window Feb 15–22; registration open Dec 7, 2026–Apr 11, 2027)",
+   "status": "ok",
+   "tier": "C",
+   "prestige": 3,
+   "diff": "Medium · school team scoring by region",
+   "hours": "6–12 h",
+   "cost": "Free contests · chapter/membership dues apply",
+   "note": "Log1 is a free three-round national topic-test contest held at your own school (Feb 15–22, Mar 15–22 and Apr 12–19, 2027). Your school must have an active Mu Alpha Theta chapter, and you must be a registered member. Chapters can also enter the Mathematical Minutes video contest, a 2–5 minute math video with prize money; the 2026 window was Feb 1–Mar 2.",
+   "act": "Ask your math department whether Bentonville High has an active Mu Alpha Theta chapter. If it does, ask the sponsor to register for Log1 before Feb 15, 2027.",
+   "url": "https://mualphatheta.org/national-log-1-contest",
+   "added": "2026-12-01",
+   "checked": "2026-12-01"
   },
   {
    "id": "clark",
@@ -3153,6 +3540,50 @@
    "url": "https://isdc.nss.org/nss-space-settlement-contest/",
    "added": "2026-11-28",
    "checked": "2026-11-28"
+  },
+  {
+   "id": "toc-dsds2-2027",
+   "name": "TOC Digital Speech & Debate Series Tournament #2",
+   "org": "University of Kentucky (Tournament of Champions)",
+   "fields": [
+    "policy"
+   ],
+   "kind": "Online tournament (TOC bids)",
+   "deadline": "2027-02-15",
+   "dlabel": "Feb 15, 2027 (registration closes)",
+   "status": "ok",
+   "tier": "B",
+   "prestige": 5,
+   "diff": "Hard · national-circuit field",
+   "hours": "15–25 h",
+   "cost": "School entry fees (amount not posted)",
+   "note": "An online national tournament run by the TOC on Feb 19–21, 2027, with Public Forum and speech events. Reaching PF Gold quarterfinals earns a TOC bid (Silver: octafinals), and speech bids depend on entry numbers. Entry is by school, and entries stay waitlisted until judge requirements are met.",
+   "act": "Ask the debate coach to register a PF team and an OO entry through Tabroom before Feb 15, 2027 and to provide a judge.",
+   "url": "https://www.tabroom.com/index/tourn/main.mhtml?tourn_id=41842",
+   "added": "2026-12-01",
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "ncte-aaw-2027",
+   "name": "NCTE Achievement Awards in Writing 2027",
+   "org": "National Council of Teachers of English",
+   "fields": [
+    "writing"
+   ],
+   "kind": "Writing award (teacher-nominated)",
+   "deadline": "2027-02-15",
+   "dlabel": "Feb 15, 2027 (11:59pm PT)",
+   "status": "ok",
+   "tier": "B",
+   "prestige": 6,
+   "diff": "Moderate · school nomination quota (5–16 per school)",
+   "hours": "10–15 h",
+   "cost": "Free · certificate; First Class winners named on NCTE site",
+   "note": "A long-running national writing award for high school sophomores and juniors. Students write up to 10 pages on the 2027 prompt, \"The Meaning of Literacy Today,\" in any form. Entries come from accredited schools in the U.S., U.S. territories, Canada and American schools abroad, with no citizenship rule, so any junior at a U.S. school qualifies.",
+   "act": "Write a piece on the 2027 prompt and ask your English teacher to nominate you through the NCTE form (free account) before Feb 15.",
+   "url": "https://ncte.org/awards/student-writing-awards/achievement-awards-in-writing/details/",
+   "added": "2026-12-01",
+   "checked": "2026-12-01"
   },
   {
    "id": "iowa-sstp",
@@ -3647,6 +4078,28 @@
    "checked": "2026-11-30"
   },
   {
+   "id": "nsi-intl-2027",
+   "name": "Never Such Innocence International Competition 2026/27",
+   "org": "Never Such Innocence (UK charity)",
+   "fields": [
+    "writing"
+   ],
+   "kind": "International poetry/art/film competition",
+   "deadline": "2027-02-26",
+   "dlabel": "Feb 26, 2027",
+   "status": "ok",
+   "tier": "C",
+   "prestige": 3,
+   "diff": "Moderate · open to all",
+   "hours": "4–8 h",
+   "cost": "Free · publication and prize pack",
+   "note": "Young people aged 9–18 respond to war and conflict through poetry, art or short film, with one entry allowed per category. The page sets no country restriction. Winners are published in a digital booklet and invited to special events.",
+   "act": "Write and submit a poem on conflict and its effects before Feb 26.",
+   "url": "https://www.neversuchinnocence.com/programmes/conversations-on-conflict/international-competition",
+   "added": "2026-12-01",
+   "checked": "2026-12-01"
+  },
+  {
    "id": "usaebo-2027",
    "name": "USA Economics and Business Olympiad (USAEBO) 2027",
    "org": "USA Economics and Business Olympiad",
@@ -3737,6 +4190,50 @@
    "contact_checked": "2026-11-28",
    "added": "2026-11-28",
    "checked": "2026-11-28"
+  },
+  {
+   "id": "presidential-1776-award",
+   "name": "Presidential 1776 Award (national civics competition)",
+   "org": "U.S. Department of Education",
+   "fields": [
+    "policy"
+   ],
+   "kind": "Competition / scholarship",
+   "deadline": "2027-02-28",
+   "dlabel": "Feb 28, 2027 (confirm; 2026 registration and test ran Feb 1–28, and a 2027 cycle is not yet announced)",
+   "status": "no",
+   "tier": "X",
+   "prestige": 9,
+   "diff": "Very hard · top 4 per state → regionals → televised D.C. final",
+   "hours": "20–40 h",
+   "cost": "Free · $150,000 / $75,000 / $25,000 scholarships",
+   "note": "A Department of Education civics and founding-history competition: an online test, then in-person regional semifinals, then a televised national final. Open to grades 9–12, ages 14–19, but limited to U.S. citizens, U.S. nationals and lawful permanent residents, so an H-4 holder is ineligible.",
+   "act": "Not eligible while on H-4. Recheck if the family's green card is approved before a 2027 cycle is announced.",
+   "url": "https://www.presidential1776award.org/competition-rules",
+   "added": "2026-12-01",
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "mite-utaustin-2027",
+   "name": "My Introduction to Engineering (MITE) 2027 - UT Austin",
+   "org": "UT Austin Cockrell School of Engineering",
+   "fields": [
+    "eng"
+   ],
+   "kind": "Summer program (residential, 1 week)",
+   "deadline": "2027-02-28",
+   "dlabel": "Feb 28, 2027",
+   "status": "ok",
+   "tier": "B",
+   "prestige": 4,
+   "diff": "Moderate · selective application",
+   "hours": "5–8 h to apply; 1 week",
+   "cost": "$500, charged only after acceptance",
+   "note": "A week-long residential engineering camp at UT Austin for current juniors. Sessions run June 13–17 and July 25–29, 2027. It is open to all eligible students living in the United States, with no Texas residency requirement.",
+   "act": "Apply when the application opens in December 2026 and before 11:59 pm CT on Feb 28, 2027.",
+   "url": "https://cockrell.utexas.edu/connect/k-12-outreach/mite/",
+   "added": "2026-12-01",
+   "checked": "2026-12-01"
   },
   {
    "id": "horatio",
@@ -3927,6 +4424,29 @@
    "checked": "2026-11-29"
   },
   {
+   "id": "nasa-power-to-explore-2027",
+   "name": "NASA Power to Explore Challenge 2026-27",
+   "org": "NASA Radioisotope Power Systems Program / Future Engineers",
+   "fields": [
+    "eng",
+    "writing"
+   ],
+   "kind": "Competition (individual)",
+   "deadline": "2027-03-01",
+   "dlabel": "Mar 1, 2027",
+   "status": "ok",
+   "tier": "C",
+   "prestige": 4,
+   "diff": "Moderate · 1 grand prize per grade band",
+   "hours": "4–8 h",
+   "cost": "Free · grand prize: trip for two to NASA Glenn",
+   "note": "Entrants submit an illustration of a nuclear-powered lunar base plus a written piece of 200 words or less, with no generative AI allowed. It is open to individual K-12 students attending U.S. public, private or home schools, with 9–12 judged as its own group.",
+   "act": "Create a Future Engineers account and submit the illustration and essay by Mar 1, 2027 (11:59 pm ET).",
+   "url": "https://www.futureengineers.org/powertoexplore",
+   "added": "2026-12-01",
+   "checked": "2026-12-01"
+  },
+  {
    "id": "mit-mathroots",
    "name": "√mathroots @ MIT",
    "org": "MIT Mathematics (MIT PRIMES)",
@@ -3996,6 +4516,29 @@
    "checked": "2026-11-25"
   },
   {
+   "id": "neuharth-free-spirit-2027",
+   "name": "Al Neuharth Free Spirit and Journalism Conference 2027",
+   "org": "Freedom Forum",
+   "fields": [
+    "writing",
+    "policy"
+   ],
+   "kind": "Journalism scholarship and conference",
+   "deadline": "2027-03-07",
+   "dlabel": "Mar 7, 2027",
+   "status": "no",
+   "tier": "X",
+   "prestige": 8,
+   "diff": "Very hard · 1 junior per state",
+   "hours": "10–15 h",
+   "cost": "Free · all-expenses-paid week in DC (June 20–25, 2027) plus $1,000 scholarship",
+   "note": "One high school junior (class of 2028) from each state and DC is chosen for a free journalism week in Washington and a $1,000 scholarship. Applicants must be a U.S. citizen or permanent resident, so an H-4 holder is not eligible unless he gets a green card before Mar 7, 2027.",
+   "act": "Skip unless permanent residency is granted before Mar 7, 2027.",
+   "url": "https://www.freedomforum.org/al-neuharth-free-spirit-and-journalism-conference/",
+   "added": "2026-12-01",
+   "checked": "2026-12-01"
+  },
+  {
    "id": "ross-2027",
    "name": "Ross Mathematics Program 2027",
    "org": "Ross Mathematics Foundation",
@@ -4060,6 +4603,28 @@
    "checked": "2026-11-27"
   },
   {
+   "id": "bftf-purdue-2027",
+   "name": "Benjamin Franklin Transatlantic Fellowship (BFTF) Summer Institute 2027",
+   "org": "U.S. Department of State / Purdue University College of Education",
+   "fields": [
+    "policy"
+   ],
+   "kind": "Summer program (exchange)",
+   "deadline": "2027-03-08",
+   "dlabel": "Mar 8, 2027",
+   "status": "no",
+   "tier": "X",
+   "prestige": 7,
+   "diff": "Hard · small selective U.S. cohort",
+   "hours": "4 weeks (Jun 22–Jul 20, 2027) + application",
+   "cost": "Cost not stated on page (State Dept exchange; confirm)",
+   "note": "A four-week State Department-funded institute at Purdue where American and European teens study civic engagement and transatlantic issues. The U.S. track is open only to U.S. citizens aged 16–18, so an H-4 holder is ineligible.",
+   "act": "Not eligible (U.S. citizens only). Skip unless citizenship changes.",
+   "url": "https://education.purdue.edu/programs/ben-franklin-institute/",
+   "added": "2026-12-01",
+   "checked": "2026-12-01"
+  },
+  {
    "id": "ucsb-rmp-2027",
    "name": "UC Santa Barbara Research Mentorship Program (RMP) 2027",
    "org": "UC Santa Barbara Summer Sessions",
@@ -4104,6 +4669,28 @@
    "url": "https://cemc.uwaterloo.ca/contests/euclid",
    "added": "2026-11-28",
    "checked": "2026-11-28"
+  },
+  {
+   "id": "cemc-hypatia-2027",
+   "name": "CEMC Hypatia Contest 2027 (Grade 11 full-solution)",
+   "org": "Centre for Education in Mathematics and Computing, University of Waterloo",
+   "fields": [
+    "math"
+   ],
+   "kind": "competition",
+   "deadline": "2027-03-11",
+   "dlabel": "Mar 11, 2027 (school order deadline; contest Apr 7, 2027)",
+   "status": "ok",
+   "tier": "B",
+   "prestige": 5,
+   "diff": "Hard · proof/full-solution · top 25% get Certificate of Distinction",
+   "hours": "5–15 h",
+   "cost": "$12 per student + school processing/shipping fee",
+   "note": "This is Waterloo's 75-minute, 4-question full-solution contest for Grade 11. Schools in North and South America write it on April 7, 2027. The top 25% get a Certificate of Distinction, the school's top scorer may get a medal, and there are honour rolls. Any school can order it, with no citizenship rule. You can write it in the same year as the Fermat.",
+   "act": "Ask your math teacher to order the Hypatia (with the Fermat) through CEMC before Mar 11, 2027.",
+   "url": "https://cemc.uwaterloo.ca/contests/fgh",
+   "added": "2026-12-01",
+   "checked": "2026-12-01"
   },
   {
    "id": "stossel-video-contest",
@@ -4322,6 +4909,32 @@
    "contact_checked": "2026-11-30"
   },
   {
+   "id": "esu-ipsc-2027",
+   "name": "ESU International Public Speaking Competition (US national round)",
+   "org": "English-Speaking Union of the United States",
+   "fields": [
+    "policy",
+    "writing"
+   ],
+   "kind": "Speech contest",
+   "deadline": "2027-03-15",
+   "dlabel": "Mar 15, 2027",
+   "status": "ask",
+   "tier": "A",
+   "prestige": 8,
+   "diff": "Very hard · 1 US delegate",
+   "hours": "10–20 h",
+   "cost": "Free · all-expense trip to London",
+   "note": "Students send a 5-minute video speech on the national theme, a James Baldwin quote. Finalists compete in New York on Apr 23, 2027, and the winner represents the US at the international finals in London, Jul 5–9, 2027. The eligibility rules are in an image on the page, and the text does not say whether visa holders can enter.",
+   "act": "Email ESU to confirm eligibility, then draft a 5-minute speech on the Baldwin theme and upload it as an unlisted YouTube video by Mar 15.",
+   "url": "https://www.esuus.org/what-we-do/international-public-speaking-competition/",
+   "added": "2026-12-01",
+   "checked": "2026-12-01",
+   "contact": "auhl@esuus.org",
+   "question": "Is a high school junior who attends a public school in Arkansas and holds an H-4 visa (not a US citizen or permanent resident) eligible to submit a video for the 2027 US IPSC national competition and, if he wins, to serve as the US delegate?",
+   "contact_checked": "2026-12-01"
+  },
+  {
    "id": "mit-llrise-27",
    "name": "MIT Lincoln Laboratory LLRISE 2027",
    "org": "MIT Lincoln Laboratory",
@@ -4439,6 +5052,32 @@
    "added": "2026-11-23",
    "seed": true,
    "checked": "2026-11-25"
+  },
+  {
+   "id": "gatech-probstat-olympiad-2027",
+   "name": "Georgia Tech Industrial Engineering Olympiad in Probability and Statistics",
+   "org": "Georgia Tech H. Milton Stewart School of Industrial and Systems Engineering",
+   "fields": [
+    "math",
+    "eng"
+   ],
+   "kind": "competition",
+   "deadline": "2027-03-20",
+   "dlabel": "Round 1 about early April 2027, registration likely mid-March (confirm)",
+   "status": "ask",
+   "tier": "B",
+   "prestige": 4,
+   "diff": "Medium · individual exam",
+   "hours": "10–20 h",
+   "cost": "Free to enter (not stated) · 2026 cash prizes of $500/$300/$100",
+   "note": "This is an individual probability and statistics competition for high school students, and AP Statistics isn't required. In 2026, Round 1 was virtual on Apr 3 and Round 2 was on the Georgia Tech campus on Apr 24, with cash prizes for the top three. The site doesn't say whether out-of-state students may enter or give 2027 dates.",
+   "act": "Use the site's contact/apply page to confirm 2027 dates and whether out-of-state and non-citizen students may enter, then register for Round 1.",
+   "url": "https://sites.gatech.edu/isye-apstat/",
+   "contact_url": "https://sites.gatech.edu/isye-apstat/faq/",
+   "question": "Could you share the 2027 dates and registration deadline, and confirm whether a high school junior from Arkansas who holds an H-4 visa can enter the virtual Round 1 and, if he qualifies, attend Round 2?",
+   "contact_checked": "2026-12-01",
+   "added": "2026-12-01",
+   "checked": "2026-12-01"
   },
   {
    "id": "fire-free-speech-forum",
@@ -5383,6 +6022,28 @@
    "checked": "2026-11-27"
   },
   {
+   "id": "nsda-lcq-2027",
+   "name": "NSDA Last-Chance Qualifier (online)",
+   "org": "National Speech & Debate Association",
+   "fields": [
+    "policy"
+   ],
+   "kind": "National qualifier tournament",
+   "deadline": "2027-04-16",
+   "dlabel": "Apr 16, 2027",
+   "status": "ok",
+   "tier": "B",
+   "prestige": 6,
+   "diff": "Hard · final route to Nationals",
+   "hours": "10–20 h",
+   "cost": "Free entry · NSDA membership required",
+   "note": "An online tournament on Apr 29–May 1, 2027 for students who did not qualify at districts, offering PF and Original Oratory. Winners go to the 2027 NSDA Nationals in Phoenix, Jun 14–18. Entrants must be NSDA members in grades 9–12 with 25+ points, and their school must have entered the district tournament.",
+   "act": "Make sure the school enters the Arkansas district tournament. If Krithik doesn't qualify there, have the coach register him for the LCQ by Apr 16, 2027.",
+   "url": "https://www.speechanddebate.org/nsdaqualifier/",
+   "added": "2026-12-01",
+   "checked": "2026-12-01"
+  },
+  {
    "id": "nei-eye-future-2027",
    "name": "NEI Eye on the Future Teen Video Contest",
    "org": "National Eye Institute (NIH)",
@@ -5475,6 +6136,31 @@
    "contact_checked": "2026-11-30"
   },
   {
+   "id": "rose-hulman-catapult-2027",
+   "name": "Rose-Hulman Operation Catapult 2027",
+   "org": "Rose-Hulman Institute of Technology",
+   "fields": [
+    "eng"
+   ],
+   "kind": "Summer program (11-day residential)",
+   "deadline": "2027-04-19",
+   "dlabel": "Apr 19, 2027 (first-come; apply early)",
+   "status": "ask",
+   "tier": "C",
+   "prestige": 3,
+   "diff": "Moderate · fills first-come",
+   "hours": "3–5 h to apply; 11 days",
+   "cost": "$2,750 ($100 deposit after approval)",
+   "note": "An 11-day hands-on STEM and engineering camp for students finishing grades 10–11, with three sessions in June and July 2027. It requires a year of chemistry or physics and a counselor or teacher recommendation. The page does not address international or visa status.",
+   "act": "Email the pre-college office to confirm eligibility, then apply early since applications opened Dec 1, 2026.",
+   "url": "https://www.rose-hulman.edu/admissions-and-aid/early-planning/operation-catapult/How-to-Apply-to-Catapult.html",
+   "contact": "hankins@rose-hulman.edu",
+   "question": "Could you please confirm whether a high school junior on an H-4 visa attending a U.S. public school is eligible for Operation Catapult 2027, and whether any need-based aid is available?",
+   "contact_checked": "2026-12-01",
+   "added": "2026-12-01",
+   "checked": "2026-12-01"
+  },
+  {
    "id": "ar-governor-internship",
    "name": "Arkansas Governor's Office Summer Internship (unpaid)",
    "org": "Office of Governor Sarah Huckabee Sanders",
@@ -5498,6 +6184,28 @@
    "contact_url": "https://governor.arkansas.gov/interact/internship-application/",
    "question": "Are high school students, including a 17-year-old on an H-4 dependent visa, eligible to apply for the unpaid Summer 2027 Governor's Office internship?",
    "contact_checked": "2026-11-30"
+  },
+  {
+   "id": "pzmc-number-theory-2027",
+   "name": "PZMC Number Theory Camp 2027 (Williams College)",
+   "org": "PZ Math",
+   "fields": [
+    "math"
+   ],
+   "kind": "summer program",
+   "deadline": "2027-04-24",
+   "dlabel": "About Apr 24, 2027, rolling from mid-January (confirm; 2027 details post in January)",
+   "status": "ok",
+   "tier": "C",
+   "prestige": 3,
+   "diff": "Selective · rolling admission",
+   "hours": "2-week residential",
+   "cost": "$3,100 (2026 price for families earning $80k+); need-based aid for domestic families under $80k",
+   "note": "This is a two-week residential number theory camp at Williams College (2026 ran Jun 29–Jul 10). It is open to high school students who have completed or are taking Algebra 2. The page lists no citizenship rule, but financial aid is described as being for 'domestic students'. 2027 applications go through mathprograms.org and open in January.",
+   "act": "Check pzmath.com in January 2027 and apply on mathprograms.org early in the rolling window. Ask about aid only if you need it.",
+   "url": "https://pzmath.com/pzmc/",
+   "added": "2026-12-01",
+   "checked": "2026-12-01"
   },
   {
    "id": "reagan-oratory",
@@ -5572,6 +6280,32 @@
    "contact_url": "https://ualr.edu/news/2026/04/24/students-invited-to-build-compete-and-innovate-at-ua-little-rock-ai-hackathon/",
    "question": "Can a 16- or 17-year-old high school student on an H-4 dependent visa participate in the 2027 AI Hackathon and be eligible for prize money, and when will 2027 registration open?",
    "contact_checked": "2026-11-30"
+  },
+  {
+   "id": "qcwc-2027",
+   "name": "Queen's Commonwealth Writing Competition 2027",
+   "org": "Royal Commonwealth Society",
+   "fields": [
+    "writing",
+    "policy"
+   ],
+   "kind": "International writing competition",
+   "deadline": "2027-04-30",
+   "dlabel": "Apr 30, 2027 (confirm; 2026 closed Apr 30)",
+   "status": "ask",
+   "tier": "B",
+   "prestige": 7,
+   "diff": "Hard · global field from 50+ countries",
+   "hours": "10–15 h",
+   "cost": "Free · winners invited to London",
+   "note": "Founded in 1883, this is described as the world's oldest international schools writing competition, for writers 18 and under. Entry is open to nationals or residents of Commonwealth countries, so a student who holds Commonwealth citizenship (for example, India) may qualify while living in the U.S. The 2027 round has not opened yet.",
+   "act": "Confirm your citizenship counts as Commonwealth, then email RCS to check eligibility before the 2027 round opens.",
+   "url": "https://www.royalcwsociety.org/writing-competition/qcwc-terms-and-conditions",
+   "contact": "communications@royalcwsociety.org",
+   "question": "Is a student who is a national of a Commonwealth country (such as India) but lives and attends high school in the United States on a U.S. dependent visa eligible to enter the 2027 Queen's Commonwealth Writing Competition?",
+   "contact_checked": "2026-12-01",
+   "added": "2026-12-01",
+   "checked": "2026-12-01"
   },
   {
    "id": "carleton-clae",
@@ -7630,17 +8364,188 @@
    "url": "https://www.seasidesustainability.org/internships",
    "added": "2026-11-30",
    "checked": "2026-11-30"
+  },
+  {
+   "id": "natl-constitution-bee",
+   "name": "National Constitution Bee 2027",
+   "org": "Star News Education Foundation (State News Foundation)",
+   "fields": [
+    "policy"
+   ],
+   "kind": "Competition",
+   "deadline": null,
+   "dlabel": "Rolling (sign-up open; bee in Brentwood, TN, April 2027 — confirm date)",
+   "status": "ask",
+   "tier": "C",
+   "prestige": 3,
+   "diff": "Medium · capped at 50 competitors",
+   "hours": "15–25 h prep + travel",
+   "cost": "No fee listed · travel to Brentwood, TN · $10,000 top scholarship",
+   "note": "An in-person U.S. Constitution knowledge bee for grades 8–12 near Nashville, with questions aimed at 11th–12th graders. Prizes are a $10,000 / $5,000 / $2,500 scholarship plus a letter of recommendation, and the page says students from all states are encouraged. No citizenship or residency rule is stated, and the page gives conflicting event dates (April 2027 vs. October 2026).",
+   "act": "Use the contact page to confirm the exact April 2027 date and the eligibility rule, then register through the site's sign-up form.",
+   "url": "https://nationalconstitutionbee.org/",
+   "contact_url": "https://nationalconstitutionbee.org/",
+   "question": "Could you please confirm the exact date of the April 2027 National Constitution Bee, and whether a high school junior in Arkansas on an H-4 visa (not a U.S. citizen or permanent resident) can compete and receive the scholarship prizes?",
+   "contact_checked": "2026-12-01",
+   "added": "2026-12-01",
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "academic-worldquest",
+   "name": "Academic WorldQuest 2027",
+   "org": "World Affairs Councils of America",
+   "fields": [
+    "policy"
+   ],
+   "kind": "Team competition",
+   "deadline": null,
+   "dlabel": "Rolling (local council contests; team registration opens Jan 2027; nationals Apr 12–13, 2027 — confirm)",
+   "status": "ask",
+   "tier": "C",
+   "prestige": 5,
+   "diff": "Medium · school team of 4 through a local council",
+   "hours": "20–30 h",
+   "cost": "No fee listed · regional winners' D.C. travel often paid by council",
+   "note": "A national team quiz on international affairs for high schoolers. 2027 topics include the EU, AI in international relations, energy security and Great Decisions. Teams qualify through a local World Affairs Council for the April 12–13, 2027 national final in Washington, D.C. No Arkansas council is listed and no at-large route or citizenship rule is stated.",
+   "act": "Ask WACA (Council Finder / national office) whether a Bentonville school team can compete through a nearby council or as an at-large team, then form a 4-person team.",
+   "url": "https://worldaffairscouncils.org/what-we-do/academic-worldquest/",
+   "contact_url": "https://worldaffairscouncils.org/what-we-do/academic-worldquest/",
+   "question": "Our high school in Bentonville, Arkansas has no local World Affairs Council: is there a council or an at-large route our team could use to compete in Academic WorldQuest 2027, and are students on an H-4 visa eligible?",
+   "contact_checked": "2026-12-01",
+   "added": "2026-12-01",
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "ralph-vines-speaking-2027",
+   "name": "Ralph D. Vines II Public Speaking Contest",
+   "org": "Ralph D. Vines, II Endowment",
+   "fields": [
+    "writing"
+   ],
+   "kind": "Speech contest (cash prizes)",
+   "deadline": null,
+   "dlabel": "TBA: 2027 rules not posted (contest usually April, confirm)",
+   "status": "ask",
+   "tier": "B",
+   "prestige": 3,
+   "diff": "Moderate · statewide",
+   "hours": "5–10 h",
+   "cost": "Free · up to $1,500",
+   "note": "A statewide speaking contest for Arkansas public school students ages 9–19, held at the Clinton Presidential Center. Ages 16–19 give a 3-minute speech. The 2025 prizes were $1,500 grand prizes, $600 for first place and $50 for every contestant. The site says 2027 details will be released, and it does not mention citizenship.",
+   "act": "Email the endowment to ask for the 2027 rules, the entry deadline and whether H-4 students are eligible.",
+   "url": "https://www.ralphvinesendowment.com/speaking-contest",
+   "added": "2026-12-01",
+   "checked": "2026-12-01",
+   "contact": "info@ralphvinesendowment.com",
+   "question": "When will the 2027 contest rules and entry deadline be posted, and can a Bentonville public high school junior who holds an H-4 visa (not a US citizen or permanent resident) compete in the ages 16–19 group?",
+   "contact_checked": "2026-12-01"
+  },
+  {
+   "id": "hdcsw-pf-2027",
+   "name": "Harvard Debate Council Summer Workshops – Public Forum",
+   "org": "Harvard Debate Council",
+   "fields": [
+    "policy"
+   ],
+   "kind": "Summer debate camp",
+   "deadline": null,
+   "dlabel": "Rolling (first come, first served; payment due Apr 1, 2027)",
+   "status": "ok",
+   "tier": "C",
+   "prestige": 3,
+   "diff": "Open enrollment",
+   "hours": "2 weeks full-time",
+   "cost": "$3,249 commuter / $4,499 resident · financial aid application exists",
+   "note": "A two-week PF camp at Harvard: Session 1 runs Jun 27–Jul 9, 2027 and Session 2 runs Jul 11–23. The site welcomes students from across the US and abroad, and admission is first come, first served. The program has a financial aid application form, but its terms could not be read.",
+   "act": "If interested, apply soon after registration opens and submit the financial aid application at the same time.",
+   "url": "https://hdcsw.org/public-forum/",
+   "added": "2026-12-01",
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "naacp-actso-2027",
+   "name": "NAACP ACT-SO (Oratory and other categories)",
+   "org": "NAACP",
+   "fields": [
+    "writing",
+    "research"
+   ],
+   "kind": "Competition (scholarships at nationals)",
+   "deadline": null,
+   "dlabel": "Varies by local unit (local contests Feb–Apr 2027, confirm)",
+   "status": "no",
+   "tier": "X",
+   "prestige": 7,
+   "diff": "Hard",
+   "hours": "15–30 h",
+   "cost": "Free · scholarships at nationals",
+   "note": "A national youth achievement competition with 33 categories, including performing and humanities events. Local gold medalists advance to the national finals in July. The official page requires students to be US citizens in grades 9–12.",
+   "act": "Not eligible: the program requires US citizenship.",
+   "url": "https://naacp.org/our-work/youth-programs/act-so-achievement-program",
+   "added": "2026-12-01",
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "purdue-step-2027",
+   "name": "Purdue Seminar for Top Engineering Prospects (STEP) 2027",
+   "org": "Purdue University College of Engineering Honors Program",
+   "fields": [
+    "eng"
+   ],
+   "kind": "Summer program (1-week residential)",
+   "deadline": null,
+   "dlabel": "Rolling (opens Jan 2027, until full)",
+   "status": "ask",
+   "tier": "C",
+   "prestige": 4,
+   "diff": "Moderate · first-come until full",
+   "hours": "3–5 h to apply; 1 week",
+   "cost": "$2,500 (need-based scholarships after acceptance)",
+   "note": "A one-week engineering seminar at Purdue for rising seniors in the Class of 2028, with four sessions from July 11 to Aug 7, 2027. Applicants need PSAT, SAT or ACT scores and a transcript. The page does not state a citizenship rule.",
+   "act": "Email STEP about eligibility, then apply as soon as registration opens in January 2027.",
+   "url": "https://engineering.purdue.edu/Honors/SeminarforTopEngineeringProspects",
+   "contact": "step@purdue.edu",
+   "question": "Could you please confirm whether a high school junior on an H-4 visa attending a U.S. public school is eligible for STEP 2027?",
+   "contact_checked": "2026-12-01",
+   "added": "2026-12-01",
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "tamu-camp-soar-2027",
+   "name": "Camp SOAR 2027 (Texas A&M Aerospace Engineering)",
+   "org": "Texas A&M University Department of Aerospace Engineering",
+   "fields": [
+    "eng",
+    "research"
+   ],
+   "kind": "Summer program (1-week residential)",
+   "deadline": null,
+   "dlabel": "Opens Jan 1, 2027; deadline TBA (confirm)",
+   "status": "ask",
+   "tier": "C",
+   "prestige": 4,
+   "diff": "Moderate · selection by academics and essay",
+   "hours": "4–6 h to apply; 1 week",
+   "cost": "$1,150 + $20 application fee (need-based scholarships)",
+   "note": "An aerospace engineering research camp with sessions June 13–18 and July 11–16, 2027. It is open to students from any U.S. state who will be juniors or seniors in fall 2027, and the page does not mention citizenship.",
+   "act": "Email Camp SOAR about eligibility and apply with a transcript and essay once the application opens Jan 1, 2027.",
+   "url": "https://engineering.tamu.edu/aerospace/prospective-students/undergraduate/camp-soar.html",
+   "contact": "campsoar@tamu.edu",
+   "question": "Could you please confirm whether a junior on an H-4 visa attending a U.S. high school in Arkansas is eligible for Camp SOAR 2027, and what the application deadline will be?",
+   "contact_checked": "2026-12-01",
+   "added": "2026-12-01",
+   "checked": "2026-12-01"
   }
  ],
  "coverage": {
   "National merit and leadership scholarships": "2026-11-30",
   "Scholarships open to juniors (essay, speech, video, art)": "2026-11-30",
   "Arkansas and Northwest Arkansas": "2026-11-30",
-  "Public policy, government, law and civics programs and competitions": "2026-11-28",
-  "Speech, debate and oratory contests and scholarships": "2026-11-28",
-  "Essay and writing contests (policy, history, philosophy, economics, journalism)": "2026-11-28",
-  "Engineering, robotics and technology competitions and programs": "2026-11-28",
-  "Math olympiads and competitions": "2026-11-28",
+  "Public policy, government, law and civics programs and competitions": "2026-12-01",
+  "Speech, debate and oratory contests and scholarships": "2026-12-01",
+  "Essay and writing contests (policy, history, philosophy, economics, journalism)": "2026-12-01",
+  "Engineering, robotics and technology competitions and programs": "2026-12-01",
+  "Math olympiads and competitions": "2026-12-01",
   "Computer science, AI, cybersecurity and app competitions": "2026-11-29",
   "Science research competitions and summer research programs": "2026-11-29",
   "Medicine, health and biology programs and competitions": "2026-11-29",
