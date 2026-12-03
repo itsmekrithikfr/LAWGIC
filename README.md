@@ -1,19 +1,27 @@
-# 🎈 Blank app template
+# ⚖️ LAWGIC
 
-A simple Streamlit app template for you to modify!
+A Streamlit app. Work in progress.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
+## Run it on your own machine
 
-### How to run it on your own machine
+1. Install the requirements:
 
-1. Install the requirements
-
-   ```
-   $ pip install -r requirements.txt
+   ```bash
+   pip install -r requirements.txt
    ```
 
-2. Run the app
+2. Run the app:
 
+   ```bash
+   streamlit run streamlit_app.py
    ```
-   $ streamlit run streamlit_app.py
-   ```
+
+   It opens at <http://localhost:8501>.
+
+## Develop in GitHub Codespaces
+
+Open the repo in a Codespace. The dev container installs the requirements and starts the app on port 8501 for you.
+
+## License
+
+Apache License 2.0. See [LICENSE](LICENSE).
