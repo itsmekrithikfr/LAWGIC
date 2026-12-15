@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "items": [
   {
    "id": "samsung",
@@ -680,7 +680,7 @@
    "act": "Polish one strong poem and submit it free through Submittable before Dec 15.",
    "url": "https://kenyonreview.org/submit/patricia-grodd/",
    "added": "2026-11-25",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "contact_url": "https://kenyonreview.org/contact/",
    "question": "I'm a high school junior at a U.S. public school on an H-4 dependent visa; is there any citizenship or residency requirement for the Patricia Grodd Poetry Prize?",
    "contact_checked": "2026-11-27"
@@ -707,7 +707,7 @@
    "act": "Register and submit on ieo-official.org before Dec 15, 2026; read the 2026/27 regulations PDF first.",
    "url": "https://ieo-official.org/essaychallenge",
    "added": "2026-11-25",
-   "checked": "2026-12-14"
+   "checked": "2026-12-15"
   },
   {
    "id": "ithaca-hs-invest-2027",
@@ -729,7 +729,7 @@
    "act": "Form a team of 3 to 6 students, ask a teacher to be faculty advisor, and register everyone together with school emails by Dec 15, 2026.",
    "url": "https://www.ithaca.edu/academics/school-business/high-school-investment-competition",
    "added": "2026-11-29",
-   "checked": "2026-12-14"
+   "checked": "2026-12-15"
   },
   {
    "id": "psa-student-poetry27",
@@ -751,7 +751,7 @@
    "act": "Submit one unpublished poem online by Dec 15, 2026.",
    "url": "https://poetrysociety.org/awards/annual-awards/student-poetry-award-2027",
    "added": "2026-11-30",
-   "checked": "2026-12-14"
+   "checked": "2026-12-15"
   },
   {
    "id": "mit-zero-robotics-27",
@@ -774,7 +774,7 @@
    "act": "Recruit three or more teammates, for example from your VEX team, and fill in the registration form linked on the MIT Zero Robotics announcement page by Dec 16.",
    "url": "https://zerorobotics.mit.edu/announcements/87/",
    "added": "2026-11-25",
-   "checked": "2026-12-14"
+   "checked": "2026-12-15"
   },
   {
    "id": "carson-scholars",
@@ -894,6 +894,30 @@
    "url": "https://gama.aero/opportunities-in-ga/aviation-challenge/",
    "added": "2026-12-01",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "thrive-scholars-2027",
+   "name": "Thrive Scholars (6-year program, Class of 2028 cohort)",
+   "org": "Thrive Scholars",
+   "fields": [
+    "policy",
+    "eng",
+    "med"
+   ],
+   "kind": "College access and scholarship-support program for juniors",
+   "deadline": "2026-12-20",
+   "dlabel": "Dec 20, 2026, 11:59 PM PT (recommendations due Jan 18, 2027)",
+   "status": "ok",
+   "tier": "B",
+   "prestige": 6,
+   "diff": "Selective; essays, transcript and counselor recommendation",
+   "hours": "6–10 h",
+   "cost": "Free",
+   "note": "Free 6-year program for high-achieving juniors: summer academies (residential outside its commuter cities), 1:1 advising, and help getting low-loan or no-loan college aid packages. It doesn't give scholarship money itself. Applicants must be juniors at a U.S. high school with an unweighted GPA of 3.60+ and household income of $125,000 or less. The FAQ says applicants do not need to be U.S. citizens or permanent residents.",
+   "act": "If household income is $125,000 or less, submit the application by Dec 20, 2026 and ask your counselor and a teacher for recommendations, which are due Jan 18, 2027.",
+   "url": "https://thrivescholars.org/scholars/how-to-apply/",
+   "added": "2026-12-15",
+   "checked": "2026-12-15"
   },
   {
    "id": "mit-wtp-2027",
@@ -1156,6 +1180,53 @@
    "url": "https://mathkangaroo.org/mks/registration/",
    "added": "2026-11-28",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "college-jumpstart",
+   "name": "College JumpStart Scholarship (Love of Learning / Show Grit cycles)",
+   "org": "College JumpStart Scholarship Fund",
+   "fields": [
+    "writing"
+   ],
+   "kind": "Short-essay scholarship",
+   "deadline": "2026-12-31",
+   "dlabel": "Dec 31, 2026 (next: Mar 31, 2027)",
+   "status": "ask",
+   "tier": "C",
+   "prestige": 1,
+   "diff": "Short essay; open to many applicants",
+   "hours": "1–2 h",
+   "cost": "Free",
+   "note": "Merit-based (not need-based) $1,000 scholarship open to 10th–12th graders, with deadlines four times a year (Dec 31, Mar 31, Jun 30, Sep 30). The FAQ says applicants must be U.S. citizens or legal residents and that international students are not eligible. It does not address visa holders who live in the U.S.",
+   "act": "Ask the fund whether an H-4 visa holder counts as a 'legal resident' before writing the short essay.",
+   "url": "https://www.jumpstart-scholarship.net/faq",
+   "added": "2026-12-15",
+   "checked": "2026-12-15",
+   "contact_url": "https://www.jumpstart-scholarship.net/contact",
+   "question": "Does a high school junior who lives in the U.S. lawfully on an H-4 dependent visa (green card pending) count as a 'legal resident' for the College JumpStart Scholarship?",
+   "contact_checked": "2026-12-15"
+  },
+  {
+   "id": "treasury-hq-student-internship",
+   "name": "U.S. Treasury Headquarters Student Internship Program (Summer 2027)",
+   "org": "U.S. Department of the Treasury, Departmental Offices",
+   "fields": [
+    "policy"
+   ],
+   "kind": "Federal unpaid internship (Washington, D.C.)",
+   "deadline": "2026-12-31",
+   "dlabel": "Applications in December 2026 (confirm the closing date on USAJOBS)",
+   "status": "no",
+   "tier": "X",
+   "prestige": 7,
+   "diff": "Competitive",
+   "hours": "Summer, May–Aug",
+   "cost": "Unpaid; D.C. housing on your own",
+   "note": "An unpaid internship at Treasury headquarters in D.C., open to high school, undergraduate and graduate students. Applicants must be U.S. citizens, so Krithik is not eligible on H-4. Summer interns apply in December through USAJOBS.",
+   "act": "No action needed; listed for completeness because of the citizenship rule.",
+   "url": "https://home.treasury.gov/about/careers-at-treasury/studentinternship-programs/headquarters-student-internship-program",
+   "added": "2026-12-15",
+   "checked": "2026-12-15"
   },
   {
    "id": "think",
@@ -2178,6 +2249,28 @@
    "checked": "2026-11-30"
   },
   {
+   "id": "live-deliberately-2027",
+   "name": "Live Deliberately Essay Contest 2026-27 ('Where's Your Walden?' edition)",
+   "org": "The Walden Woods Project",
+   "fields": [
+    "writing"
+   ],
+   "kind": "Essay contest (cash prize)",
+   "deadline": "2027-01-18",
+   "dlabel": "Jan 18, 2027 (12:00 pm EST)",
+   "status": "ok",
+   "tier": "C",
+   "prestige": 3,
+   "diff": "Moderate; 750-word essay judged within your age group",
+   "hours": "4–6 h",
+   "cost": "Free",
+   "note": "A 750-word essay about your own place of refuge or inspiration, sent with a photo or drawing of it (not judged). The 14-16 and 17-18 age groups each have one $500 winner, who also gets an annotated Walden. Open to youth worldwide aged 14-21; entrants 17 and under need an adult sponsor.",
+   "act": "Ask a teacher or parent to be your adult sponsor, then submit through the online form on walden.org before noon EST on Jan 18, 2027.",
+   "url": "https://www.walden.org/education/essay-contest/",
+   "added": "2026-12-15",
+   "checked": "2026-12-15"
+  },
+  {
    "id": "ar-stock-market-game-spring-2027",
    "name": "Arkansas Stock Market Game, Spring 2027 Session",
    "org": "Economics Arkansas / SIFMA Foundation",
@@ -2382,6 +2475,28 @@
    "contact_url": "https://michiganross.umich.edu/undergraduate/summer-business-academy",
    "question": "Is a U.S. high school junior on an H-4 dependent visa eligible to apply for the Summer Business Academy and its need-based scholarships?",
    "contact_checked": "2026-12-14"
+  },
+  {
+   "id": "sodexo-stop-hunger-youth-grant-2027",
+   "name": "Sodexo Stop Hunger Foundation Youth Grants (Global Youth Service Day 2027)",
+   "org": "Youth Service America / Sodexo Stop Hunger Foundation",
+   "fields": [
+    "policy"
+   ],
+   "kind": "Youth service project grant",
+   "deadline": "2027-01-24",
+   "dlabel": "Jan 24, 2027",
+   "status": "ok",
+   "tier": "C",
+   "prestige": 3,
+   "diff": "Moderate: needs a project plan and 50–100 youth volunteers",
+   "hours": "5–8 h to apply; project 20+ h",
+   "cost": "Free",
+   "note": "$1,000 grants for youth-led projects against childhood hunger, run during Youth Service Month (Apr 9–May 9, 2027) or Global Youth Service Day (Apr 23–25, 2027). Open to ages 5–25 who live in the United States; no citizenship rule is stated. Projects must engage at least 50–100 other youth volunteers. This is a project grant, not a wage, so it isn't paid work.",
+   "act": "Draft a hunger-relief project with a school club or community partner and submit the YSA grant application by Jan 24, 2027.",
+   "url": "https://ysa.org/days/gysd/sodexo/",
+   "added": "2026-12-15",
+   "checked": "2026-12-15"
   },
   {
    "id": "nasa-moon-base-challenge",
@@ -2622,6 +2737,31 @@
    "contact": "mjefferson@digitalresponsibility.org",
    "question": "Does the 'U.S. citizen or legal resident' rule include a high school student living in the U.S. on an H-4 dependent visa with a green card application pending?",
    "contact_checked": "2026-11-30"
+  },
+  {
+   "id": "rotary-6110-step-2027",
+   "name": "Rotary District 6110 Short Term Exchange Program (STEP)",
+   "org": "Rotary District 6110",
+   "fields": [
+    "policy"
+   ],
+   "kind": "Summer youth exchange",
+   "deadline": "2027-01-30",
+   "dlabel": "Jan 30, 2027 (confirm)",
+   "status": "ask",
+   "tier": "C",
+   "prestige": 3,
+   "diff": "Application, home screening and interviews",
+   "hours": "10–15 h to apply; about 2 months in summer",
+   "cost": "About $2,600 (program fee $385 plus airfare and passport)",
+   "note": "A summer exchange for ages 15–19: about a month with a host family abroad, then hosting the exchange partner in Arkansas for about a month. The page says the deadline is January 30 every year but doesn't mention citizenship. On an H-4 visa, any travel abroad also needs checking for visa re-entry before applying.",
+   "act": "Ask the district whether H-4 visa holders can take part, and check with the family's immigration attorney before applying.",
+   "url": "https://www.rotarydistrict6110.org/rotary-short-term-exchange-program.php",
+   "added": "2026-12-15",
+   "checked": "2026-12-15",
+   "contact_url": "https://www.rotarydistrict6110.org/rotary-short-term-exchange-program.php",
+   "question": "Can a Bentonville high school junior on an H-4 dependent visa (not a U.S. citizen or green-card holder) apply for the summer 2027 Short Term Exchange Program, and is the deadline January 30, 2027?",
+   "contact_checked": "2026-12-15"
   },
   {
    "id": "nasa",
@@ -3899,6 +4039,29 @@
    "checked": "2026-12-14"
   },
   {
+   "id": "kaplun-essay-2027",
+   "name": "Morris J. & Betty Kaplun Foundation Essay Contest 2026-27 (Level 2, Grades 10-12)",
+   "org": "Morris J. and Betty Kaplun Foundation",
+   "fields": [
+    "writing",
+    "policy"
+   ],
+   "kind": "Essay contest (scholarship prize)",
+   "deadline": "2027-02-15",
+   "dlabel": "Feb 15, 2027 (11:59 pm PT)",
+   "status": "ok",
+   "tier": "B",
+   "prestige": 4,
+   "diff": "Moderate; national pool, one essay of up to 1,500 words",
+   "hours": "8–12 h",
+   "cost": "Free",
+   "note": "An annual essay contest run by a Jewish foundation; students of any faith can enter. The 2026-27 Level 2 prompt asks how you would work with middle schoolers to build empathy across backgrounds amid polarization, hate speech and disinformation. First place gets $1,800 and five more winners get $500 each; the official entry site says it is open to students 'all over the world'.",
+   "act": "Draft a 1,500-word essay on the Level 2 prompt and submit it through the Click to Enter link on kaplunfoundation.org before Feb 15, 2027.",
+   "url": "https://www.kaplunfoundation.org/essay-contest",
+   "added": "2026-12-15",
+   "checked": "2026-12-15"
+  },
+  {
    "id": "iowa-sstp",
    "name": "University of Iowa Secondary Student Training Program (SSTP)",
    "org": "Belin-Blank Center, University of Iowa",
@@ -4018,6 +4181,31 @@
    "contact_checked": "2026-12-14"
   },
   {
+   "id": "sas-poster-2027",
+   "name": "Streets, Art, SAFE Poster & Film Competition 2026-27",
+   "org": "Streets Are For Everyone (SAFE)",
+   "fields": [
+    "policy"
+   ],
+   "kind": "Poster/PSA video contest (awards and school grants)",
+   "deadline": "2027-02-18",
+   "dlabel": "Feb 18, 2027 (register by Feb 5, 2027)",
+   "status": "ask",
+   "tier": "C",
+   "prestige": 2,
+   "diff": "Low-moderate; team or solo traffic-safety poster or PSA film",
+   "hours": "6–12 h",
+   "cost": "Free",
+   "note": "A high school traffic-safety poster and PSA film competition with special awards (one sponsored by AAA). Some awards carry cash and school art grants (amounts not listed). The nonprofit is in Los Angeles, and the rules don't say whether students outside California can enter or whether citizenship matters.",
+   "act": "Email the organizers to ask whether an Arkansas student can enter, and if so register by Feb 5, 2027.",
+   "url": "https://www.streetsareforeveryone.org/sas-poster",
+   "contact": "S_A_S@StreetsAreForEveryone.org",
+   "question": "Is the Streets, Art, SAFE poster and film competition open to a high school student in Arkansas who is on an H-4 visa, or only to California or Los Angeles-area schools?",
+   "contact_checked": "2026-12-15",
+   "added": "2026-12-15",
+   "checked": "2026-12-15"
+  },
+  {
    "id": "yis-stock-pitch-2027",
    "name": "YIS Global Stock Pitch Competition 2027",
    "org": "Young Investors Society",
@@ -4064,6 +4252,29 @@
    "contact_checked": "2026-11-29",
    "added": "2026-11-29",
    "checked": "2026-11-29"
+  },
+  {
+   "id": "jed-student-voice-2027",
+   "name": "JED Student Voice of Mental Health Award",
+   "org": "The Jed Foundation (JED)",
+   "fields": [
+    "med",
+    "policy"
+   ],
+   "kind": "Award / scholarship",
+   "deadline": "2027-02-19",
+   "dlabel": "Feb 19, 2027 (confirm)",
+   "status": "ok",
+   "tier": "B",
+   "prestige": 6,
+   "diff": "Competitive national award: one high school winner",
+   "hours": "8–12 h",
+   "cost": "Free",
+   "note": "A $3,000 scholarship and a trip to JED's New York gala for one high school student who builds mental-health support in their school community. Open to U.S.-based high school juniors and seniors aged 16 or older; the rules require only U.S. location and don't mention citizenship. The 2026 window ran Jan 26 to Feb 20, and the 2027 dates are not posted yet.",
+   "act": "Check the award page in late January 2027 for the opening date, and start documenting any mental-health or peer-support work at school now.",
+   "url": "https://jedfoundation.org/jeds-student-voice-of-mental-health-awards/",
+   "added": "2026-12-15",
+   "checked": "2026-12-15"
   },
   {
    "id": "isef",
@@ -4923,6 +5134,28 @@
    "url": "https://apply.hnbf.org/students/",
    "added": "2026-12-14",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "aahsff-2027",
+   "name": "All American High School Film Festival 2027 (film competition)",
+   "org": "All American High School Film Festival (AAHSFF)",
+   "fields": [
+    "writing"
+   ],
+   "kind": "Film/video competition (scholarships and prizes)",
+   "deadline": "2027-03-01",
+   "dlabel": "Mar 1, 2027 (free deadline; later paid deadlines Apr 26, May 24, Jul 2)",
+   "status": "ok",
+   "tier": "C",
+   "prestige": 4,
+   "diff": "Moderate-high; competitive national film festival",
+   "hours": "15–40 h",
+   "cost": "Free by Mar 1, 2027; $20–$65 for later deadlines",
+   "note": "The largest U.S. high school film festival, with categories including Broadcast Journalism Feature, Documentary and Micro Movie. Winners can get scholarships and tech prizes (amounts not listed). Films from anywhere in the world are accepted if directors were high school age.",
+   "act": "Make a short documentary or journalism feature on a policy or STEM topic and submit it free by Mar 1, 2027.",
+   "url": "https://www.hsfilmfest.com/rulesandcategories",
+   "added": "2026-12-15",
+   "checked": "2026-12-15"
   },
   {
    "id": "uw-madison-esp-2027",
@@ -5997,6 +6230,28 @@
    "checked": "2026-11-30"
   },
   {
+   "id": "dmtd-video-2027",
+   "name": "Districts Make The Difference National Student Video Contest 2027",
+   "org": "National Special Districts Association / Districts Make The Difference",
+   "fields": [
+    "policy"
+   ],
+   "kind": "Video contest (scholarship)",
+   "deadline": "2027-03-31",
+   "dlabel": "Mar 31, 2027 (confirm; window opens Jan 2)",
+   "status": "ok",
+   "tier": "B",
+   "prestige": 3,
+   "diff": "Low-moderate; 60-second landscape video",
+   "hours": "6–10 h",
+   "cost": "Free",
+   "note": "A 60-second video about how special districts (local governments that provide water, fire, parks and similar services) affect communities. Prizes are $2,000, $1,000 and $500. Open to U.S. high school students in grades 9-12, with no citizenship rule stated; a good fit for local-government policy interest.",
+   "act": "Pick a Benton County special district, film a 60-second landscape video, and submit it between Jan 2 and Mar 31, 2027.",
+   "url": "https://dmtd.specialdistrict.org/video-contest",
+   "added": "2026-12-15",
+   "checked": "2026-12-15"
+  },
+  {
    "id": "state",
    "name": "Boys State / Girls State",
    "org": "American Legion (Arkansas: UCA, Conway)",
@@ -6640,6 +6895,28 @@
    "checked": "2026-11-27"
   },
   {
+   "id": "innerview-ysa-service-awards-2027",
+   "name": "National Community Service Awards (InnerView / Youth Service America)",
+   "org": "InnerView, sponsored by Youth Service America",
+   "fields": [
+    "policy"
+   ],
+   "kind": "Service recognition award (PVSA alternative)",
+   "deadline": "2027-04-15",
+   "dlabel": "Apr 15, 2027",
+   "status": "ok",
+   "tier": "C",
+   "prestige": 2,
+   "diff": "Easy: log hours and activities",
+   "hours": "40–100 service h",
+   "cost": "Free",
+   "note": "A national service-recognition award with Merit (40 h, 4 activities), Honor (60 h, 8 activities) and Ambassador (100 h, 12 activities) tiers. It counts service done June 1, 2026 to April 15, 2027. Free for U.S. students aged 14–24, with no citizenship rule, so it works as an alternative to the PVSA's citizen/green-card requirement.",
+   "act": "Create a free InnerView account and log this school year's service (debate, robotics outreach, volunteering) before Apr 15, 2027.",
+   "url": "https://innerview.org/pages/awards",
+   "added": "2026-12-15",
+   "checked": "2026-12-15"
+  },
+  {
    "id": "nsda-lcq-2027",
    "name": "NSDA Last-Chance Qualifier (online)",
    "org": "National Speech & Debate Association",
@@ -7024,6 +7301,28 @@
    "checked": "2026-12-14"
   },
   {
+   "id": "nylc-yac-2027",
+   "name": "NYLC Youth Advisory Council (2027-29 term)",
+   "org": "National Youth Leadership Council (nylc)",
+   "fields": [
+    "policy"
+   ],
+   "kind": "National youth advisory council",
+   "deadline": "2027-04-30",
+   "dlabel": "Apr 30, 2027 (confirm)",
+   "status": "ok",
+   "tier": "B",
+   "prestige": 6,
+   "diff": "Selective national application",
+   "hours": "6–10 h to apply; 2-year term",
+   "cost": "Free; nylc covers members' travel",
+   "note": "A two-year national youth advisory council focused on community health, education, climate, or civics and democracy, tied to nylc's Youth as Solutions program. Open to U.S.-based students in grades 9–12 who are at least 15, with no citizenship requirement stated. Applications for 2027-29 are open now; the deadline isn't posted, but the last cycle closed April 30.",
+   "act": "Submit the online application linked on the nylc Youth Advisory Council page, framing the essay around civics and democracy or education policy.",
+   "url": "https://nylc.org/youth-advisory-council/",
+   "added": "2026-12-15",
+   "checked": "2026-12-15"
+  },
+  {
    "id": "carleton-clae",
    "name": "Carleton Liberal Arts Experience (CLAE)",
    "org": "Carleton College",
@@ -7096,6 +7395,53 @@
    "checked": "2026-11-27"
   },
   {
+   "id": "ar-historic-places-film",
+   "name": "Arkansas Historic Places Film Prize",
+   "org": "Arkansas Historic Preservation Program (Arkansas Heritage) with Arkansas PBS",
+   "fields": [
+    "policy",
+    "research",
+    "writing"
+   ],
+   "kind": "contest",
+   "deadline": "2027-05-01",
+   "dlabel": "May 1, 2027 (confirm)",
+   "status": "ok",
+   "tier": "C",
+   "prestige": 3,
+   "diff": "Moderate; 5–15 minute non-fiction documentary",
+   "hours": "25–40 h",
+   "cost": "Free",
+   "note": "A 5–15 minute non-fiction documentary contest about an Arkansas historic site more than 50 years old. The Grand Prize and 1st–4th places win cash and a trophy, and films are screened in Little Rock. It is open to grade 5–12 students at any Arkansas school, with no citizenship rule.",
+   "act": "Pick a Benton County historic site and plan a short documentary to submit by May 1, 2027 through Arkansas PBS Student Selects, checking the Historic Places box.",
+   "url": "https://www.arkansasheritage.com/teacher-resources/arkansas-historic-places-film-prize",
+   "added": "2026-12-15",
+   "checked": "2026-12-15"
+  },
+  {
+   "id": "stanford-spinwip-2027",
+   "name": "Stanford SPINWIP (Stanford Physics Internship: Women and Individualized Projects), 2027",
+   "org": "Stanford University Physics Department / KIPAC",
+   "fields": [
+    "research",
+    "math"
+   ],
+   "kind": "Virtual summer research internship",
+   "deadline": "2027-05-01",
+   "dlabel": "~May 1, 2027 (confirm)",
+   "status": "ok",
+   "tier": "B",
+   "prestige": 6,
+   "diff": "Selective; rising juniors and seniors encouraged",
+   "hours": "Summer, part-time online (confirm)",
+   "cost": "Free",
+   "note": "A free, fully virtual summer physics research internship run by Stanford Physics. It is open to students in grades 9–11 at application time, students of any gender, and students outside the U.S., so Krithik is eligible. No stipend is mentioned. The 2027 date isn't posted yet; an aggregator listed a tentative May 1 deadline.",
+   "act": "Join the SPINWIP mailing list on the Stanford page so you hear when the 2027 application opens.",
+   "url": "https://physics.stanford.edu/about/inclusion/spinwip",
+   "added": "2026-12-15",
+   "checked": "2026-12-15"
+  },
+  {
    "id": "mssc-video27",
    "name": "MSSC High School Video Contest (Fall 2026 cycle)",
    "org": "Manufacturing Skill Standards Council",
@@ -7140,6 +7486,28 @@
    "checked": "2026-12-14"
   },
   {
+   "id": "adroit-prizes-2027",
+   "name": "Adroit Prizes for Poetry & Prose 2027",
+   "org": "The Adroit Journal",
+   "fields": [
+    "writing"
+   ],
+   "kind": "Creative writing prize",
+   "deadline": "2027-05-12",
+   "dlabel": "Mid-May 2027 (confirm; 2026 deadline was May 12, reopens Spring 2027)",
+   "status": "ok",
+   "tier": "C",
+   "prestige": 6,
+   "diff": "Very selective; top young-writer prize",
+   "hours": "6–15 h",
+   "cost": "$15 entry fee (fee waiver available)",
+   "note": "One of the most respected prizes for young poets and prose writers. Winners get $200 and publication in The Adroit Journal. Open to all secondary and undergraduate students, international students included.",
+   "act": "Check theadroitjournal.org in March 2027 for the new deadline, then submit and request a fee waiver if needed.",
+   "url": "https://theadroitjournal.org/adroit-prizes/",
+   "added": "2026-12-15",
+   "checked": "2026-12-15"
+  },
+  {
    "id": "ar-harding-pharmacy-camp",
    "name": "Harding College of Pharmacy Camp",
    "org": "Harding University College of Pharmacy",
@@ -7163,6 +7531,32 @@
    "contact": "pharmacy@harding.edu",
    "question": "Can a high school student on an H-4 dependent visa register for the June 2027 Pharmacy Camp?",
    "contact_checked": "2026-11-30"
+  },
+  {
+   "id": "elmira-key-award",
+   "name": "Elmira College Key Award",
+   "org": "Elmira College",
+   "fields": [
+    "policy",
+    "research"
+   ],
+   "kind": "Junior leadership award with a scholarship (counselor nomination)",
+   "deadline": "2027-05-14",
+   "dlabel": "Mid-May 2027 (last cycle May 16); nominations open late January (confirm)",
+   "status": "ask",
+   "tier": "C",
+   "prestige": 2,
+   "diff": "Counselor nomination; 3.0+ GPA and leadership",
+   "hours": "1 h",
+   "cost": "Free",
+   "note": "For juniors nominated by a counselor for academics (3.0+ GPA) and school or community leadership. Recipients get $88,000 ($22,000 a year for four years) if they enroll at Elmira College. The page does not state any citizenship rule.",
+   "act": "If interested in Elmira, ask your counselor to submit the Key Award nomination form after it opens in late January 2027.",
+   "url": "https://www.elmira.edu/affordability/undergraduate-tuition-aid/scholarships/elmira-college-key-award",
+   "added": "2026-12-15",
+   "checked": "2026-12-15",
+   "contact_url": "https://www.elmira.edu/admissions/connect-with-us/find-your-counselor",
+   "question": "Is a high school junior living in the U.S. on an H-4 visa (not a permanent resident) eligible to be nominated for and receive the Elmira College Key Award?",
+   "contact_checked": "2026-12-15"
   },
   {
    "id": "sar-rumbaugh-oration",
@@ -7309,6 +7703,32 @@
    "url": "https://www.jbu.edu/community-events/summer-academy/",
    "added": "2026-11-30",
    "checked": "2026-11-30"
+  },
+  {
+   "id": "usc-cpf-hs-internship-2027",
+   "name": "USC Dornsife Center for the Political Future High School Summer Internship 2027",
+   "org": "USC Dornsife Center for the Political Future (Jesse M. Unruh Institute of Politics)",
+   "fields": [
+    "policy",
+    "writing"
+   ],
+   "kind": "Virtual summer policy internship",
+   "deadline": "2027-05-19",
+   "dlabel": "~May 19, 2027 (confirm; 2027 date not yet posted)",
+   "status": "ask",
+   "tier": "B",
+   "prestige": 5,
+   "diff": "Moderate; 3.5+ unweighted GPA required",
+   "hours": "Late May–mid Aug, part-time",
+   "cost": "Free (no cost listed)",
+   "note": "A fully online summer internship for rising sophomores, juniors and seniors with a 3.5+ GPA and an interest in politics and climate. The page doesn't mention pay, cost, residency or citizenship. The 2026 cycle is closed; an aggregator listed the last deadline as May 19.",
+   "act": "Sign up for the CPF newsletter on the page, and email the question below to confirm eligibility.",
+   "url": "https://dornsife.usc.edu/center-for-political-future/jesse-m-unruh-institute-of-politics/high-school-summer-internship-program/",
+   "added": "2026-12-15",
+   "checked": "2026-12-15",
+   "contact": "unruhins@usc.edu",
+   "question": "Could you confirm whether a high school junior in Arkansas who holds an H-4 visa is eligible for the virtual High School Summer Internship Program in 2027?",
+   "contact_checked": "2026-12-15"
   },
   {
    "id": "ohio-u-summer-law-trial",
@@ -7532,6 +7952,57 @@
    "checked": "2026-12-14"
   },
   {
+   "id": "artba-video-2027",
+   "name": "ARTBA Student Transportation Video Contest 2027",
+   "org": "ARTBA Transportation Development Foundation",
+   "fields": [
+    "eng",
+    "policy"
+   ],
+   "kind": "Video contest (cash prize)",
+   "deadline": "2027-06-02",
+   "dlabel": "Jun 2, 2027 (confirm; 2026 deadline was Jun 2)",
+   "status": "ask",
+   "tier": "C",
+   "prestige": 2,
+   "diff": "Low; video of up to 2.5 minutes",
+   "hours": "5–8 h",
+   "cost": "Free",
+   "note": "A video of up to 2.5 minutes on why transportation infrastructure investment matters and on careers in the industry. K-12 first and second prizes are $500 and $250. The rules page lists no residency or citizenship requirement.",
+   "act": "Confirm the 2027 deadline and that a student on an H-4 visa can enter, then submit under the K-12 group.",
+   "url": "https://artbatdf.org/scholarships-awards/student-video-contest/",
+   "contact_url": "https://artbatdf.org/scholarships-awards/student-video-contest/rules/",
+   "question": "Can a high school student who lives in Arkansas on an H-4 dependent visa (not a citizen or permanent resident) enter and receive a cash prize, and what is the 2027 submission deadline?",
+   "contact_checked": "2026-12-15",
+   "added": "2026-12-15",
+   "checked": "2026-12-15"
+  },
+  {
+   "id": "stuck-at-prom-2027",
+   "name": "Duck Brand Stuck at Prom Scholarship Contest 2027",
+   "org": "Duck Brand (Shurtape Technologies)",
+   "fields": [
+    "eng"
+   ],
+   "kind": "Art/design scholarship contest (duct-tape prom attire)",
+   "deadline": "2027-06-03",
+   "dlabel": "Early Jun 2027 (confirm; 2026 entry window was Mar 25 to Jun 3)",
+   "status": "ask",
+   "tier": "C",
+   "prestige": 2,
+   "diff": "Moderate; design and build an outfit, then community voting",
+   "hours": "30–60 h",
+   "cost": "Duct tape materials (about $50–$150)",
+   "note": "Design and wear prom attire made of duct tape. The Dress and Tux first prizes are $10,000 each, and runners-up get $1,000 scholarships. The 2026 rules require legal U.S. residents aged 14+ in high school (Arkansas not excluded) and don't say whether visa holders count as legal residents.",
+   "act": "Watch duckbrand.com/stuck-at-prom for the 2027 rules in March 2027 and confirm whether H-4 visa holders count as legal residents.",
+   "url": "https://www.duckbrand.com/stuck-at-prom/official-rules",
+   "contact_url": "https://www.duckbrand.com/stuck-at-prom/faqs",
+   "question": "Does a high school student who lives in Arkansas on a valid H-4 dependent visa count as a 'legal resident of the United States' under the Stuck at Prom official rules?",
+   "contact_checked": "2026-12-15",
+   "added": "2026-12-15",
+   "checked": "2026-12-15"
+  },
+  {
    "id": "bowseat",
    "name": "Bow Seat Blue Planet Awareness Contest",
    "org": "Bow Seat Creative Action for Conservation",
@@ -7722,6 +8193,33 @@
    "added": "2026-11-23",
    "seed": true,
    "checked": "2026-12-14"
+  },
+  {
+   "id": "ar-academic-challenge",
+   "name": "Arkansas Academic Challenge Scholarship (Lottery Scholarship)",
+   "org": "Arkansas Division of Higher Education (ADHE)",
+   "fields": [
+    "policy",
+    "eng",
+    "math",
+    "med",
+    "research",
+    "writing"
+   ],
+   "kind": "scholarship",
+   "deadline": "2028-07-01",
+   "dlabel": "Jul 1, 2028 (applies in senior year; annual Jul 1 deadline)",
+   "status": "no",
+   "tier": "X",
+   "prestige": 4,
+   "diff": "Formula-based: 3.0 GPA + test score, or ACT 19+/SAT 990+",
+   "hours": "2–3 h",
+   "cost": "Free (FAFSA required)",
+   "note": "The state's main merit scholarship for students at Arkansas colleges: $2,000 in year 1, $4,000 in years 2–3 and $5,000 in year 4, plus possible need-based Challenge PLUS. Students apply as seniors through ADHE's online system (SAMS). Under the state rule (6 CAR § 391-201) and the ADHE page, applicants must be a U.S. citizen or lawful permanent resident and have lived in Arkansas for 12 months, so an H-4 holder without a green card does not qualify.",
+   "act": "No action now. If the family's green card arrives before summer 2028, apply in SAMS by July 1, 2028.",
+   "url": "https://sams.adhe.edu/Scholarship/details/ACST",
+   "added": "2026-12-15",
+   "checked": "2026-12-15"
   },
   {
    "id": "nsda-academic-all-american",
@@ -9271,12 +9769,355 @@
    "url": "https://math.mit.edu/research/highschool/primes/FAQ.html",
    "added": "2026-12-14",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "cb-national-recognition-program",
+   "name": "College Board National Recognition Program (School Recognition award)",
+   "org": "College Board",
+   "fields": [
+    "math",
+    "research"
+   ],
+   "kind": "Junior-year academic recognition award (no money)",
+   "deadline": null,
+   "dlabel": "Applications open about May 2027 (confirm)",
+   "status": "ok",
+   "tier": "B",
+   "prestige": 3,
+   "diff": "Easy if eligible; based on PSAT/AP scores and GPA",
+   "hours": "1 h",
+   "cost": "Free",
+   "note": "A recognition that colleges can see and use to recruit students. Open to 10th and 11th graders with a GPA of 3.3+ who scored in the top 10% of PSAT/NMSQT takers at their own high school (or earned 3+ on two AP exams by 10th grade). Separate designations exist for first-generation and rural or small-town students. The page says U.S. citizenship is not required, only a permanent U.S. address.",
+   "act": "After October 2026 PSAT scores post, check eligibility in your BigFuture profile and claim the award when the application opens in spring 2027.",
+   "url": "https://bigfuture.collegeboard.org/help-center/what-are-eligibility-requirements-national-recognition-program",
+   "added": "2026-12-15",
+   "checked": "2026-12-15"
+  },
+  {
+   "id": "smc-book-award",
+   "name": "Saint Michael's College Book Award for Community Engagement",
+   "org": "Saint Michael's College (Vermont)",
+   "fields": [
+    "policy"
+   ],
+   "kind": "Junior book award with a full-tuition scholarship (counselor nomination)",
+   "deadline": null,
+   "dlabel": "Counselor nomination in spring 2027; no date posted (confirm)",
+   "status": "ok",
+   "tier": "C",
+   "prestige": 3,
+   "diff": "Counselor nomination, then apply for admission",
+   "hours": "1–2 h",
+   "cost": "Free",
+   "note": "Juniors nominated by their school counselor for community service, commitment to peace and justice, and academic rigor. A small number of recipients get a full-tuition scholarship if they later apply and enroll. The page says it is open to U.S. and international students.",
+   "act": "Ask your school counselor to nominate you for the Saint Michael's Book Award this spring (questions: bookaward@smcvt.edu).",
+   "url": "https://www.smcvt.edu/book-award/",
+   "added": "2026-12-15",
+   "checked": "2026-12-15"
+  },
+  {
+   "id": "sbu-junior-scholarship",
+   "name": "St. Bonaventure University High School Junior Scholarship (Bonnie / Reilly)",
+   "org": "St. Bonaventure University",
+   "fields": [
+    "policy"
+   ],
+   "kind": "Junior nomination scholarship",
+   "deadline": null,
+   "dlabel": "Spring 2027; date not posted (confirm)",
+   "status": "ask",
+   "tier": "C",
+   "prestige": 2,
+   "diff": "Nomination; 92%+ core GPA for Bonnie",
+   "hours": "1 h",
+   "cost": "Free",
+   "note": "Nominated juniors with leadership and a 92%+ core GPA can receive the Bonnie Scholarship ($25,000 a year, $100,000 total). Juniors at 85–91% can receive the Reilly Scholarship ($23,000 a year). Both apply only if the student enrolls at St. Bonaventure. The page does not state a deadline or citizenship rule.",
+   "act": "If St. Bonaventure interests you, ask your counselor to nominate you, and email juniorscholar@sbu.edu to confirm the deadline.",
+   "url": "https://www.sbu.edu/admissions/junior-scholarship",
+   "added": "2026-12-15",
+   "checked": "2026-12-15",
+   "contact": "juniorscholar@sbu.edu",
+   "question": "What is the 2027 nomination deadline for the Junior Scholarship, and is a junior on an H-4 visa (not a permanent resident) attending a U.S. public high school eligible?",
+   "contact_checked": "2026-12-15"
+  },
+  {
+   "id": "dartmouth-book-award",
+   "name": "Dartmouth Alumni Club Book Award",
+   "org": "Dartmouth College Admissions Ambassador Program / local alumni clubs",
+   "fields": [
+    "policy",
+    "research"
+   ],
+   "kind": "Junior book award (school selects; recognition only)",
+   "deadline": null,
+   "dlabel": "Spring 2027; school selects the winner (confirm)",
+   "status": "ask",
+   "tier": "C",
+   "prestige": 3,
+   "diff": "School official selects one junior; no student application",
+   "hours": "1 h",
+   "cost": "Free",
+   "note": "A local Dartmouth alumni club gives a book to one junior per participating school, chosen by a school official for academics and leadership. Winners are passed to Dartmouth Admissions. If a school has no club, its counselor can ask the regional club to add it. The page does not say whether a club serves Northwest Arkansas.",
+   "act": "Ask your counselor whether Bentonville High takes part, and if not, whether they will contact the regional Dartmouth club (aap@dartmouth.edu).",
+   "url": "https://alumni.dartmouth.edu/dartmouth-alumni-club-book-award-program",
+   "added": "2026-12-15",
+   "checked": "2026-12-15",
+   "contact": "aap@dartmouth.edu",
+   "question": "Does any Dartmouth alumni club run the Book Award for high schools in Northwest Arkansas (Bentonville), and how could Bentonville High School's counselor sign up for spring 2027?",
+   "contact_checked": "2026-12-15"
+  },
+  {
+   "id": "live-poets-hs-poetry",
+   "name": "National High School Poetry Contest (Live Poets Society of NJ)",
+   "org": "Live Poets Society (LPS Publishing)",
+   "fields": [
+    "writing"
+   ],
+   "kind": "Poetry contest, rolling quarterly (scholarship)",
+   "deadline": null,
+   "dlabel": "Rolling (quarterly cutoffs Dec 31, Mar 31, Jun 30, Sep 30)",
+   "status": "ok",
+   "tier": "C",
+   "prestige": 2,
+   "diff": "Low; one poem of up to 20 lines per quarter",
+   "hours": "1–3 h",
+   "cost": "Free",
+   "note": "A free quarterly contest taking one poem of up to 20 lines per quarter. Each quarter's Best of Issue wins a $500 scholarship and Editor's Choice wins $100; a yearly Poet of the Year also gets $500. Open to all U.S. high school students.",
+   "act": "Email one unpublished poem of up to 20 lines to the entry address on highschoolpoetrycontest.com; next cutoff is Dec 31, 2026.",
+   "url": "https://www.highschoolpoetrycontest.com/to-enter.html",
+   "added": "2026-12-15",
+   "checked": "2026-12-15"
+  },
+  {
+   "id": "avanza-youth-leadership",
+   "name": "Avanza Youth Leadership",
+   "org": "Avanza Arkansas",
+   "fields": [
+    "policy"
+   ],
+   "kind": "Statewide youth civic leadership cohort",
+   "deadline": null,
+   "dlabel": "2027 deadline not posted (confirm)",
+   "status": "ask",
+   "tier": "C",
+   "prestige": 3,
+   "diff": "Selective by application (small cohorts)",
+   "hours": "About 3–5 months part-time",
+   "cost": "Free",
+   "note": "A free statewide Arkansas program in leadership and civic engagement for ages 14–18, with five virtual sessions, five mentor meetings, a community capstone project and a graduation in Little Rock; two cohorts a year. The page is open to anyone living in Arkansas, but it doesn't mention citizenship or post a 2027 deadline.",
+   "act": "Email Avanza to ask when 2027 cohort applications open and whether there are any citizenship rules.",
+   "url": "https://avanzaarkansas.org/programs/avanza-youth-leadership/",
+   "added": "2026-12-15",
+   "checked": "2026-12-15",
+   "contact": "info@avanzaarkansas.org",
+   "question": "When is the application deadline for the 2027 Avanza Youth Leadership cohorts, and can a Bentonville high school junior on an H-4 visa (not a citizen or green-card holder) apply?",
+   "contact_checked": "2026-12-15"
+  },
+  {
+   "id": "stripe-hs-swe-intern-2027",
+   "name": "Stripe High School Internship, Software Engineering (Summer 2027)",
+   "org": "Stripe",
+   "fields": [
+    "eng",
+    "math"
+   ],
+   "kind": "Paid tech company internship (San Francisco or Seattle)",
+   "deadline": null,
+   "dlabel": "Rolling (no deadline posted)",
+   "status": "no",
+   "tier": "X",
+   "prestige": 8,
+   "diff": "Very selective; needs strong coding portfolio",
+   "hours": "12 weeks full-time, in person",
+   "cost": "Paid $60/hr (not allowed on H-4)",
+   "note": "A 12-week, full-time, in-person software engineering internship for high school students graduating in 2027 or later, paying $60/hour. Applicants must meet employment eligibility requirements, and H-4 status doesn't allow paid work, so Krithik can't take it now.",
+   "act": "Skip for now; revisit only if work authorization (green card) comes through before summer 2027.",
+   "url": "https://stripe.com/careers/listing/high-school-internship-software-engineering-summer-2027/8241260",
+   "added": "2026-12-15",
+   "checked": "2026-12-15"
+  },
+  {
+   "id": "building-u-hs-internship",
+   "name": "Building-U High School Internship",
+   "org": "Building-U",
+   "fields": [
+    "eng",
+    "writing"
+   ],
+   "kind": "Virtual nonprofit internship (year-round)",
+   "deadline": null,
+   "dlabel": "Rolling",
+   "status": "ok",
+   "tier": "C",
+   "prestige": 2,
+   "diff": "Open; low barrier",
+   "hours": "3+ months, flexible",
+   "cost": "Free",
+   "note": "A free online internship for students in grades 9–12, open to students anywhere in the world. Teams include coding, resource R&D, writing, marketing and data privacy. No stipend, so there's no paid-work issue.",
+   "act": "Email internships@building-U.com with a resume and ask for an info session, choosing the Coding Team track.",
+   "url": "https://building-u.com/opportunities/internships/",
+   "added": "2026-12-15",
+   "checked": "2026-12-15"
+  },
+  {
+   "id": "energymag-virtual-internship",
+   "name": "EnergyMag Virtual Research Internship",
+   "org": "EnergyMag (nonprofit)",
+   "fields": [
+    "eng",
+    "research",
+    "writing"
+   ],
+   "kind": "Virtual unpaid research/writing internship",
+   "deadline": null,
+   "dlabel": "Rolling",
+   "status": "ask",
+   "tier": "C",
+   "prestige": 2,
+   "diff": "Moderate; GPA 3.25+, honors science or English",
+   "hours": "~8 h/week (quarter-time) or ~20 h/week (summer half-time)",
+   "cost": "Free (unpaid)",
+   "note": "An unpaid remote internship where students research a renewable-energy-storage company, technology or market and publish a report under their own name. Open to sophomores to seniors with a GPA over 3.25 and an honors science or English class. The page doesn't state citizenship or location rules.",
+   "act": "Fill out the application form on the internships page, or ask the question below through the contact page first.",
+   "url": "https://energymag.net/internships/",
+   "added": "2026-12-15",
+   "checked": "2026-12-15",
+   "contact_url": "https://energymag.net/contact-us/",
+   "question": "Can a high school junior living in Arkansas on an H-4 visa take part in your unpaid remote EnergyMag internship?",
+   "contact_checked": "2026-12-15"
+  },
+  {
+   "id": "borgen-youth-advocate",
+   "name": "The Borgen Project Youth Advocate (remote volunteer)",
+   "org": "The Borgen Project",
+   "fields": [
+    "policy",
+    "writing"
+   ],
+   "kind": "Remote unpaid advocacy volunteer role",
+   "deadline": null,
+   "dlabel": "Rolling (monthly starts)",
+   "status": "ask",
+   "tier": "C",
+   "prestige": 2,
+   "diff": "Open",
+   "hours": "4 h/week for 3 months",
+   "cost": "Free (unpaid)",
+   "note": "An unpaid remote volunteer role lobbying Congress on global poverty policy, described as especially suited to high school students. The page doesn't mention citizenship.",
+   "act": "Send the question below by email, then apply through the Youth Advocate form on the internships page.",
+   "url": "https://borgenproject.org/telecommute-internships/",
+   "added": "2026-12-15",
+   "checked": "2026-12-15",
+   "contact": "hr@borgenproject.org",
+   "question": "Is a U.S. high school student living in Arkansas on an H-4 visa eligible for the unpaid Youth Advocate role?",
+   "contact_checked": "2026-12-15"
+  },
+  {
+   "id": "pasquines-intern-editor",
+   "name": "Pasquines Intern Editor (remote policy newsroom)",
+   "org": "Pasquines (nonprofit U.S. territories policy news)",
+   "fields": [
+    "policy",
+    "writing"
+   ],
+   "kind": "Remote unpaid writing/policy internship",
+   "deadline": null,
+   "dlabel": "Rolling",
+   "status": "ask",
+   "tier": "C",
+   "prestige": 2,
+   "diff": "Needs editing/writing experience",
+   "hours": "Flexible, remote",
+   "cost": "Free (unpaid)",
+   "note": "An unpaid, fully online internship covering federal, court, political, economic and polling affairs for the U.S. territories. It is listed for students and recent graduates, but the page doesn't say whether high school students qualify or mention citizenship.",
+   "act": "Ask through the contact page whether high schoolers are accepted before applying.",
+   "url": "https://pasquines.us/join-us/internships/",
+   "added": "2026-12-15",
+   "checked": "2026-12-15",
+   "contact_url": "https://pasquines.us/contact/",
+   "question": "Do you accept high school juniors (including one on an H-4 visa) as remote Intern Editors, for example on the federal or political affairs desk?",
+   "contact_checked": "2026-12-15"
+  },
+  {
+   "id": "archildrens-job-shadowing",
+   "name": "Arkansas Children's High School Job Shadowing",
+   "org": "Arkansas Children's",
+   "fields": [
+    "med"
+   ],
+   "kind": "Hospital job shadowing (1–3 days)",
+   "deadline": null,
+   "dlabel": "Rolling (apply 4 weeks–3 months before your date)",
+   "status": "ask",
+   "tier": "C",
+   "prestige": 2,
+   "diff": "Open; TB test required",
+   "hours": "1–3 days plus online training",
+   "cost": "Free (TB skin test cost)",
+   "note": "Students 16 and older can shadow a hospital department for 1–3 days after an online training course, with no direct patient care. You register 4 weeks to 3 months ahead and need a recent TB skin test. The page doesn't say whether the Springdale (Arkansas Children's Northwest) campus hosts shadowing.",
+   "act": "Call Arkansas Children's Northwest (479-725-6800) to confirm Springdale shadowing, then submit the registration form and get a TB test.",
+   "url": "https://www.archildrens.org/careers/job-shadowing/high-school-students",
+   "added": "2026-12-15",
+   "checked": "2026-12-15",
+   "contact_url": "https://www.archildrens.org/careers/job-shadowing/high-school-students",
+   "question": "Does the high school job shadowing program place students at Arkansas Children's Northwest in Springdale, and which departments there accept shadowing students?",
+   "contact_checked": "2026-12-15"
+  },
+  {
+   "id": "washington-regional-volunteer",
+   "name": "Washington Regional Medical Center Volunteer Program",
+   "org": "Washington Regional Medical System (Fayetteville)",
+   "fields": [
+    "med"
+   ],
+   "kind": "Hospital volunteer",
+   "deadline": null,
+   "dlabel": "Rolling",
+   "status": "ask",
+   "tier": "C",
+   "prestige": 2,
+   "diff": "Open",
+   "hours": "Flexible",
+   "cost": "Free",
+   "note": "Hospital volunteering at Washington Regional in Fayetteville, about 30 minutes from Bentonville. The page names no teen program or minimum age, and the form asks whether the applicant is 18 or older, so it may be adults only.",
+   "act": "Email the volunteer office to ask whether 16–17-year-old high schoolers can volunteer before submitting the form.",
+   "url": "https://www.wregional.com/main/volunteers-at-washington-regional-medical-center",
+   "added": "2026-12-15",
+   "checked": "2026-12-15",
+   "contact": "volunteer@wregional.com",
+   "question": "Do you accept high school volunteers under 18, and if so, what is the minimum age and are there summer openings?",
+   "contact_checked": "2026-12-15"
+  },
+  {
+   "id": "va-ozarks-student-volunteer",
+   "name": "VA Student Volunteer Program at Veterans Health Care System of the Ozarks (Fayetteville VA)",
+   "org": "U.S. Department of Veterans Affairs, Voluntary Service",
+   "fields": [
+    "med"
+   ],
+   "kind": "Hospital student volunteer",
+   "deadline": null,
+   "dlabel": "Rolling",
+   "status": "ask",
+   "tier": "C",
+   "prestige": 3,
+   "diff": "Open",
+   "hours": "Flexible",
+   "cost": "Free (unpaid)",
+   "note": "The VA student volunteer program places students on medical-center teams in areas such as nursing, pharmacy, research and IT, and volunteers can be nominated for scholarships such as the James H. Parke Memorial award. Age and citizenship rules come from the local Voluntary Service office.",
+   "act": "Call or visit the Fayetteville VA Center for Development and Civic Engagement (Voluntary Service) to ask the question below.",
+   "url": "https://www.volunteer.va.gov/studentprogram.asp",
+   "added": "2026-12-15",
+   "checked": "2026-12-15",
+   "contact_url": "https://www.va.gov/fayetteville-arkansas-health-care/work-with-us/volunteer-or-donate/",
+   "question": "What is the minimum age for student volunteers at the Fayetteville VA, and can a high school student on an H-4 visa volunteer there?",
+   "contact_checked": "2026-12-15"
   }
  ],
  "coverage": {
-  "National merit and leadership scholarships": "2026-11-30",
-  "Scholarships open to juniors (essay, speech, video, art)": "2026-11-30",
-  "Arkansas and Northwest Arkansas": "2026-11-30",
+  "National merit and leadership scholarships": "2026-12-15",
+  "Scholarships open to juniors (essay, speech, video, art)": "2026-12-15",
+  "Arkansas and Northwest Arkansas": "2026-12-15",
   "Public policy, government, law and civics programs and competitions": "2026-12-01",
   "Speech, debate and oratory contests and scholarships": "2026-12-01",
   "Essay and writing contests (policy, history, philosophy, economics, journalism)": "2026-12-01",
@@ -9287,7 +10128,7 @@
   "Medicine, health and biology programs and competitions": "2026-12-14",
   "Business, economics, finance and entrepreneurship competitions": "2026-12-14",
   "Free and selective summer programs at universities": "2026-12-14",
-  "Leadership, service and youth-government programs": "2026-11-30",
-  "Internships and fellowships open to high schoolers": "2026-11-30"
+  "Leadership, service and youth-government programs": "2026-12-15",
+  "Internships and fellowships open to high schoolers": "2026-12-15"
  }
 }
