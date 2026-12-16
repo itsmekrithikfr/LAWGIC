@@ -1,6 +1,6 @@
 {
  "about": "Memory for the daily opportunity researcher. Programs already on the tracker live in data.json; this file records everything else that was checked, so later runs don't repeat the work.",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "rejected": [
   {
    "name": "Optimist International Oratorical Contest",
@@ -2847,9 +2847,9 @@
   {
    "name": "Bay Area Mathematical Olympiad (BAMO)",
    "url": "https://www.bamo.org/faq/",
-   "reason": "Regional Bay Area/West Coast contest; out-of-state spots not guaranteed and homeschool proctoring is required",
-   "recheck_after": "2099-01-01",
-   "date": "2026-12-01"
+   "reason": "BAMO is cancelled for 2027 (bamo.org notice, Nov 30, 2026); organizers point students to OMEGA American Masters of Mathematics instead.",
+   "recheck_after": "2027-09-01",
+   "date": "2026-12-16"
   },
   {
    "name": "Texas A&M SMaRT Camp",
@@ -3704,6 +3704,391 @@
    "reason": "Undergraduate program, not for high schoolers.",
    "recheck_after": "2099-01-01",
    "date": "2026-12-15"
+  },
+  {
+   "name": "Empire Mock Trial (Fall 2026 competitions)",
+   "url": "https://empiremocktrial.org/apply",
+   "reason": "Fall 2026 applications closed June 10 and the competitions (Oct-Nov 2026) are over. It is also fee-driven ($50 application per team plus a $1,250 registration deposit) and needs a school team. The spring online leagues (May 2027) list no deadline.",
+   "date": "2026-12-16",
+   "recheck_after": "2027-03-01"
+  },
+  {
+   "name": "Princeton Model Congress",
+   "url": "http://princetonmodelcongress.com/deadlines-fees",
+   "reason": "The 2026 conference (Nov 19-22, 2026) is over. Registration is by school advisors at $165-180 per delegate, with fee waivers through financial aid. Next early registration likely opens around April 2027.",
+   "date": "2026-12-16",
+   "recheck_after": "2027-04-02"
+  },
+  {
+   "name": "Baker Future Leaders Program (Univ. of Tennessee)",
+   "url": "https://baker.utk.edu/prospective-students/baker-future-leaders-program/",
+   "reason": "Limited to Tennessee residents.",
+   "date": "2026-12-16",
+   "recheck_after": "2099-01-01"
+  },
+  {
+   "name": "MCC U.S. High School Essay Contest",
+   "url": "https://mcc.org/events/high-school-essay-contest",
+   "reason": "Limited to Anabaptist youth or students at Mennonite high schools.",
+   "date": "2026-12-16",
+   "recheck_after": "2099-01-01"
+  },
+  {
+   "name": "Hoover Institution Thomas Sowell Essay Contest",
+   "url": "https://www.hoover.org/thomas-sowell-essay-contest",
+   "reason": "The 2025 cycle closed (Sep 15, 2025) and no 2026-27 cycle is posted. If it returns, it is open to high school students worldwide with a $5,000 prize.",
+   "date": "2026-12-16",
+   "recheck_after": "2027-06-01"
+  },
+  {
+   "name": "Georgetown University Moot Court high school tournament (with NAMC)",
+   "url": "https://gumootcourt.com/elementor-654/",
+   "reason": "Announced for 'spring' with no date, format, deadline or eligibility posted yet.",
+   "date": "2026-12-16",
+   "recheck_after": "2027-01-15"
+  },
+  {
+   "name": "Stimson Center Building a Better US Foreign Policy Student Competition",
+   "url": "https://www.stimson.org/project/testing-assumptions-in-us-foreign-policy/building-a-better-us-foreign-policy-student-competition/",
+   "reason": "For undergraduates only, and the last cycle shown ended in April 2024.",
+   "date": "2026-12-16",
+   "recheck_after": "2099-01-01"
+  },
+  {
+   "name": "Princeton Gerrymandering Project – Great American Map-Off",
+   "url": "https://princetongerrymander.netlify.app/map-contest/",
+   "reason": "One-time contest that ended June 15, 2021.",
+   "date": "2026-12-16",
+   "recheck_after": "2099-01-01"
+  },
+  {
+   "name": "Ninth Circuit Civics Contest",
+   "url": "https://www.ce9.uscourts.gov/civics-contest",
+   "reason": "Limited to students in Ninth Circuit states and territories (Arkansas is in the Eighth Circuit). Not opened; the official flyer listed in search results describes it as open to high school students within the Ninth Circuit.",
+   "date": "2026-12-16",
+   "recheck_after": "2099-01-01"
+  },
+  {
+   "name": "Gilder Lehrman David McCullough Essay Prizes",
+   "url": "https://www.gilderlehrman.org/student-opportunities/david-mccullough-essay-prizes",
+   "reason": "The official page is blocked (robots/Cloudflare). The 2026 deadline of Jun 22, 2026 has passed (per an aggregator). It is for students at Gilder Lehrman Affiliate Schools.",
+   "date": "2026-12-16",
+   "recheck_after": "2027-03-01"
+  },
+  {
+   "name": "Telluride Association Summer Seminar/Program (TASP/TASS) 2027",
+   "url": "https://tellurideassociation.org/our-programs/high-school-students/",
+   "reason": "Several sources in search results say the 2027 seminar is paused with no applications; TASS is already on the known list.",
+   "date": "2026-12-16",
+   "recheck_after": "2027-09-01"
+  },
+  {
+   "name": "Frankly Speaking Speech Competition 2027 (Benjamin Franklin House)",
+   "url": "https://benjaminfranklinhouse.org/education/frankly-speaking-speech-competition/",
+   "reason": "Only for UK upper-secondary schools; school applications closed Dec 4, 2026.",
+   "date": "2026-12-16",
+   "recheck_after": "2099-01-01"
+  },
+  {
+   "name": "National Speech Championship (Belmont University)",
+   "url": "https://nationalspeechchampionship.com/invitation",
+   "reason": "A college individual-events tournament, not for high school students.",
+   "date": "2026-12-16",
+   "recheck_after": "2099-01-01"
+  },
+  {
+   "name": "Florida Blue Key Speech & Debate tournament fee scholarship",
+   "url": "https://www.fbkdebate.org/scholarship",
+   "reason": "Covers fees for the Florida tournament only; the priority deadline (Sep 30) has passed.",
+   "date": "2026-12-16",
+   "recheck_after": "2027-08-01"
+  },
+  {
+   "name": "National Grange Youth Public Speaking Contest",
+   "url": "https://www.nationalgrange.org/youth-young-adult-contests/",
+   "reason": "Requires Grange membership; the Nov 1 deadline has passed.",
+   "date": "2026-12-16",
+   "recheck_after": "2027-09-01"
+  },
+  {
+   "name": "WKU Summer Forensics Institute",
+   "url": "https://www.wku.edu/forensics/sfi.php",
+   "reason": "Official page is outdated (last updated 2021, camp suspended); no 2027 info to verify.",
+   "date": "2026-12-16",
+   "recheck_after": "2027-01-15"
+  },
+  {
+   "name": "Emory National Debate Institute (high school)",
+   "url": "https://barkleyforum.emory.edu/institutes/high-school/index.html",
+   "reason": "The 2027 institute listed is Policy only ($2,200); the Public Forum page is a blank template and no financial aid is stated, so it cannot be verified as a fit.",
+   "date": "2026-12-16",
+   "recheck_after": "2027-01-15"
+  },
+  {
+   "name": "NPDL Tournament of Champions (parliamentary debate)",
+   "url": "https://www.parliamentarydebate.org/npdl-toc",
+   "reason": "The page gives no 2027 dates, eligibility or fees (only 'early April' and a points/at-large bid system); cannot verify.",
+   "date": "2026-12-16",
+   "recheck_after": "2027-01-15"
+  },
+  {
+   "name": "California Freethought Day Speech Scholarship",
+   "url": "https://freethoughtday.org/scholarships-speech/",
+   "reason": "Official site would not load (robots unreachable); eligibility and deadline not verified.",
+   "date": "2026-12-16",
+   "recheck_after": "2027-01-15"
+  },
+  {
+   "name": "The Politic High School Competition (Yale)",
+   "url": "https://thepolitic.org/page/high-school-competition/",
+   "reason": "The 2026 cycle closed (Aug 21, 2026, per an aggregator). The official page shows only winners and no next cycle.",
+   "date": "2026-12-16",
+   "recheck_after": "2027-05-01"
+  },
+  {
+   "name": "Machina High School Essay Competition (Stanford Symbolic Systems Society)",
+   "url": "https://symsyssociety.org/essay-competition",
+   "reason": "The official page would not load (the permission request timed out). An aggregator lists a Jan 1, 2027 deadline and says it is open to secondary students worldwide, but this couldn't be checked on the official page.",
+   "date": "2026-12-16",
+   "recheck_after": "2027-01-15"
+  },
+  {
+   "name": "Yale Foreign Policy Initiative High School Essay Contest",
+   "url": "https://www.yaleforeignpolicy.org/high-school-essay-contest",
+   "reason": "The 2026 entry form is closed and no 2027 deadline is posted. It is open to high school students from all countries (contact info@yfpi.org).",
+   "date": "2026-12-16",
+   "recheck_after": "2027-03-01"
+  },
+  {
+   "name": "Buckley Institute National High School Essay Contest",
+   "url": "https://buckleyinstitute.com/programs/essay-contest/",
+   "reason": "Not accepting submissions now and no deadline posted. It is for American high school students, with no citizenship rule shown (contact info@buckleyinstitute.com).",
+   "date": "2026-12-16",
+   "recheck_after": "2027-05-01"
+  },
+  {
+   "name": "Henry George School Writing & Video Contests (high school division)",
+   "url": "https://www.hgsss.org/2026-contest/",
+   "reason": "The 2026 deadline (Jul 31, 2026) has passed and no 2027 contest is posted. It is open to U.S.-based high school students.",
+   "date": "2026-12-16",
+   "recheck_after": "2027-04-01"
+  },
+  {
+   "name": "Pulitzer Center Local Letters for Global Change",
+   "url": "https://pulitzercenter.org/builder/lesson/local-letters-global-change-pulitzer-center-writing-contest",
+   "reason": "The 2026 deadline (Nov 1, 2026) has passed. It is open to K-12 students worldwide and runs every fall.",
+   "date": "2026-12-16",
+   "recheck_after": "2027-08-15"
+  },
+  {
+   "name": "Naval Horizons Essay Contest",
+   "url": "http://www.navalhorizons.us/",
+   "reason": "The site still shows Contest #6 (2025, Apr-Jun) and no 2026-27 cycle is posted.",
+   "date": "2026-12-16",
+   "recheck_after": "2027-04-01"
+  },
+  {
+   "name": "The Cambridge Tutor Rising Scholars Essay Competition",
+   "url": "https://www.thecambridgetutor.com/essay-competition",
+   "reason": "The free on-time deadline (Nov 30, 2026) has passed; late entries cost GBP 20. It is a commercial tutoring company's lead-generation contest with certificates only.",
+   "date": "2026-12-16",
+   "recheck_after": "2027-01-15"
+  },
+  {
+   "name": "George Washington Legacy Foundation Essay Contest",
+   "url": "https://washingtonlegacyfoundation.org/pages/essay-contest",
+   "reason": "Limited to students at schools in Alexandria, Virginia.",
+   "date": "2026-12-16",
+   "recheck_after": "2099-01-01"
+  },
+  {
+   "name": "Berkman Klein Center x Tech Policy Press Student Essay Contest",
+   "url": "https://cyber.harvard.edu/page/bkc-x-tpp-student-essay-contest-faq",
+   "reason": "Only current Harvard degree-seeking students are eligible.",
+   "date": "2026-12-16",
+   "recheck_after": "2099-01-01"
+  },
+  {
+   "name": "Dreier Roundtable Op-Ed Contest (Claremont McKenna)",
+   "url": "https://drt.cmc.edu/2025/10/02/2025-op-ed-contest/",
+   "reason": "Only CMC and 5C undergraduates are eligible.",
+   "date": "2026-12-16",
+   "recheck_after": "2099-01-01"
+  },
+  {
+   "name": "Fair Tech Policy Proposal Challenge",
+   "url": "https://www.competitionsciences.org/competitions/fair-tech-policy-proposal-challenge-2025/",
+   "reason": "Only the 2025 cycle (deadline Sep 1, 2025) is listed and no later cycle is announced.",
+   "date": "2026-12-16",
+   "recheck_after": "2027-06-01"
+  },
+  {
+   "name": "Carnegie Council International Student/Teacher Essay Contest",
+   "url": "https://www.ethicsandinternationalaffairs.org/online-exclusives/carnegie-council-annual-international-essay-contest",
+   "reason": "Appears discontinued; the last posted contest had a Dec 31, 2012 deadline.",
+   "date": "2026-12-16",
+   "recheck_after": "2099-01-01"
+  },
+  {
+   "name": "RoboBoat 2027",
+   "url": "https://roboboat.org/programs/2027/",
+   "reason": "Registration ran Oct 1-Dec 1, 2026 and is closed (high school teams allowed; $1,500 fee).",
+   "date": "2026-12-16",
+   "recheck_after": "2027-10-01"
+  },
+  {
+   "name": "Battle of the Rockets 2027 (Federation of Galaxy Explorers)",
+   "url": "https://www.galaxyexplorers.org/events-1/battle-of-the-rockets-competition-4",
+   "reason": "Registration closed (Oct 31 or Nov 20, 2026; page inconsistent); event Apr 2-3, 2027 in Virginia.",
+   "date": "2026-12-16",
+   "recheck_after": "2027-08-15"
+  },
+  {
+   "name": "STEM-ED Aerospace Robotics Competition (ARC) 2026-27",
+   "url": "https://www.stemed.org/faq",
+   "reason": "Team registration ($1,200) was due Dec 11, 2026.",
+   "date": "2026-12-16",
+   "recheck_after": "2027-09-01"
+  },
+  {
+   "name": "ASHRAE High School Design Competition 2026-27",
+   "url": "https://www.ashrae.org/communities/student-zone/competitions/2025-2026-ashrae-high-school-design-competition",
+   "reason": "Registration closed Dec 7, 2026 (submissions due Jan 5, 2027); open to ages 13-18 worldwide, no fee. Strong option for next cycle.",
+   "date": "2026-12-16",
+   "recheck_after": "2027-09-01"
+  },
+  {
+   "name": "NAHB Student Competition - Secondary Programs (IBS 2027)",
+   "url": "https://www.nahb.org/why-nahb/types-of-membership/student-chapter-membership/student-competition/nahb-student-competition-secondary-programs",
+   "reason": "Registration closed Oct 13, 2026 and projects were due Dec 15, 2026.",
+   "date": "2026-12-16",
+   "recheck_after": "2027-08-28"
+  },
+  {
+   "name": "Argonne High School Autonomous Vehicle Competition",
+   "url": "https://www.anl.gov/education/high-school-autonomous-vehicle-competition",
+   "reason": "Page still shows the 2026 cycle (registration Jan 9); can't confirm a 2027 cycle, cost or eligibility region.",
+   "date": "2026-12-16",
+   "recheck_after": "2027-01-15"
+  },
+  {
+   "name": "ASM Materials Education Foundation Eisenman Materials Camp",
+   "url": "https://www.asmfoundation.org/students/materials-camps/eisenman/",
+   "reason": "Official page wouldn't load (site blocked access), so dates and eligibility can't be verified.",
+   "date": "2026-12-16",
+   "recheck_after": "2027-01-15"
+  },
+  {
+   "name": "UIUC WYSE Summer Engineering Camps 2027",
+   "url": "https://wyse.grainger.illinois.edu/summer-programs/summer-camps",
+   "reason": "2027 camps, costs and deadlines not posted yet; applications expected Jan-Feb 2027.",
+   "date": "2026-12-16",
+   "recheck_after": "2027-02-01"
+  },
+  {
+   "name": "Space Camp Advanced Space Academy 2027",
+   "url": "https://www.rocketcenter.com/SpaceCamp/AdvancedAcademy",
+   "reason": "Fee-driven open-enrollment camp ($1,899), and the 2027 general scholarship application is already closed.",
+   "date": "2026-12-16",
+   "recheck_after": "2027-09-01"
+  },
+  {
+   "name": "Missouri S&T Nuclear Engineering Summer Camp",
+   "url": "https://nuclear.mst.edu/summercamp/",
+   "reason": "The main page has no 2027 dates, cost or eligibility, and the registration page couldn't be fetched.",
+   "date": "2026-12-16",
+   "recheck_after": "2027-01-15"
+  },
+  {
+   "name": "Cornell University Big Red Math Competition (CUBRMC)",
+   "url": "https://www.bigredmathcomp.org/registration.html",
+   "reason": "2026 competition was Oct 24, 2026 (registration closed Oct 14), in person at Cornell; next cycle is fall 2027.",
+   "date": "2026-12-16",
+   "recheck_after": "2027-08-15"
+  },
+  {
+   "name": "CSAS 2027 Data Challenge (UConn sports analytics, HS/undergrad track)",
+   "url": "https://statds.org/events/csas2027/challenge.html",
+   "reason": "Team registration closed Dec 15, 2026 (submission due Jan 15, 2027); next cycle opens in fall 2027.",
+   "date": "2026-12-16",
+   "recheck_after": "2027-09-15"
+  },
+  {
+   "name": "European Mathematical Cup (15th, 2026)",
+   "url": "https://emc.mnm.hr/",
+   "reason": "Contest window is Dec 12–20, 2026 and is already running; students must take part through a local organiser. Free and open to students worldwide, so worth arranging a local organiser for the December 2027 edition.",
+   "date": "2026-12-16",
+   "recheck_after": "2027-10-01"
+  },
+  {
+   "name": "Oklahoma State University High School Math Day",
+   "url": "https://cas.okstate.edu/mathematics/events_and_conferences/hs_math_day.html",
+   "reason": "Held in October (last listed Oct 7, 2025); no current-cycle date, and eligibility is not stated.",
+   "date": "2026-12-16",
+   "recheck_after": "2027-08-15"
+  },
+  {
+   "name": "MSMS Math Tournament (Mississippi School for Mathematics and Science)",
+   "url": "https://themsms.org/camp/msms-math-tournament/",
+   "reason": "Statewide tournament for Mississippi high schools (Feb 25, 2027).",
+   "date": "2026-12-16",
+   "recheck_after": "2099-01-01"
+  },
+  {
+   "name": "Rochester Pre-College Data Science Challenge (RIT)",
+   "url": "https://www.rit.edu/science/pre-college-competition",
+   "reason": "For Greater Rochester-area students only; the 2026 cycle ended in November.",
+   "date": "2026-12-16",
+   "recheck_after": "2099-01-01"
+  },
+  {
+   "name": "American Mathematics Olympiad (SIU Carbondale / SIMCC)",
+   "url": "https://stemedresearch.siu.edu/events/amo.php",
+   "reason": "Fee-based international contest (only the first 1,000 students are free); 2027 schedule, fees and deadlines not announced, and past sittings were in the fall.",
+   "date": "2026-12-16",
+   "recheck_after": "2027-08-01"
+  },
+  {
+   "name": "International Mathematical Modeling Challenge (IM2C) 2027 – USA round",
+   "url": "https://www.comap.org/contests/immc",
+   "reason": "US entry is by invitation only, for top teams from the fall 2026 HiMCM/MidMCM (already held).",
+   "date": "2026-12-16",
+   "recheck_after": "2027-09-01"
+  },
+  {
+   "name": "Michigan Math and Science Scholars (MMSS) 2027",
+   "url": "https://sites.lsa.umich.edu/mmss/2020-applications/",
+   "reason": "Fee-driven summer course program ($100 application fee plus tuition), not tied to a contest; applications open mid-January.",
+   "date": "2026-12-16",
+   "recheck_after": "2099-01-01"
+  },
+  {
+   "name": "Lehigh University Integration Bee (Apr 22, 2027)",
+   "url": "https://math.cas.lehigh.edu/announcements/inaugural-integration-bee-april-22-2027",
+   "reason": "Announcement does not say whether high school students can enter, or give format or deadline; it is likely in person in Pennsylvania.",
+   "date": "2026-12-16",
+   "recheck_after": "2027-01-15"
+  },
+  {
+   "name": "Manhattan Mathematical Olympiad (Kansas State University)",
+   "url": "https://www.math.ksu.edu/outreach/olympiad/",
+   "reason": "Official page could not be loaded (blocked to automated fetch); unverified.",
+   "date": "2026-12-16",
+   "recheck_after": "2027-01-15"
+  },
+  {
+   "name": "Tennessee Math Tournament (TMT Online / in person, Vanderbilt)",
+   "url": "https://www.tnmathcoalition.org/tmt-online",
+   "reason": "Official pages failed to load or permission timed out; eligibility for out-of-state students unverified.",
+   "date": "2026-12-16",
+   "recheck_after": "2027-01-15"
+  },
+  {
+   "name": "International Data Science Olympiad (IDSOL)",
+   "url": "https://www.idsol.org/",
+   "reason": "Home page gives no eligibility, 2027 dates or entry rules for US high school students; unverified.",
+   "date": "2026-12-16",
+   "recheck_after": "2027-01-15"
   }
  ],
  "sources": [
@@ -9381,6 +9766,986 @@
    "url": "https://www.archildrens.org/-/media/Files/support-us/Job-Shadowing-FAQs.pdf",
    "what": "Arkansas Children's shadowing FAQ",
    "date": "2026-12-15"
+  },
+  {
+   "url": "https://www.socialstudies.org/membership/awards/1787-prize",
+   "what": "NCSS 1787 Prize: grades 11-12 living in the U.S., Mar 31, 2027 deadline, $2,500, one entry per school",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://billofrightsinstitute.org/debating-matters-transatlantic/",
+   "what": "Debating Matters: Transatlantic: grades 9-11, applications close Mar 14, 2027, qualifier Apr 10, DC Nov 4-8, 2027, contact kfort@mybri.org",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://billofrightsinstitute.org/debate-and-leadership-institute/",
+   "what": "BRI Debate & Leadership Institute: rising 10-12, deadline Apr 30, 2027, Jul 19-23, $1,000 tuition with need-based aid",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://kennedyhumanrights.org/our-impact/education/educators/speak-truth-to-power-video-contest/",
+   "what": "Speak Truth to Power video contest: Apr 30, 2027 deadline, grades 6-12 and college, contact email (decoded from the page's protected link)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://oconnorinstitute.org/cc/",
+   "what": "O'Connor Civics Challenge page: grades 6-12, $1,000 prizes, contact info@oconnorinstitute.org",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://oconnorinstitute.org/wp-content/uploads/2027CivicsChallengeRules.pdf",
+   "what": "O'Connor 2027 official rules: submissions through Apr 15, 2027; residents of the 50 states and DC; taxpayer ID or SSN needed for prize",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.legion-aux.org/americanism-essay-contest",
+   "what": "ALA Americanism Essay Contest: topic, grade classes, Apr 15 state-to-division deadline, no citizenship rule stated",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://readpublicforum.com/contest",
+   "what": "The Public Forum Summer Essay Contest: open worldwide, Jul 31, 2027, publication prize only",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://empiremocktrial.org/apply",
+   "what": "Empire Mock Trial application: June 10 deadline, $50 application plus $1,250 deposit",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://empiremocktrial.org/2026-season",
+   "what": "Empire 2026 season dates (fall events over; spring online leagues in May)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "http://princetonmodelcongress.com/deadlines-fees",
+   "what": "Princeton Model Congress 2026 deadlines and fees (conference over), contact pmc@princeton.edu",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://baker.utk.edu/prospective-students/baker-future-leaders-program/",
+   "what": "Baker Future Leaders: Tennessee residents only",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://mcc.org/events/high-school-essay-contest",
+   "what": "MCC essay contest: limited to Anabaptist youth",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.hoover.org/thomas-sowell-essay-contest",
+   "what": "Sowell essay contest: 2025 cycle closed, no new cycle",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://gumootcourt.com/elementor-654/",
+   "what": "Georgetown HS moot court tournament announced, no details",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.stimson.org/project/testing-assumptions-in-us-foreign-policy/building-a-better-us-foreign-policy-student-competition/",
+   "what": "Stimson competition: undergraduates only, last held 2024",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://princetongerrymander.netlify.app/map-contest/",
+   "what": "Great American Map-Off ended in 2021",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://hamilton.ufl.edu/k-12-initiatives/",
+   "what": "UF Hamilton School K-12 page: teacher programs only",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.eduavenues.com/blog/best-pre-law-summer-programs",
+   "what": "Pre-law summer program roundup (YYGS, Boys State, Senate Page; all already known)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.collegetransitions.com/dataverse/summer-programs-law",
+   "what": "Law and politics summer program list (mostly paid pre-college programs)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://highschoolopportunity.org/categories/competitions",
+   "what": "Aggregator list of civics and law competitions, used to find candidates",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://civics.ca11.uscourts.gov/us-courts-civics-contests",
+   "what": "Federal court civics contests by circuit (none for the Eighth Circuit or Arkansas listed)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://blog.modeldiplomat.com/model-un-competitions",
+   "what": "2027 MUN conference dates (school-delegation conferences)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.lumiere-education.com/post/law-competitions-high-school",
+   "what": "BLOCKED: fetch not permitted (permission request timed out), not read",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.gilderlehrman.org/student-opportunities/david-mccullough-essay-prizes",
+   "what": "BLOCKED: robots disallowed, curl returned a stub; not verified",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://scholarscup.org/calendar/",
+   "what": "WSC 2027 U.S. regional rounds: NYC Feb 26-27, Houston Mar 20-21, SF Apr 18-19",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://scholarscup.org/faq/",
+   "what": "WSC eligibility (no nationality limit, Senior division 14+), debate format, fees",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.americanspeech.org/tournament-calendar/",
+   "what": "ASDA 2027 qualifier calendar, online qualifiers, Nationals May 27-29 at UT Dallas",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.americanspeech.org/eligibility/",
+   "what": "ASDA eligibility: ages 12-18; public, private, homeschool and independent students",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.americanspeech.org/faq/",
+   "what": "ASDA FAQ and contact info@americanspeech.org",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.americanspeech.org/wp-content/uploads/2025/12/2025-2026-Handbook-with-Addendum.pdf",
+   "what": "ASDA events (OO, LD, policy, no PF); no citizenship rule",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://benjaminfranklinhouse.org/education/frankly-speaking-speech-competition/",
+   "what": "Frankly Speaking: UK schools only, closed Dec 4, 2026",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.wku.edu/forensics/sfi.php",
+   "what": "WKU SFI page outdated (2021)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://debate.missouristate.edu/camp.htm",
+   "what": "MSDI 2026 dates, costs, PF track, scholarship May 1 priority, contact",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.fbkdebate.org/scholarship",
+   "what": "Florida Blue Key fee scholarship, Sep 30 priority",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.kscholarship.org/2026-speech-contest",
+   "what": "Kyung-Uhn 2026 contest rules, prizes, U.S. residents in grades 9-12",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.kscholarship.org/",
+   "what": "Kyung-Uhn home page: no 2027 announcement yet",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.kscholarship.org/speechcontest",
+   "what": "Kyung-Uhn contest page (navigation only)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.parliamentarydebate.org/npdl-toc",
+   "what": "NPDL-TOC (early April, points/at-large bids), no details",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://barkleyforum.emory.edu/institutes/high-school/index.html",
+   "what": "Emory 2027 Policy institute Jun 1-12, $2,200; no aid listed",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://barkleyforum.emory.edu/institutes/high-school/public_forum.html",
+   "what": "Emory PF page is a blank template",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.speechwire.com/p-calendar.php",
+   "what": "SpeechWire calendar (no Arkansas HS tournaments seen through Jan 30)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.tabroom.com/index/index.mhtml?state=AR&country=&circuit_id=&year=0",
+   "what": "Tabroom Arkansas tournament list: fetch blocked (permission not granted)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://ci.uky.edu/debate/toc/bids/bid-tournaments",
+   "what": "TOC bid list blocked by an anti-bot page",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://nationalspeechchampionship.com/",
+   "what": "National Speech Championship home page",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://nationalspeechchampionship.com/invitation",
+   "what": "National Speech Championship 2026 invitation: college tournament",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.nationalgrange.org/youth-young-adult-contests/",
+   "what": "Grange public speaking: members only, Nov 1 deadline",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.hs3mt.org/",
+   "what": "HS3MT 2027: open to all high school students, Jan 31 deadline, $1,000 prize",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://billofrightsinstitute.org/students/",
+   "what": "BRI student programs list",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://billofrightsinstitute.org/debating-matters-transatlantic/",
+   "what": "DMTA 2027 (D.C. Nov 4-8), grades 9-11, applications close Mar 14, contact",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://billofrightsinstitute.org/debate-and-leadership-institute/",
+   "what": "DLI 2027 Jul 19-23, grades 10-12, $1,000 with need-based aid, deadline Apr 30",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.artl.org/youth",
+   "what": "Arkansas Right to Life oratory contest for juniors and seniors; contact artl@artl.org",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://artl.org/oratory-contest/",
+   "what": "ARTL oratory page failed to load",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://nrlc.org/oratorycontest/",
+   "what": "NRLC oratory page failed to load",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://freethoughtday.org/scholarships-speech/",
+   "what": "CFD speech scholarship page unreachable",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.socialstudies.org/awards/1787-prize",
+   "what": "NCSS 1787 Prize: deadline Mar 31, 2027, grades 11-12 living in the US, $2,500, one entry per school",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://aldevere.com/scholarships/essay-prize/",
+   "what": "Aldevere Research Question Prize: Mar 15, 2027, ages 14-18 in any country, free; company sells programs",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://aldevere.com/scholarships/uk-essay-competitions/",
+   "what": "Aggregator of UK essay prizes (leads: Buckley, McCullough, 1787 Prize via Lumiere list; Aldevere)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.lumiere-education.com/post/economics-essay-competitions-high-school-students",
+   "what": "Aggregator, economics essay list (leads: Buckley, McCullough, 1787 Prize)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://pulitzercenter.org/builder/lesson/fighting-words-poetry-response-current-events-contest-and-workshop",
+   "what": "Fighting Words: K-12 worldwide; 2026 deadline May 10; spring contest",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://pulitzercenter.org/builder/lesson/local-letters-global-change-pulitzer-center-writing-contest",
+   "what": "Local Letters: Nov 1, 2026 deadline passed; K-12 worldwide",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://pulitzercenter.org/education/k-12-programs-and-resources/pulitzer-center-student-contests",
+   "what": "Pulitzer Center contests overview",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://cancerpathways.org/programs/teen-writing-contest/",
+   "what": "Cancer Pathways Teen Writing Contest: Feb 26, 2027, grades 9-12 living in US, affected by cancer",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://plato-philosophy.org/wp-content/uploads/Questions-27-CFS.pdf",
+   "what": "PLATO Questions #27 call: Apr 30, 2027, K-12, HS essays 1,000-2,000 words, no citizenship rule stated",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.yaleforeignpolicy.org/high-school-essay-contest",
+   "what": "YFPI essay contest: 2026 form closed, open to all countries, info@yfpi.org",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://buckleyinstitute.com/programs/essay-contest/",
+   "what": "Buckley Institute HS essay: not accepting submissions",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.aralia.com/writing/david-mccullough-essay-prizes/",
+   "what": "Aggregator: McCullough Prizes deadline Jun 22, 2026, affiliate schools (official page blocked)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.hgsss.org/2026-contest/",
+   "what": "Henry George School 2026 contest: Jul 31, 2026 deadline passed; U.S.-based students",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "http://www.navalhorizons.us/",
+   "what": "Naval Horizons: last contest 2025",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.thecambridgetutor.com/essay-competition",
+   "what": "Cambridge Tutor Rising Scholars: Nov 30, 2026 on-time deadline passed",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://thepolitic.org/page/high-school-competition/",
+   "what": "The Politic HS competition: winners only",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://jutjut.co.uk/opportunities/stanford-symbolic-systems-stanford-symbolic-sy-2026-12-8088896f",
+   "what": "Aggregator: Machina HS essay Jan 1, 2027 (official page blocked)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://symsyssociety.org/machina-submit",
+   "what": "Machina journal (Stanford students); no HS contest details",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://joinsucceed.com/opportunities/competitions/essay",
+   "what": "Aggregator essay list (all known except The Politic)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.principiaeducation.com/writing-contests",
+   "what": "Aggregator writing contests list (leads: Naval Horizons, Cancer Unwrapped)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://scholarshipinfocenter.com/essay-competitions/",
+   "what": "Aggregator, all known",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.karangupta.com/blog/the-0-list-free-opportunities-that-actually-strengthen-a-students-profile",
+   "what": "Aggregator, all known",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.penacad.com/post/the-ultimate-list-of-student-writing-contests",
+   "what": "Aggregator, all known",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://riseglobaleducation.com/blogs/top-research-based-competitions-for-teens-interested-in-ethics-and-philosophy",
+   "what": "Aggregator, no named contests",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://washingtonlegacyfoundation.org/pages/essay-contest",
+   "what": "GWLF essay: Alexandria VA only",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://mcc.org/events/high-school-essay-contest",
+   "what": "MCC essay: Anabaptist only",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://cyber.harvard.edu/page/bkc-x-tpp-student-essay-contest-faq",
+   "what": "BKC x TPP: Harvard students only",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://drt.cmc.edu/2025/10/02/2025-op-ed-contest/",
+   "what": "Dreier op-ed: CMC students only",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.competitionsciences.org/competitions/fair-tech-policy-proposal-challenge-2025/",
+   "what": "Fair Tech Policy Challenge: 2025 only",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.ethicsandinternationalaffairs.org/online-exclusives/carnegie-council-annual-international-essay-contest",
+   "what": "Carnegie Council essay contest: 2012, defunct",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.carnegiecouncil.org/about/news/press-release/contest-guidelines",
+   "what": "Carnegie Council contest checklist, undated",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.csis.org/blogs/smart-global-health/answering-your-questions-about-essay-competition",
+   "what": "CSIS global health essay: 2009, defunct",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://anca.org/knights-facing-history-sponsor-genocide-commemoration-essay-contest-for-high-school-college-students/",
+   "what": "Armenian Genocide essay contest: 2016, outdated",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://robosub.org/programs/2027/",
+   "what": "RoboSub 2027 dates, Apr 1 registration deadline, $1,750 fee, high school eligibility",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://robonation.org/programs/robosub/",
+   "what": "RoboSub eligibility (high school/undergrad/grad); contact page",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://roboboat.org/programs/2027/",
+   "what": "RoboBoat 2027 registration closed Dec 1, 2026",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.robofest.net/images/2627/General2027_V2.pdf",
+   "what": "Robofest 2027 general rules: divisions, Apr 12 video qualifier, fees, international and US Open eligibility, World Championship",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.galaxyexplorers.org/events-1/battle-of-the-rockets-competition-4",
+   "what": "Battle of the Rockets 2027 date, fees, closed registration",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.rocketbattle.org/competition.html",
+   "what": "Battle of the Rockets overview (universities and high schools)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.same.org/camps/",
+   "what": "SAME 2027 camps: dates, Mar 10 deadline, fees, U.S. citizenship required",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://nuclear.mst.edu/summercamp/",
+   "what": "Missouri S&T nuclear camp (no 2027 details)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://iep.nd.edu/",
+   "what": "Notre Dame IEP 2027 session dates, rising seniors",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://iep.nd.edu/apply/",
+   "what": "Notre Dame IEP Apr 15, 2027 deadline, juniors, contact iep@nd.edu",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://summersession.nd.edu/apply/visiting-students-application-instructions/application-instructions-introduction-to-engineering-program/",
+   "what": "IEP application instructions",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.mines.edu/undergraduate-admissions/summer-mines-engineering-training-summet-program/",
+   "what": "SUMMET 2027 dates, free, 'only open to U.S. students', contact jimmy.pak@mines.edu",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.mtu.edu/syp/discover/scholarships/",
+   "what": "Michigan Tech SYP scholarships (mostly location-limited)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://eng.vt.edu/ceed/ceed-pre-college-programs/c-tech2.html",
+   "what": "C-Tech2 2027 dates, Mar 7 deadline, rising 11-12, contact amiddleton@vt.edu",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://opportunities.caregiving.vt.edu/SummerCamps/Camp/Details/316",
+   "what": "C-Tech2 camp listing (ages 16-18, contact ctech2@vt.edu)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://eng.vt.edu/ceed/ceed-pre-college-programs/imagination.html",
+   "what": "VT Imagination camp (grades 7-8 only, not eligible)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://youthawards.need.org/project-guidelines/",
+   "what": "NEED Youth Awards Apr 15 deadline, levels, contact info@need.org",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.okanagancollege.ca/spaghetti-bridge",
+   "what": "Okanagan spaghetti bridge contest Feb 19, 2027 (in person in Canada; not pursued)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://nsbe.org/programs/pci-competitions/",
+   "what": "NSBE pre-college competitions list (no eligibility details)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.ansi.org/standards-news/all-news/10-30-26-would-you-trust-it-ansi-2027-student-paper-competition-launches",
+   "what": "ANSI 2027 Student Paper Competition: theme, Jun 11 deadline, $1,000 HS prize, contact",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://roar.berkeley.edu/",
+   "what": "Berkeley ROAR autonomous racing (no 2027 high school details)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.aeroed.ai/news/aerospace-competitions-for-high-school-students/",
+   "what": "Aggregator of 2026-27 aerospace competitions (all already known)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.stemed.org/arc",
+   "what": "STEM-ED Aerospace Robotics Competition overview",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.stemed.org/faq",
+   "what": "STEM-ED ARC Dec 11, 2026 deadline, $1,200 fee, nationals May 21-22, 2027",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.anl.gov/education/high-school-autonomous-vehicle-competition",
+   "what": "Argonne HS AV competition (2026 cycle info only)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.concrete.org/students/studentcompetitions/eggprotectiondevicecompetition.aspx",
+   "what": "ACI Egg Protection Device competition (registration closed; eligibility not stated)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.stonybrook.edu/garcia/summer-program/eligibility.html",
+   "what": "Garcia program eligibility; accepts international students legally present in US",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.stonybrook.edu/garcia/summer-program/apply.html",
+   "what": "Garcia 2027 Feb 22 deadline, dates, fees",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.nahb.org/why-nahb/types-of-membership/student-chapter-membership/student-competition/nahb-student-competition-secondary-programs",
+   "what": "NAHB secondary competition 2026-27 deadlines (passed)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.competitionsciences.org/2026/10/27/9-competitions-for-aspiring-engineers/",
+   "what": "Aggregator: 9 engineering competitions",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.ashrae.org/communities/student-zone/competitions",
+   "what": "ASHRAE competitions list (high school competition exists)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.ashrae.org/communities/student-zone/competitions/2025-2026-ashrae-high-school-design-competition",
+   "what": "ASHRAE HS design competition: Dec 7 registration (passed), Jan 5 submission, prizes, ages 13-18",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.electrathonamerica.org/competition/",
+   "what": "Electrathon format and divisions (no regional/date info)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://tickle.utk.edu/mse/materials-camp/",
+   "what": "UTK free materials day camp Jul 5-9, 2027 (commuter, Tennessee; not pursued)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.asmboston.org/2027-materials-experience.html",
+   "what": "ASM Boston one-day materials experience (Massachusetts; not pursued)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://rocketcenter.com/scholarships/",
+   "what": "Space Camp general scholarship closed for 2027",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.rocketcenter.com/SpaceCamp/AdvancedAcademy",
+   "what": "Advanced Space Academy ages 15-18, $1,899",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://wyse.grainger.illinois.edu/summer-programs/summer-camps",
+   "what": "UIUC WYSE camps; 2027 application not open yet",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.kipr.org/botball/regions",
+   "what": "Botball 2026-27 regions (Oklahoma, Texas, St. Louis; already reviewed earlier)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.usdronesoccer.org/join",
+   "what": "US Drone Soccer registration page (no eligibility or date details)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.usdronesoccer.org/usdronesoccereventregistration",
+   "what": "US Drone Soccer event submission form (no event list)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.contest.comap.com/undergraduate/contests/mcm/instructions.html",
+   "what": "MCM/ICM 2027 rules: Jan 28–Feb 1 contest, registration before 3pm ET Jan 28, $100/team, HS students allowed, advisor required",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.comap.org/contests/mcm-icm",
+   "what": "MCM/ICM 2027 dates; open to high school and undergraduates; international",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.omegausa.org/programs/amm-local",
+   "what": "AMM Local: Jan 17, 2027, grades 8–12, 50+ sites, no qualifier needed",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://omegausa.regfox.com/ammlocal2027",
+   "what": "AMM-L 2027 registration: rolling, Missouri State (Springfield) site listed, no AR/OK site",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.omegausa.org/programs/amm-national",
+   "what": "AMM National: May 28–31, 2027 Denver, grades 10–12, cash prizes, application coming soon",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.omegausa.org/regulations",
+   "what": "AMM regulations: no citizenship rule stated; cash prizes need paperwork",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.omegausa.org/about/contact",
+   "what": "OMEGA contact: amm@omegausa.org for competitions",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.bamo.org/2026-11-30-onhold/",
+   "what": "UPKEEP FLAG: BAMO (on known list) is CANCELLED for 2027 (posted Nov 30, 2026); organizers point to AMM-L/AMM-N instead",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://cemc.uwaterloo.ca/contests/ctmc",
+   "what": "CTMC 2027: in-school Apr 14+, order by Apr 12, $50/school, teams of 6",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://mathcontest.uh.edu/",
+   "what": "UH Math Contest Jan 30, 2027; open to all middle/high school students; registration from Jan 6",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://mathcontest.uh.edu/questions.html",
+   "what": "UH Math Contest contacts (jjmorgan@uh.edu, jmarsala@central.uh.edu)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.pittstate.edu/math/math-relays.html",
+   "what": "Pitt State Math Relays Apr 13, 2027; rules, $1/event; deadline shown is out of date",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.pittstate.edu/math/",
+   "what": "Pitt State math dept: no relays contact email",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://math.missouristate.edu/relays.htm",
+   "what": "Missouri State Pummill Math Relays Apr 13, 2027",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://math.missouristate.edu/PummillRules.htm",
+   "what": "Pummill Relays rules; deadline sent to schools",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://mathematics.ku.edu/msam-math-competition-information",
+   "what": "KU MSAM competition (2026: Apr 11); cash prizes need SSN/visa authorization; contact yshen@ku.edu",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.bigredmathcomp.org/registration.html",
+   "what": "Cornell CUBRMC Oct 24, 2026 (passed)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://statds.org/events/csas2027/",
+   "what": "CSAS 2027 symposium dates and data challenge timeline",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://statds.org/events/csas2027/challenge.html",
+   "what": "CSAS 2027 data challenge: HS/undergrad track, registration closed Dec 15, 2026",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://emc.mnm.hr/",
+   "what": "EMC 15th edition Dec 12–20, 2026; free; contact emc@mnm.hr",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://emc.mnm.hr/competition/rules-of-emc-for-participants/",
+   "what": "EMC rules: worldwide high school students via local organiser",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://cas.okstate.edu/mathematics/events_and_conferences/hs_math_day.html",
+   "what": "OSU HS Math Day (October)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://math.okstate.edu/28-high-school-math-contest",
+   "what": "OSU HS math contest page (no details)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://themsms.org/camp/msms-math-tournament/",
+   "what": "MSMS Math Tournament Feb 25, 2027, Mississippi statewide",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.rit.edu/science/pre-college-competition",
+   "what": "RIT Pre-College Data Science Challenge (Rochester area, fall)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://stemedresearch.siu.edu/events/amo.php",
+   "what": "SIU/SIMCC American Mathematics Olympiad (2027 TBA, fees)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.comap.org/contests/immc",
+   "what": "IM2C 2027: US round by invitation via HiMCM",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://sites.lsa.umich.edu/mmss/2020-applications/",
+   "what": "MMSS application fee, opens mid-January",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://sites.lsa.umich.edu/mmss/apply-to-the-mmss-program/",
+   "what": "MMSS application process (rolling review)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://math.cas.lehigh.edu/announcements/inaugural-integration-bee-april-22-2027",
+   "what": "Lehigh Integration Bee Apr 22, 2027 (HS eligibility unclear)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://csm.fresnostate.edu/math/activities-and-events/news-and-events/hs-bee/index.html",
+   "what": "Central Valley Integration Bee (California, no 2027 info)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.idsol.org/",
+   "what": "IDSOL home page (no eligibility info)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.mathleague.com/index.php/annualcontestinformation/contestschedules",
+   "what": "The Math League HS contest schedule 2026-27 ($100/school, 6 contests); not added",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://live.poshenloh.com/math-contests",
+   "what": "Aggregator list of regional contests (lead source)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.stemforothers.org/blog/math-competitions-for-high-school-students",
+   "what": "Aggregator list (lead source)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.lumiere-education.com/post/statistics-competitions-high-school-students",
+   "what": "Aggregator list of statistics competitions (lead source)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.omegalearn.org/high-math-contests",
+   "what": "Aggregator list (lead to American Masters of Mathematics)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://artofproblemsolving.com/math-competitions-list",
+   "what": "AoPS contest list (lead source)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.math.ksu.edu/outreach/olympiad/",
+   "what": "BLOCKED: robots-disallowed; Manhattan Math Olympiad unverified",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.tnmathcoalition.org/tmt-in-person",
+   "what": "BLOCKED: permission request timed out",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.tnmathcoalition.org/tmt-online",
+   "what": "BLOCKED: site client error",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://zerorobotics.mit.edu/announcements/87/",
+   "what": "ZR 2027 registration deadline Dec 16, 2026; program dates",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://carsonscholars.org/programs/scholarship-program/",
+   "what": "Carson nomination Dec 16 11:59 PM EST; application Jan 13; eligibility; info@carsonscholars.org",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.sju.edu/departments/dss/analyticscompetition",
+   "what": "SJU registration Dec 18, 2026; round dates; contact",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.sju.edu/departments/dss/analyticscompetition/rules-and-guidelines",
+   "what": "SJU rules: no eligibility details",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.hoover.org/1776-reimagined-revolution-without-declaration",
+   "what": "Hoover deadline Dec 18, 2026 11:59 pm PT; eligibility",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://gama.aero/opportunities-in-ga/aviation-challenge/",
+   "what": "GAMA registration Dec 18; team rules; 150-school cap",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://gama.aero/wp-content/uploads/ADC-2027-Preliminary-Schedule-FAQs.pdf",
+   "what": "GAMA 2027 schedule: entries due Apr 23, 2027",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://thrivescholars.org/scholars/how-to-apply/",
+   "what": "Thrive deadline Dec 20, 2026; recs Jan 18; income cap",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://thrivescholars.org/scholars/eligibility/faqs/",
+   "what": "Thrive: citizenship/PR not required",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://wtp.mit.edu/application/",
+   "what": "WTP-ME deadline Dec 21, 2026; eligibility",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://mitmh2027.com/",
+   "what": "Mystery Hunt: in-person teams register before Dec 21; Jan 15-18, 2027",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://stemnext.org/ai-innovation-challenge/",
+   "what": "STEM Next deadline Dec 21, 2026 11:59 PM ET (extended)",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://stemnext.org/wp-content/uploads/2026/08/2026-AI-Innovation-Challenge-STEM-Next-Official-Contest-Rules-.pdf",
+   "what": "STEM Next official rules: program-based eligibility, no youth citizenship rule",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://yipinstitute.org/fellowship",
+   "what": "YIP Winter 2027 deadline Dec 23 11:59 PM PST; decisions Jan 6; not open to international",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://usaco.org/",
+   "what": "USACO 2026-27 schedule: first contest Jan 8-11, 2027",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://modelarableague.ncusar.org/conferences/ualrmal/",
+   "what": "AHSMAL Feb 26-27, 2027; no registration deadline/fees posted",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.americanphilosophyolympiad.org/",
+   "what": "APO 2027 TBA; US citizen/PR required",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://geraldrfordfoundation.org/student-writing-challenge",
+   "what": "Ford deadline Mar 12, 2027 5 PM EDT; 2027 prompt; prizes",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://sites.gatech.edu/isye-apstat/",
+   "what": "GT olympiad: only 2026 dates",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://sites.gatech.edu/isye-apstat/faq/",
+   "what": "GT FAQ: open to everyone, no eligibility details",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.broweryouthawards.org/programs/brower-youth-awards/apply/",
+   "what": "Brower: still 2026 cycle",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.nei.nih.gov/about/education-and-outreach/eye-future-teen-video-contest/eligibility-criteria-rules-and-requirements",
+   "what": "NEI: cash prizes US citizen/PR only; 2026 dates",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.onsc.us/aegis",
+   "what": "ONSC: no 2027 AEGIS info",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://fayjones.uark.edu/news-and-events/design-camp.php",
+   "what": "Fay Jones Advanced Design Camp June 13-25; no fees/dates",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.fpri.org/about/internships/",
+   "what": "FPRI summer 2027 opens Feb 8, 2027; no nationality restriction",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://engineering.tamu.edu/aerospace/prospective-students/undergraduate/camp-soar.html",
+   "what": "Camp SOAR 2027 sessions, opens Jan 1, 2027",
+   "date": "2026-12-16"
   }
  ],
  "queries": [
@@ -15319,6 +16684,850 @@
   {
    "q": "Arkansas Children's job shadowing high school students application",
    "date": "2026-12-15"
+  },
+  {
+   "q": "Telluride Association Summer Program TASP 2027 application deadline sophomores juniors",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Princeton Model Congress 2026 high school conference dates registration",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Empire Mock Trial 2027 high school competition registration",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "empiremocktrial.org 2026 season tournament New York Chicago San Francisco dates application",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "high school model diplomacy simulation competition 2027 national teams foreign policy crisis",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Yale Model Government 2027 high school conference",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "university undergraduate moot court invitational for high school students 2027 spring",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "\"Speak Truth to Power\" video contest 2027 high school RFK Human Rights deadline",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Model G20 OR \"model European Union\" high school summit 2027 students apply",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "national security essay contest high school students 2027 prize submit deadline",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Lions Club student speaker contest 2027 Arkansas district high school scholarship",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "constitutional law essay or brief writing competition high school 2027 law firm OR bar foundation national scholarship",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "George W. Bush Presidential Center OR Bush Institute high school students program 2027 apply",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "law competitions for high school students 2026-2027 list moot court mock trial essay",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "\"high school\" \"mock trial\" summer institute 2027 free OR scholarship law school residential application juniors",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "federal agency youth advisory council 2027 high school students apply government policy teens",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "high school redistricting OR gerrymandering competition students map drawing 2027 math democracy contest",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "\"Model Organization of American States\" OR \"Model NATO\" OR \"Model African Union\" high school 2027",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Hamilton School University of Florida high school summer program 2027 civic",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Institute of Politics high school students program 2027 apply university \"high school\" fellows OR summit politics",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Tennessee Institute of American Civics OR Baker School high school summer academy 2027 application",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Bill of Rights Institute students program 2027 high school fellowship OR seminar OR essay apply",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "\"Supreme Court\" summer institute high school students 2027 free selected nationwide \"constitutional\" seminar Washington",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "immigration policy OR refugee essay contest high school students 2027",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "\"Knowledge for Freedom\" summer seminar 2027 high school rising seniors free application",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Stanford OR NYU OR Brown OR Duke OR UChicago \"undergraduate law\" high school essay competition 2027",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "\"high school\" \"public policy\" competition 2027 university-hosted team policy proposal pitch finals spring registration open",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Hoover Institution Thomas Sowell essay contest high school 2027 deadline",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "American Legion Auxiliary Americanism essay contest 2026-2027 grades 9-12 rules Arkansas",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "democracy OR \"rule of law\" essay contest 2027 high school students cash prize open nationwide new contest",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "high school \"policy debate\" OR \"civics\" scholarship competition 2027 Washington DC finals \"all expenses paid\" juniors",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "David McCullough essay contest 2027 high school",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Ninth Circuit OR Eighth Circuit federal court civics contest high school 2027 essay video",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "think tank essay contest high school students 2027 policy prize Acton OR Cato OR Mackinac OR Heartland OR \"Foundation for Government Accountability\"",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "\"Council on Foreign Relations\" OR \"Wilson Center\" OR \"Stimson\" high school students program OR competition 2027",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "European Union delegation OR NATO OR \"Japan Society\" essay contest high school students United States 2027 (not run: shared search budget exhausted)",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Anne Frank Center OR \"Holocaust Museum\" upstander OR human rights youth award high school 2027 national apply (not run: shared search budget exhausted)",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "World Scholar's Cup 2027 debate round registration high school eligibility",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Masonic Grand Lodge oratorical contest high school scholarship 2027",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "John Brown University OR Harding University OR Ouachita high school speech debate tournament 2027",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "American Speech and Debate Association ASDA eligibility rules high school competitors national championship scholarship",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Modern Woodmen of America school speech contest high school grades 2027",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "\"Original Oratory\" OR \"persuasive speaking\" national online competition 2027 high school scholarship prize foundation",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Odd Fellows Rebekahs United Nations Pilgrimage for Youth Arkansas 2027 speech",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Florida Forensic Institute 2027 scholarship financial aid speech debate",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Western Kentucky University summer forensics institute 2027 high school speech scholarship",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Kansas Debate Institute OR \"Missouri State\" summer debate institute 2027 high school scholarship public forum",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "National Parliamentary Debate League high school 2027 national championship online tournaments",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "high school speech contest 2027 \"$1,000\" OR \"$2,500\" scholarship winner public speaking topic submission \"grades 9-12\" -essay",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Arkansas Lions OR Elks OR Kiwanis OR Exchange Club \"speech contest\" high school 2027",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "freethoughtday.org speech scholarship high school eligibility deadline",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Kyung Uhn Scholarship Speech Contest 2027 topic deadline",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Emory National Debate Institute 2027 public forum scholarship application",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "National Junior Forensic League OR \"Sunflower\" OR \"Heart of America\" speech debate tournament 2027 Public Forum Kansas City",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Toastmasters District 57 OR \"District 16\" youth speech contest 2027 high school",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "national high school public speaking competition 2027 finals scholarship \"international students\" OR \"all students\" speech video entry",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Daughters of the American Revolution OR \"Colonial Dames\" OR \"Society of the Cincinnati\" high school oratory OR speech contest 2027",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "\"Congressional Debate\" national invitational 2027 high school \"Tournament of Champions\" OR \"national championship\" Congress students scholarship",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "National Grange youth public speaking contest 2027 high school rules",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Knights of Pythias OR Civitan OR Ruritan OR Jaycees public speaking contest high school scholarship 2027",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "nhsdlc national championship 2027 public speaking original oratory United States registration",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "\"National Speech Championship\" 2027 high school dates location events",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "\"public forum\" tournament 2027 \"scholarship\" prize winners high school online free entry nonprofit",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Bill of Rights Institute OR \"National Constitution Center\" OR \"Federalist Society\" high school debate competition 2027 prize",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "science communication speech competition high school 2027 \"three minute\" OR \"pitch your research\" students award",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Bill of Rights Institute \"Debate & Leadership Institute\" 2027 application",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "\"Debating Matters\" TransAtlantic Bill of Rights Institute 2027 students apply",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "high school debate program funded travel international debate exchange 2027 apply US students \"no cost\" speech",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "high school \"oratory contest\" 2027 entry deadline February OR March university hosted scholarship \"high school students\" nationwide",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Arkansas Right to Life oratory contest 2027 high school",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "National Right to Life Jane B. Thompson oratory contest 2027 rules eligibility",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Northwest Arkansas high school speech contest 2027 scholarship Fayetteville OR Rogers OR Springdale oratory (not run: shared search budget exhausted)",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Indian American OR South Asian youth speech competition 2027 high school United States scholarship (not run: shared search budget exhausted)",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "\"Lincoln-Douglas\" OR \"public forum\" OR \"oratory\" competition 2027 \"law school\" hosted high school students prize university (not run: shared search budget exhausted)",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "\"high school essay competition\" 2027 undergraduate law review OR political review \"submissions\" deadline February 2027",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Holland & Knight Holocaust Remembrance Project essay contest 2027",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "New York Times Learning Network student editorial contest 2027",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "SymSys Society Machina high school essay competition Stanford deadline",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "\"essay competition\" high school 2027 \"philosophy of mind\" OR \"cognitive science\" OR \"artificial intelligence\" undergraduate society Stanford OR MIT OR Harvard",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "high school student essay contest 2027 \"national security\" OR \"foreign policy\" OR \"diplomacy\" prize scholarship deadline spring 2027 -AFSA",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "\"essay contest\" 2027 high school \"energy policy\" OR \"climate policy\" OR \"water policy\" students cash prize grades 9-12",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "\"student essay contest\" 2027 \"high school\" historical society OR museum national \"Civil War\" OR \"Revolutionary War\" OR \"World War I\" prize",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Naval Horizons Essay Contest high school 2027",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Cancer Unwrapped Teen Writing Contest 2027 deadline",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Bill of Rights Institute \"Being an American\" essay contest 2027",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "economics essay prize 2027 \"secondary school students\" international entries free \"Institute\" OR \"Foundation\" deadline March OR April 2027 -\"John Locke\"",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "\"high school\" \"essay contest\" 2027 Constitution OR \"free speech\" OR \"civil liberties\" foundation $10,000 OR $5,000 first prize deadline",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "student journalism contest 2027 high school \"news story\" OR \"investigative\" award national open individual students no school membership",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "AHEPA national essay contest 2027 high school students",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Armenian Genocide essay contest high school 2027 national ANC OR AYF",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Pulitzer Center student contest 2027 high school writing reporting",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Pulitzer Center \"Local Letters for Global Change\" 2026 contest guidelines deadline eligibility",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Pulitzer Center \"Fighting Words\" poetry contest 2027 guidelines eligibility",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "philosophy essay contest high school 2027 \"PLATO\" OR \"Philosophy Learning and Teaching Organization\" OR \"Squire Family Foundation\" students",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Henry George essay contest high school students 2027 economics land",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "\"Truman Library\" OR \"Eisenhower Foundation\" OR \"Reagan Foundation\" OR \"LBJ\" high school essay contest 2026-2027 national",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "PLATO high school philosophy essay contest 2027 deadline prompt",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "\"op-ed contest\" OR \"opinion writing contest\" high school students 2027 prize national OR statewide Arkansas",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "\"essay competition\" 2027 high school \"public health\" OR \"health policy\" university school of public health prize students",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "\"technology ethics\" OR \"tech policy\" OR \"digital rights\" essay contest high school students 2027 prize submission",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "White House Historical Association student essay contest 2027 high school",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Prindle Institute OR \"Carnegie Council\" high school ethics essay contest 2027",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "\"high school\" essay contest 2027 \"nuclear\" OR \"arms control\" OR \"peace\" foundation national prize students deadline",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Carnegie Council international essay contest 2026 OR 2027 deadline students all ages",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "\"essay contest\" high school 2026-2027 \"U.S. history\" OR \"American history\" foundation national \"grades 9-12\" deadline March 2027 scholarship -DAR -SAR",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "\"high school\" \"essay prize\" 2027 \"law\" OR \"jurisprudence\" OR \"legal\" bar association national students international welcome deadline -Princeton -Columbia -Harvard",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "bioethics essay competition high school 2027 \"Hastings Center\" OR \"Berman Institute\" OR \"Kennedy Institute\" OR \"Center for Practical Bioethics\" OR \"Kent Place\"",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "economics writing competition high school 2027 \"Federal Reserve\" OR \"central bank\" essay students international \"submission deadline\"",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "\"history essay\" competition 2027 international students secondary school prize society \"open to students worldwide\"",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Buckley Institute high school essay contest 2027",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "\"1787 Prize\" NCSS essay contest high school",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Gilder Lehrman David McCullough Essay Prizes 2027 high school",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Aldevere Research Question Prize 2027",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "(not run - search budget exhausted) \"letter to the editor\" OR \"editorial\" writing contest 2027 teens national high school prize civic",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "(not run - search budget exhausted) \"essay contest\" 2027 \"high school\" \"Social Security\" OR \"taxation\" OR \"federal budget\" OR \"national debt\" students prize",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "(not run - search budget exhausted) \"essay contest\" 2027 high school \"entrepreneurship\" OR \"free enterprise\" OR \"capitalism\" foundation scholarship national deadline",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "RoboSub 2027 high school teams eligibility registration",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Battery Workforce Challenge high school 2026-2027 teams",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Botball 2027 season registration high school",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Electrathon America high school electric vehicle 2027 season",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "US Drone Soccer national championship 2027 high school league",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Battle of the Rockets 2027 high school competition",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "nuclear engineering summer camp high school 2027 application",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "semiconductor chip design summer program high school students 2027 free",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Michigan Tech Summer Youth Programs 2027 engineering high school scholarships",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Colorado School of Mines high school summer engineering program 2027 juniors",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Notre Dame Introduction to Engineering Program 2027 high school application deadline",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Virginia Tech C-Tech2 OR \"Imagination\" summer engineering high school 2027",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "iep.nd.edu costs 2027 Introduction to Engineering Program tuition financial aid deadline",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "NEED Youth Awards for Energy Achievement 2027 high school project deadline",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Destination Imagination 2026-27 engineering challenge secondary level Arkansas affiliate",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Okanagan College spaghetti bridge contest 2027 high school international entries",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Ten80 STEM racing challenge OR \"Supermileage\" high school 2027 national competition",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "high school CubeSat OR CanSat OR high-altitude balloon national competition 2027 student teams apply",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "\"high school\" autonomous vehicle competition 2027 self-driving car students national registration",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "ASME OR IEEE section high school engineering design contest spring 2027 Arkansas OR Oklahoma OR Missouri OR Texas",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "high school combat robotics national championship 2027 student teams registration",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Argonne High School Autonomous Vehicle Competition 2026-2027 eligibility schools",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "electric aircraft OR eVTOL OR glider design competition high school students 2027 deadline",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "American Concrete Institute ACI student competitions 2027 high school egg protection device",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "NAHB Student Competition high school division 2027 residential construction management",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Garcia Summer Scholars Stony Brook 2027 high school polymer engineering application",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "high school energy engineering design competition 2027 national students solar OR battery OR grid challenge submit spring",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "\"Electrathon\" 2027 national championship high school rules registration",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Junior Engineering Technical Society OR \"engineering design challenge\" university-hosted high school 2027 prize Texas Tech OR Oklahoma State OR \"Missouri S&T\"",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "ASHRAE High School Student Competition 2026-27 deadline HVAC design",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "ASM Materials Camp 2027 high school students application deadline",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Space Camp Advanced Space Academy scholarship 2027 high school application deadline",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "National Youth Science Camp 2027 application deadline graduating seniors",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "high school earthquake OR seismic tower design competition 2027 students registration",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "water environment engineering design challenge high school 2027 national WEF OR AWWA students",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "IEEE Women in Engineering OR IEEE \"pre-university\" 2027 student contest high school prize OR \"IEEE Signal Processing Cup\" high school",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "engineering summer academy 2027 high school \"international students are welcome\" residential rising juniors seniors",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "aerospace engineering summer camp high school 2027 university residential application rising seniors Purdue OR Illinois OR Kansas OR \"Georgia Tech\"",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "RoboRAVE International 2027 high school divisions registration (not run: search budget exhausted)",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "micromouse competition high school division 2027 USA (not run: search budget exhausted)",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Pittsburg State University math relays high school 2027",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Northeastern State University high school mathematics contest Tahlequah 2027",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "KöMaL international problem solving competition high school students English",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Wolfram Summer Research Program high school 2027 application",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Missouri Southern State University high school math contest 2027 Joplin",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Oklahoma State University high school mathematics contest 2027 Stillwater registration",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "\"math competition\" high school 2027 \"open to all\" international students online proof round March April",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "International Data Science Olympiad high school 2027",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Cornell OR Dartmouth OR \"Notre Dame\" high school mathematics tournament 2027 registration",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Cornell Big Red Math Competition high school",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Tennessee Math Tournament 2027 online high school registration",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Manhattan Mathematical Olympiad Kansas State 2027 high school",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "MSMS Math Tournament 2027 Mississippi School for Mathematics and Science high school teams",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "University of Kansas Mathematics and Statistics Awareness Month math competition high school 2027",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Canadian Team Mathematics Contest 2027 CEMC schools outside Canada",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "sports analytics competition high school students 2027 submission deadline",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Michigan Math and Science Scholars 2027 summer application deadline international students",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "CSAS 2027 data challenge UConn sports analytics high school students poster",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "European Mathematical Cup 2026 senior category registration individual international",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "free residential summer math program high school 2027 application deadline \"number theory\" OR \"combinatorics\" university",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "\"integration bee\" high school 2027 registration university",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "high school math olympiad registration deadline January 2027 online contest students worldwide free",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "\"math tournament\" 2027 online division high school \"registration\" February March student-run university new",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "COMAP MCM ICM 2027 contest dates high school teams eligible",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "statistics contest high school students 2027 prize report OR exam university department \"high school\" -ASA",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "RIT Data Science Challenge high school 2027 pre-college competition",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "SIMUW 2027 Summer Institute for Mathematics University of Washington application eligibility",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "University of Houston Math Contest 2027 high school February",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "The Math League high school contests 2026-2027 mathleague.com registration",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "proof-based team math contest high school spring 2027 online submit solutions student-organized \"proof\"",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Mathematical Olympiad for high school students \"2027\" \"applications open\" math research summer program free \"grades 10-11\"",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "OMEGA American Masters of Mathematics 2027 proof-based exam registration",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "UGA High School Math Tournament OR \"Georgia Tech High School Math Day\" 2027 date (not run: shared search budget exhausted)",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "MIT Zero Robotics high school tournament 2027 registration deadline",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Carson Scholars nomination deadline 2027",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Hoover Institution \"1776 Reimagined\" essay contest",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Saint Joseph's University high school analytics data visualization competition 2027",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "GAMA Aviation Design Challenge 2027 registration",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Thrive Scholars how to apply deadline class of 2028",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "MIT Women's Technology Program WTP application 2027",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "MIT Mystery Hunt 2027 registration mitmh2027",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "STEM Next AI Innovation Challenge deadline",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "YIP Institute public policy fellowship winter 2027 application",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "USACO 2026-2027 contest schedule first contest",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Arkansas High School Model Arab League 2027 University of Arkansas NCUSAR",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "American Philosophy Olympiad 2027 date eligibility",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Gerald R. Ford Student Writing Challenge 2027",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Georgia Tech ISyE Olympiad Probability and Statistics high school 2027",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Brower Youth Awards 2027 apply deadline",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "NEI Eye on the Future teen video contest 2027 eligibility rules",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Columbia Political Review high school essay contest 2027",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Ozark Natural Science Center AEGIS Water & Wilderness 2027",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Fay Jones School Advanced Design Camp 2027 registration",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "FPRI internships summer 2027 Foreign Policy Research Institute",
+   "date": "2026-12-16"
+  },
+  {
+   "q": "Texas A&M Camp SOAR aerospace engineering 2027",
+   "date": "2026-12-16"
   }
  ]
 }
