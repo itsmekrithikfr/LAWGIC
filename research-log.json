@@ -1,6 +1,6 @@
 {
  "about": "Memory for the daily opportunity researcher. Programs already on the tracker live in data.json; this file records everything else that was checked, so later runs don't repeat the work.",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "rejected": [
   {
    "name": "Optimist International Oratorical Contest",
@@ -4586,6 +4586,356 @@
    "reason": "Tuition-based program ($75 fee for full-pay applicants) with need-based aid only; not a free program.",
    "recheck_after": "2027-12-01",
    "date": "2026-12-17"
+  },
+  {
+   "name": "FBI Little Rock Teen Academy",
+   "url": "https://www.fbi.gov/file-repository/outreach-applications/fbi-lr-2-4-2025-teen-academy-application.pdf",
+   "reason": "Only 2025 application posted; no 2027 form yet",
+   "date": "2026-12-18",
+   "recheck_after": "2027-01-17"
+  },
+  {
+   "name": "Snap Council for Digital Well-Being (U.S.)",
+   "url": "https://values.snap.com/news/applications-us-council-for-digital-well-being",
+   "reason": "Ages 13–16 only",
+   "date": "2026-12-18",
+   "recheck_after": "2099-01-01"
+  },
+  {
+   "name": "DoSomething It Pays To Do Good scholarships",
+   "url": "https://dosomething.org/pays-to-do-good",
+   "reason": "Limited to AZ, CA, CO, TX residents",
+   "date": "2026-12-18",
+   "recheck_after": "2099-01-01"
+  },
+  {
+   "name": "Amnesty International USA Youth Collective (YoCo)",
+   "url": "https://www.amnestyusa.org/get-involved/grassroots-activism/youth/leadership/",
+   "reason": "Opens each March; needs a year of Amnesty experience",
+   "date": "2026-12-18",
+   "recheck_after": "2027-03-01"
+  },
+  {
+   "name": "Sister Cities International Youth Leadership Summit 2027",
+   "url": "https://sistercities.org/what-we-do/programs/yls/",
+   "reason": "Fee-driven ($1,995) and requires Sister City affiliation",
+   "date": "2026-12-18",
+   "recheck_after": "2099-01-01"
+  },
+  {
+   "name": "Tony Robbins Global Youth Leadership Summit",
+   "url": "https://www.thetonyrobbinsfoundation.org/programs/youth-leadership/tony-robbins-global-youth-leadership-summit/",
+   "reason": "Fee-driven and ages 14–16 only",
+   "date": "2026-12-18",
+   "recheck_after": "2099-01-01"
+  },
+  {
+   "name": "St. Jude Leadership Society (National Online Cohort)",
+   "url": "https://www.stjude.org/get-involved/school-fundraising-ideas/high-school/leadership-society.html",
+   "reason": "Applications ran summer 2026 (closed); fundraising-centred",
+   "date": "2026-12-18",
+   "recheck_after": "2027-06-01"
+  },
+  {
+   "name": "Special Olympics Global Youth Leadership Council",
+   "url": "https://www.specialolympics.org/what-we-do/youth-and-schools/youth-leaders/council",
+   "reason": "2025–2027 term seated; no open call",
+   "date": "2026-12-18",
+   "recheck_after": "2027-06-01"
+  },
+  {
+   "name": "No Kid Hungry Youth Ambassadors",
+   "url": "https://www.nokidhungry.org/youth",
+   "reason": "College students only",
+   "date": "2026-12-18",
+   "recheck_after": "2099-01-01"
+  },
+  {
+   "name": "Hopelab Youth Policy Cabinet",
+   "url": "https://hopelab.org/stories/meet-hopelabs-youth-policy-cabinet",
+   "reason": "Ages 18–22 only",
+   "date": "2026-12-18",
+   "recheck_after": "2099-01-01"
+  },
+  {
+   "name": "#CreateConnectCare National Mental Health Youth Council",
+   "url": "https://www.createconnectcare.org/council",
+   "reason": "No eligibility or application details",
+   "date": "2026-12-18",
+   "recheck_after": "2027-01-17"
+  },
+  {
+   "name": "CATCH My Breath Youth Advisory Board",
+   "url": "https://catch.org/youth-advisory-board-of-directors-catch-my-breath/",
+   "reason": "No eligibility or application details",
+   "date": "2026-12-18",
+   "recheck_after": "2027-01-17"
+  },
+  {
+   "name": "IAI2O Youth Council 2027",
+   "url": "https://iai2o-official.org/youth-council",
+   "reason": "Cannot verify organizer or legitimacy",
+   "date": "2026-12-18",
+   "recheck_after": "2027-01-17"
+  },
+  {
+   "name": "Muhammad Ali Humanitarian Awards",
+   "url": "https://alicenter.org/our-work/programs/maha/",
+   "reason": "No 2027 nomination period posted",
+   "date": "2026-12-18",
+   "recheck_after": "2027-01-17"
+  },
+  {
+   "name": "Arkansas Collegiate Model UN (ACMUN)",
+   "url": "https://arkansasmodelun.org/?page_id=18",
+   "reason": "College conference",
+   "date": "2026-12-18",
+   "recheck_after": "2099-01-01"
+  },
+  {
+   "name": "One Teen Story Contest 2027",
+   "url": "https://one-story.com/write/one-teen-story-contest/",
+   "reason": "Deadline passed (Dec 1, 2026)",
+   "date": "2026-12-18",
+   "recheck_after": "2027-09-01"
+  },
+  {
+   "name": "NFSPS Manningham Student Poetry Contest",
+   "url": "https://nfsps.net/manningham-student-poetry-contest",
+   "reason": "Deadline passed (Nov 15, 2026)",
+   "date": "2026-12-18",
+   "recheck_after": "2027-09-15"
+  },
+  {
+   "name": "Ink of Ages Fiction Prize (World History Encyclopedia)",
+   "url": "https://fictionprize.worldhistory.org/rules",
+   "reason": "Window closed Aug 22, 2026",
+   "date": "2026-12-18",
+   "recheck_after": "2027-07-01"
+  },
+  {
+   "name": "American Writers Museum Estey Student Writing Competition",
+   "url": "https://americanwritersmuseum.org/writing-competition/",
+   "reason": "2026 closed; 2027 not posted",
+   "date": "2026-12-18",
+   "recheck_after": "2027-02-15"
+  },
+  {
+   "name": "NBCU Academy & Adobe 'The Edit' Challenge",
+   "url": "https://nbcuacademy.com/the-edit/",
+   "reason": "Teacher-entered; next round not announced",
+   "date": "2026-12-18",
+   "recheck_after": "2027-02-01"
+  },
+  {
+   "name": "Audubon Photography Awards (Youth)",
+   "url": "https://www.audubon.org/photoawards-entry",
+   "reason": "2027 dates not posted",
+   "date": "2026-12-18",
+   "recheck_after": "2027-01-20"
+  },
+  {
+   "name": "Scholarships360 Broad Horizons Scholarship for Juniors",
+   "url": "https://scholarships360.org/scholarships/search/broad-horizons-scholarship-for-high-school-juniors/",
+   "reason": "Requires citizenship or permanent residency (aggregator-run)",
+   "date": "2026-12-18",
+   "recheck_after": "2099-01-01"
+  },
+  {
+   "name": "SACSP Science Essay Contest",
+   "url": "https://chemistryoutreach.org/awards-grants/awards/science-essay-contest-high-school/",
+   "reason": "Limited to 8 other states",
+   "date": "2026-12-18",
+   "recheck_after": "2099-01-01"
+  },
+  {
+   "name": "Trachtenberg Frackman Bioethics Essay Competition (Einstein)",
+   "url": "https://einsteinmed.edu/education/bioethics/news/trachtenberg-essay-competition",
+   "reason": "Undergraduates only",
+   "date": "2026-12-18",
+   "recheck_after": "2099-01-01"
+  },
+  {
+   "name": "Jacklyn Potter Young Poets Competition",
+   "url": "https://wordworksbooks.org/submissions/jacklyn-potter-young-poets-competition/",
+   "reason": "Prize is an in-person DC reading; impractical",
+   "date": "2026-12-18",
+   "recheck_after": "2099-01-01"
+  },
+  {
+   "name": "Matthew Cohan Criminal Justice & Public Service Scholarship",
+   "url": "https://www.matthewcohan.com/scholarship",
+   "reason": "Unverified on official page; 2026 deadline passed",
+   "date": "2026-12-18",
+   "recheck_after": "2027-01-17"
+  },
+  {
+   "name": "#USvsHate Anti-Hate Message Contest",
+   "url": "https://usvshate.org/getting-started/",
+   "reason": "No prizes; 2027 rules not posted",
+   "date": "2026-12-18",
+   "recheck_after": "2027-01-17"
+  },
+  {
+   "name": "WNC PSR High School Essay Contest 2027",
+   "url": "https://www.wncpsr.org/events/2027-high-school-essay-contest",
+   "reason": "Details unverifiable; likely Western NC only",
+   "date": "2026-12-18",
+   "recheck_after": "2027-01-17"
+  },
+  {
+   "name": "Thrown to the Wolves pitch competition (A-State Delta Center)",
+   "url": "https://www.astate.edu/outreach/workforce-and-economic-development/delta-center/thrown-to-the-wolves.html",
+   "reason": "2027 registration closed Nov 13, 2026; eligible as senior",
+   "date": "2026-12-18",
+   "recheck_after": "2027-09-01"
+  },
+  {
+   "name": "Excellence Scholarship of Northwest Arkansas (Reutzel Foundation)",
+   "url": "https://reutzelfoundation.org/faqs/",
+   "reason": "Seniors only (Mar 15)",
+   "date": "2026-12-18",
+   "recheck_after": "2027-08-15"
+  },
+  {
+   "name": "UAMS Northwest Medical Interpreter Training Program",
+   "url": "https://regionalcampuses.uams.edu/northwest/health-careers-recruitment/",
+   "reason": "12th grade only",
+   "date": "2026-12-18",
+   "recheck_after": "2027-08-15"
+  },
+  {
+   "name": "Summer@ASMSA camps",
+   "url": "https://www.asmsa.org/outreach/summer-at-asmsa/",
+   "reason": "Grades 8–9 only",
+   "date": "2026-12-18",
+   "recheck_after": "2099-01-01"
+  },
+  {
+   "name": "UAPB STEM Academy",
+   "url": "https://uapb.edu/academics/sas/department-of-biology/stem-academy/",
+   "reason": "For admitted UAPB students only",
+   "date": "2026-12-18",
+   "recheck_after": "2099-01-01"
+  },
+  {
+   "name": "World Trade Center Arkansas Student Internship Program",
+   "url": "https://arwtc.uark.edu/internships/",
+   "reason": "No high school eligibility stated",
+   "date": "2026-12-18",
+   "recheck_after": "2027-01-17"
+  },
+  {
+   "name": "UA Little Rock Emerging Writers Institute",
+   "url": "https://ualr.edu/rhetoric/little-rock-writing-project/emerging-writers-institute/",
+   "reason": "Page couldn't be verified",
+   "date": "2026-12-18",
+   "recheck_after": "2027-01-17"
+  },
+  {
+   "name": "Teen Health Arkansas youth programs",
+   "url": "https://teenhealthar.org/frequently-asked-questions/",
+   "reason": "No specific program or deadline",
+   "date": "2026-12-18",
+   "recheck_after": "2027-01-17"
+  },
+  {
+   "name": "Sanford Research High School Research Scholars 2027",
+   "url": "https://research.sanfordhealth.org/academic-programs/k-12-programs/high-school-research-scholars-program",
+   "reason": "Sioux Falls regional only; rising seniors",
+   "date": "2026-12-18",
+   "recheck_after": "2099-01-01"
+  },
+  {
+   "name": "StandOut Connect High School Internship Program",
+   "url": "https://www.standoutconnect.org/application",
+   "reason": "Fee-driven placement service",
+   "date": "2026-12-18",
+   "recheck_after": "2099-01-01"
+  },
+  {
+   "name": "Peterson Foundation Fiscal Internship 2027",
+   "url": "https://www.pgpf.org/programs-and-projects/engaging-young-americans/fiscal-internship/",
+   "reason": "College students only",
+   "date": "2026-12-18",
+   "recheck_after": "2099-01-01"
+  },
+  {
+   "name": "Clinton Presidential Library Student Fellowship",
+   "url": "https://www.clintonlibrary.gov/about-us/student-fellowship-program",
+   "reason": "Undergrad/grad only",
+   "date": "2026-12-18",
+   "recheck_after": "2099-01-01"
+  },
+  {
+   "name": "Hudson Institute internships",
+   "url": "https://www.hudson.org/about/careers-internships",
+   "reason": "Undergrad/postgrad only",
+   "date": "2026-12-18",
+   "recheck_after": "2099-01-01"
+  },
+  {
+   "name": "Le Bonheur Summer Plus Fellowship",
+   "url": "https://www.lebonheur.org/our-services/neuroscience-institute/le-bonheur-summer-plus-fellowship/",
+   "reason": "Page would not load",
+   "date": "2026-12-18",
+   "recheck_after": "2027-01-17"
+  },
+  {
+   "name": "Arkansas State Senate page program",
+   "url": "https://www.gregleding.com/pages",
+   "reason": "No official page found",
+   "date": "2026-12-18",
+   "recheck_after": "2027-01-17"
+  },
+  {
+   "name": "Ventures Scholars Program",
+   "url": "http://www.venturescholar.org/hs/index.html",
+   "reason": "Site redirects to unrelated domain",
+   "date": "2026-12-18",
+   "recheck_after": "2027-01-17"
+  },
+  {
+   "name": "CAAF Asian American Youth Scholarship 2027",
+   "url": "https://caafoundation.org/programs/aays/2027/",
+   "reason": "NYC/Long Island only",
+   "date": "2026-12-18",
+   "recheck_after": "2099-01-01"
+  },
+  {
+   "name": "College Choice Foundation Bateman Scholars",
+   "url": "https://www.collegechoicefoundation.org/",
+   "reason": "Birmingham, AL partner schools only",
+   "date": "2026-12-18",
+   "recheck_after": "2099-01-01"
+  },
+  {
+   "name": "Bloomberg CollegePoint",
+   "url": "https://www.collegepoint.info/who-we-are/",
+   "reason": "Official pages wouldn't load",
+   "date": "2026-12-18",
+   "recheck_after": "2027-01-17"
+  },
+  {
+   "name": "Let's Get Ready",
+   "url": "https://www.letsgetready.org/signup/",
+   "reason": "Page couldn't be verified",
+   "date": "2026-12-18",
+   "recheck_after": "2027-01-17"
+  },
+  {
+   "name": "Thurgood Marshall College Fund SOAR",
+   "url": "https://tmcf.org/programs/tmcf-soar/",
+   "reason": "Page couldn't be verified",
+   "date": "2026-12-18",
+   "recheck_after": "2027-01-17"
+  },
+  {
+   "name": "Spirit of Anne Frank Awards",
+   "url": "https://www.annefrankcenter.com/events/anne-frank-awards",
+   "reason": "No current official page; appears discontinued",
+   "date": "2026-12-18",
+   "recheck_after": "2027-01-17"
   }
  ],
  "sources": [
@@ -12018,6 +12368,261 @@
    "url": "https://yti.emory.edu/yti-summer-academy.html",
    "what": "Emory YTI Summer Academy dates (cost/eligibility not shown)",
    "date": "2026-12-17"
+  },
+  {
+   "url": "https://www.fbi.gov/file-repository/outreach-applications/2027-fall-fbi-little-rock-fait-application.pdf",
+   "what": "FBI LR FAIT 2027 application",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://www.fbi.gov/file-repository/outreach-applications",
+   "what": "FBI outreach applications index",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://activeminds.org/programs/k12-expansion/high-school-advisory-board/",
+   "what": "Active Minds HS Advisory Board",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://www.ashoka.org/en-us/program/ashoka-young-changemakers-nomination-and-selection-process",
+   "what": "Ashoka Young Changemakers",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://www.agfc.com/education/student-leader-council/",
+   "what": "AGFC Student Leader Council",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://www.ilfnational.org/youth-leadership-academy/",
+   "what": "ILF Youth Leadership Academy",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://yaf.org/events/rrhsc-2027/",
+   "what": "YAF Reagan Ranch HS conference 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://nylc.org/youth-summit/",
+   "what": "NYLC Youth Summit",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://ysa.org/grants/eyh/",
+   "what": "YSA Everyday Young Hero",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://billiejeankingfoundation.org/2026-bjkyla/",
+   "what": "BJK Youth Leadership Award",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://www.risinggenerations.org/opportunity-hub/",
+   "what": "Aggregator: youth councils/fellowships",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://www.casady.org/academics/service-learning/national-awards-and-youth-boards",
+   "what": "Aggregator: service awards and youth boards",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://www.youngfounderslab.org/blog/awards-for-student-run-nonprofits-in-2025",
+   "what": "Aggregator: awards for student nonprofits",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://uscexperts.substack.com/p/start-2027-ahead-scholarships-with",
+   "what": "Aggregator: Jan–Feb 2027 scholarship deadlines",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://k-12readinglist.com/resources-for-teachers/writing-contests-for-kids-and-teens-ages-5-18/",
+   "what": "Aggregator: writing contests",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://constitutingamerica.org/we-the-future-contest-categories-rules-deadlines/",
+   "what": "We The Future 2026-27 rules",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://www.dar.org/outreach/education/essay-contests",
+   "what": "DAR essay contests",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://arkansas-dar.org/",
+   "what": "Arkansas DAR",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://www.polyphonylit.org/copy-of-fall-contest-2026",
+   "what": "Polyphony Winter Contest",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://www.agday.org/essay-contest",
+   "what": "Ag Day video essay (citizens only)",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://www.newpages.com/young-writers-guide/young-writers-guide-to-contests/",
+   "what": "Aggregator: young writers contests",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://owaa.org/contests/",
+   "what": "OWAA contests",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://www.roanokereview.org/high-school-writing-contest",
+   "what": "Roanoke HS contest",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://www.worldof8billion.org/video-contest/rules-and-guidelines/",
+   "what": "World of 8 Billion rules",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://www.weareteachers.com/student-contests-competitions/",
+   "what": "Aggregator: K-12 contests",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://writoryofficial.com/writing-contests-for-teens-2027",
+   "what": "Aggregator: teen writing contests 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://scholarships360.org/scholarships/top-scholarships-for-high-school-juniors/",
+   "what": "Aggregator: junior scholarships",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://www.gallerycollection.com/ScholarshipOfficialRules.pdf",
+   "what": "Greeting card scholarship rules",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://www.lumiere-education.com/post/medical-programs-for-high-school-students-in-arkansas",
+   "what": "Aggregator: Arkansas medical programs",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://www.lumiere-education.com/post/summer-programs-for-high-school-students-in-little-rock-arkansas",
+   "what": "Aggregator: Little Rock summer programs",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://ualr.edu/humaninquiry/epsa/",
+   "what": "UALR EPSA",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://www.firstinarkansas.org/first-robotics-competition",
+   "what": "FIRST in Arkansas FRC",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://technobotics.org/registration",
+   "what": "Technobotics registration",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://ualr.edu/cstem/centers-and-community-outreach/",
+   "what": "UALR CSTEM outreach",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://sites.google.com/sdale.org/counselingcenter/scholarships-financial-aid/other-local-nwa",
+   "what": "Springdale local NWA scholarship list",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://wordpressua.uark.edu/mathcircle/competitions/",
+   "what": "Fayetteville Math Circle (grades 4-8)",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://tascnwa.org/",
+   "what": "TASC NWA teen center",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://www.scripps.edu/science/translational-institute/education-training/student-research-internship-program/",
+   "what": "Scripps SRTI internship",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://www.standoutconnect.org/faq",
+   "what": "StandOut Connect FAQ (tuition)",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://www.standoutsearch.com/engineering-summer-programs",
+   "what": "Aggregator: engineering internships",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://tipsforstudents.org/tech-internships-for-high-school-students",
+   "what": "Aggregator: tech internships",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://internships.si.edu/taxonomy/term/103",
+   "what": "Smithsonian HS internships",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://aglab.ars.usda.gov/the-future-is-now/we-re-looking-for-innovators",
+   "what": "USDA ARS internships",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://www.noaa.gov/education/opportunities/students",
+   "what": "NOAA student opportunities",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://riseglobaleducation.com/blogs/best-online-internships-for-high-school-students-2027",
+   "what": "Aggregator: online internships",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://www.yriscience.com/blog/fellowships-for-high-school-students",
+   "what": "Aggregator: HS fellowships",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://matriculate.org/high-school-fellows-faq/",
+   "what": "Matriculate FAQ",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://mentorpath.org/apply/",
+   "what": "Mentor Path",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://help.raise.me/hc/en-us/articles/360003541173-Who-can-use-Raise-Me",
+   "what": "RaiseMe eligibility",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://www.gorick.com/college-access-programs",
+   "what": "Aggregator: college-access programs",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://www.hceducationconsulting.com/blog/10-leadership-awards-for-high-school-students/",
+   "what": "Aggregator: leadership awards",
+   "date": "2026-12-18"
   }
  ],
  "queries": [
@@ -19560,6 +20165,690 @@
   {
    "q": "STARTALK 2027 summer program high school students residential free Arabic OR Chinese OR Russian OR Korean OR Hindi university application (not run: shared search budget exhausted)",
    "date": "2026-12-17"
+  },
+  {
+   "q": "Spirit of Anne Frank Awards 2027 high school nominations",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Special Olympics Unified Generation youth leadership council 2027 application high school",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "FBI Little Rock Teen Academy 2027 high school students apply",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Habitat for Humanity youth advisory council 2027 high school apply",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Snap Council for Digital Well-Being 2027 teens apply",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Model Organization of American States high school 2027 MOAS conference",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Amnesty International USA youth leadership OR student activist council high school 2027 apply",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "DoSomething scholarship January 2027 high school volunteer",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Harvard Model United Nations HMUN 2027 delegation registration deadline",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "\"Youth Advisory Council\" 2027 apply high school federal teens national applications",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Arkansas Lions Club youth leadership camp Arkansas high school juniors 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Eisenhower Foundation youth leadership program high school 2027 Abilene application",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Best Buddies Ambassadors Champion of the Year youth leadership high school 2027 application",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "\"youth leadership\" award 2027 nominations high school volunteer national deadline February OR March 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Global Youth Leadership Summit 2027 university free high school juniors selected application deadline February 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "federal \"youth advisory\" board teens 2027 NOAA OR NASA OR USDA OR SAMHSA OR OJJDP ages 14-18",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "National Wildlife Federation OR WWF youth leadership council high school 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "St. Jude OR Make-A-Wish OR Children's Miracle Network youth leadership council high school 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "St. Jude Leadership Society National Online Cohort 2026-2027 application high school",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Frederick Douglass Family Initiatives student board of advisors 2027 application",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Arkansas State Police youth leadership academy OR junior trooper high school 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Indian American OR South Asian youth leadership program high school 2027 apply national fellowship civic",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Ashoka Young Changemakers United States 2027 nominate teen",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "U.S. Attorney's Office Western District of Arkansas youth high school program 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Model United Nations conference 2027 high school Arkansas OR Oklahoma OR Missouri university hosted",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Arkansas youth advisory council 2027 state agency high school students apply",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Prudential Spirit of Community Awards successor 2027 youth volunteer national honoree",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Discord OR Meta OR Google teen council youth advisory 2027 United States ages 13-17",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Mental Health America OR Trevor Project OR Hopelab youth advisory 2027 apply high school",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "national youth leadership council 2027-2028 term applications high school juniors due January OR February 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Creative Visions National Mental Health Youth Council apply 2027 eligibility",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Gen Z youth advisory board AI OR technology policy national nonprofit 2027 high school",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "student advisory board 2027 high school national nonprofit news literacy OR civics OR democracy",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Arkansas Lieutenant Governor OR Secretary of State student program high school 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "American Lung Association OR Truth Initiative OR CATCH My Breath youth advisory board 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Muhammad Ali Humanitarian Awards 2027 young leaders nominations ages",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "teen humanitarian OR service award 2027 nominations open national ages 13-14 prize volunteer",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Billie Jean King Youth Leadership Award 2027 nominations eligibility",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "YSA Everyday Young Hero award nomination 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Arkansas Governor's Volunteer Excellence Awards 2027 nominations youth category",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Young America's Foundation National High School Leadership Conference 2027 dates application cost",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "UVA Center for Politics Youth Leadership Initiative OR Civic Spring youth fellowship 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Hasbro Community Action Hero award 2027 teens",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "youth grant 2027 high school service project apply deadline February 2027 national teens",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Bentonville Schools student advisory council OR student school board representative",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "OJJDP OR Coalition for Juvenile Justice OR National Crime Prevention Council youth advisory board 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Save the Children OR World Vision OR Feeding America OR No Kid Hungry youth advisory council 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Global Classrooms OR UNA-USA high school Model UN 2027 conference",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "University of Arkansas high school leadership summit juniors 2027 Fayetteville free",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Arkansas Wildlife Federation Conservation Achievement Awards youth nomination 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "JASNA Young Writers Essay Contest 2027 topic high school division deadline",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "\"essay contest\" 2027 \"grades 9-12\" society foundation prize $1,000 nationwide new",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "memorial scholarship essay contest high school juniors 2027 deadline March any high school student",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Constituting America We The Future contest 2027 high school essay short film deadline",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "DAR Patriots of the American Revolution high school essay contest 2026-2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Polyphony Lit writing contest 2027 high school students prize deadline",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Arkansas DAR Patriots essay contest 2027 chapter deadline Bentonville OR Rogers",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "World History Encyclopedia Ink of Ages fiction prize 2027 youth category deadline",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "American Writers Museum Estey Student Writing Competition 2027 high school",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Agriculture Council of America Ag Day essay contest 2027 video essay grades 9-12",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "One Teen Story contest 2027 ages 13-19 deadline prize",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "NFSPS Manningham Student Poetry Awards 2027 grades 9-12 deadline",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "high school juniors scholarship essay 2027 professional association engineering OR medicine OR law $2,500",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "\"video contest\" 2027 high school students scholarship foundation grades 9-12 deadline March OR April PSA",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "\"oratorical contest\" OR \"speech contest\" scholarship 2027 high school national foundation deadline",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Norm Strung Youth Writing Awards 2027 OWAA high school deadline",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "#USvsHate anti-hate message contest 2027 grades 7-12",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Jacklyn Potter Young Poets Competition 2027 Word Works",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Roanoke College high school fiction poetry contest 2027 deadline January 31",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "scholarship essay contest high school 2027 economic OR public policy OR government institute juniors April 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "science writing contest high school students 2027 society essay prize deadline spring",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "bioethics OR medical ethics essay contest high school students 2027 prize deadline",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "law school OR bar foundation essay contest 2027 high school constitution prize deadline March",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Hispanic Heritage Foundation Youth Awards 2027 high school juniors eligibility deadline",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Society of Mayflower Descendants OR Children of the American Revolution OR Sons of Union Veterans essay contest high school 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Korean War Veterans Association OR Air Force Association OR Navy League high school essay contest 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "artificial intelligence essay OR video contest high school 2027 national prize nonprofit grades 9-12",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "engineers week high school essay OR video contest 2027 scholarship",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "public health OR health policy essay contest high school 2027 scholarship nationwide",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "World of 8 Billion student video contest 2027 deadline rules",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "\"The Edit\" digital storytelling challenge grades 6-12 news video 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Audubon Photography Awards 2027 youth division ages 13-17 eligibility deadline",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "distracted driving OR teen safe driving video contest 2027 high school scholarship national",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Earth Day OR sustainability essay video contest 2027 high school prize national open to all",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "presidential library foundation high school essay contest 2027 students prize",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Orwell Youth Prize 2027 international entrants OR Economist essay competition 2027 under 18",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "international relations OR diplomacy essay contest high school 2027 worldwide prize March April",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "quarterly essay scholarship high school 2027 open to all $1,000 juniors international students eligible",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "math essay OR mathematics writing contest high school 2027 society prize spring",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Create-A-Greeting-Card Scholarship Contest 2027 rules deadline eligibility",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Matthew Cohan Law Scholarship Program essay criminal justice public service",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Scholarships360 Broad Horizons scholarship high school juniors official rules",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Outdoor Writers Association of America contact Norm Strung contest rules email",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Bentonville Film Festival high school student filmmakers competition 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "FIRST Tech Challenge Arkansas 2026-2027 state championship high school teams",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Arkansas Holocaust Education Committee student art writing contest 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "UAMS Northwest high school summer research 2027 Fayetteville application juniors",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "University of Arkansas Honors College high school students summer 2027 rising seniors program",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Arkansas high school scholarship 2027 application juniors foundation Northwest Arkansas",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "UAMS CHAMPS camp high school 2027 Northwest Arkansas health careers",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Arkansas Black Hall of Fame Foundation scholarship high school 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Arkansas Geographic Alliance high school competition 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Northwest Arkansas math circle OR math club high school 2027 Fayetteville Bentonville",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Springdale OR Fayetteville chamber youth leadership program high school 2026-2027 application",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Arkansas Trial Lawyers Association OR Arkansas Association of Defense Counsel high school essay scholarship 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Arkansas high school students AI OR data science summer academy 2027 university free juniors",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "University of Arkansas high school design challenge OR innovation challenge OR case competition 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Arkansas State Treasurer OR Ethics Commission OR Public Service Commission student contest 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "UA Little Rock Ethics and Philosophy Summer Academy EPSA high school 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Summer@ASMSA 2027 high school summer program ASMSA outreach",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Little Rock Writing Project Emerging Writers Institute high school 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Hendrix OR UCA OR Arkansas State high school summer 2027 philosophy OR law OR leadership OR pre-med academy",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Arkansas teen youth advisory board 2027 Northwest Arkansas nonprofit health OR policy",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "University of Arkansas high school Razorback summer camp 2027 computer science OR cybersecurity OR data science",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "World Trade Center Arkansas high school students program OR competition OR internship 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "University of Arkansas quantum OR semiconductor OR MonArk high school summer program 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Little Rock Central High School National Historic Site youth essay contest OR ambassador program 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "USDA ARS Fayetteville OR Booneville Arkansas high school student summer intern",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Arkansas high school physics OR engineering day competition 2027 Harding OR Ouachita OR UAM OR SAU",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Arkansas high school scholarship competition 2027 grades 10-12 Arkansas foundation essay video deadline",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Technobotics 4-H Bentonville FRC team 5454 Obsidian join",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Endeavor Foundation Northwest Arkansas scholarships high school students 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "UAPB OR Philander Smith high school summer program 2027 STEM juniors Arkansas",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Siloam Springs OR Springdale OR Bentonville Rotary OR Kiwanis Four-Way Test speech contest youth leadership 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Reutzel Foundation Excellence Scholarship Northwest Arkansas FAQ eligibility seniors deadline",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Arkansas Academy of Science 2027 annual meeting high school students poster award",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Crystal Bridges OR Momentary teen summer program 2027 design OR technology high school apply",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Northwest Arkansas Council students high school program 2027 talent youth",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Arkansas Senate page program 2027 session high school students apply",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "high school summer internship 2027 hospital research 16 unpaid Tulsa OR Memphis OR Dallas OR Kansas City children's",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "virtual high school internship 2027 nonprofit research policy apply deadline January 2027 free remote",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "high school engineering internship summer 2027 company aerospace OR semiconductor OR automotive",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "museum OR science center teen internship 2027 remote high school nationwide STEM",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "high school fellowship 2027 AI policy OR technology policy OR data science virtual cohort teens",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Cold Spring Harbor Laboratory high school research internship partners program 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Scripps Research high school summer internship 2027 application",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Aspen Institute OR Bipartisan Policy Center OR Wilson Center high school internship OR youth fellowship 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "high school research internship 2027 unpaid genomics OR bioinformatics institute at least 16 March 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Sanford Health OR Mayo Clinic OR Baylor Scott & White high school summer research 2027 national applicants",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Federal Reserve Bank high school internship OR student board 2027 economics",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Circle of Life Hospice OR Highlands Oncology OR Community Clinic NWA student volunteer high school",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "USAJOBS Student Volunteer summer 2027 high school unpaid federal research OR policy",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "high school students summer 2027 internship applications now open research institute OR university",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Generation Citizen youth fellowship OR youth intern 2027 high school apply",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "high school policy intern OR research intern remote unpaid 2027 nonprofit open to high school students",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "NOAA OR USGS OR National Park Service high school internship OR youth program 2027 national",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Clinton Presidential Library internship high school volunteer Little Rock",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "presidential library OR center high school internship 2027 summer Reagan OR Bush OR Eisenhower OR LBJ",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "high school internship 2027 software OR engineering company Microsoft OR Bloomberg OR Qualcomm OR Intel OR Boeing OR Tesla",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "university lab high school volunteer research 2027 rising juniors OR seniors unpaid engineering OR computer science out of state",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "senate.arkansas.gov pages OR page program Arkansas Senate students session",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Urban Institute OR New America OR Niskanen OR R Street OR Manhattan Institute OR Hudson Institute high school intern",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "hospital summer volunteer OR junior volunteer 2027 high school Tulsa OR Springfield MO OR Fort Smith OR Joplin",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "opportunitiesforyouth.org high school internship 2027 apply December 2026 teens remote",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "for high school students fellowship 2027 applications due January OR February 2027 remote cohort free stipend",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Le Bonheur Children's Hospital high school summer program OR internship 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Children's Mercy Kansas City high school research internship OR summer scholars 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Oklahoma Medical Research Foundation Fleming Scholar high school 2027 out-of-state eligibility",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Arkansas Public Policy Panel youth fellowship OR ACRE high school OR Heartland Forward high school intern",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Ventures Scholars Program high school membership eligibility STEM college access",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Matriculate high-achieving low-income high school juniors apply 2027 advising fellows",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Bloomberg CollegePoint eligibility high school juniors apply citizenship income",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "high school juniors fellowship cohort 2027 free class of 2028 apply leadership national foundation scholars",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "scholarship one nominee per school high school juniors national 2027 principal nomination leadership",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "free college access program high-achieving juniors apply February 2027 mentor scholarship cohort nationwide",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "Indian American OR South Asian high school student award 2027 national leadership scholarship juniors",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "national youth leadership award 2027 nominations ages 14-18 $5,000 foundation honorees",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "college junior award OR junior medal scholarship nominated by counselor junior year 2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "high school juniors nominated leadership award university scholarship STEM medal 2026-2027",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "RaiseMe micro-scholarships 2026 high school students eligibility international students",
+   "date": "2026-12-18"
+  },
+  {
+   "q": "national scholars program rising juniors STEM leadership cohort free 2027 citizenship not required",
+   "date": "2026-12-18"
   }
  ]
 }
