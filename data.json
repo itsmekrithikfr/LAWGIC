@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "items": [
   {
    "id": "samsung",
@@ -893,7 +893,7 @@
    "act": "If household income is $125,000 or less, submit by Dec 20, 2026; counselor and teacher recommendations are due Jan 18, 2027.",
    "url": "https://thrivescholars.org/scholars/how-to-apply/",
    "added": "2026-12-15",
-   "checked": "2026-12-18"
+   "checked": "2026-12-19"
   },
   {
    "id": "mit-wtp-2027",
@@ -918,7 +918,7 @@
    "question": "Could you please tell me whether WTP-ME 2027 considers applications from male students, and whether an H-4 visa holder who lives in the U.S. year-round is eligible?",
    "contact_checked": "2026-12-01",
    "added": "2026-12-01",
-   "checked": "2026-12-18"
+   "checked": "2026-12-19"
   },
   {
    "id": "mit-mystery-hunt-2027",
@@ -940,7 +940,7 @@
    "act": "Join or form a remote team (for example with your VEX or math teammates) and register on mitmh2027.com before Jan 15, 2027.",
    "url": "https://mitmh2027.com/",
    "added": "2026-12-01",
-   "checked": "2026-12-18"
+   "checked": "2026-12-19"
   },
   {
    "id": "stemnext-ai-innovation-2026",
@@ -965,7 +965,7 @@
    "question": "Could you confirm whether a high school student on an H-4 visa who participates through a U.S. school robotics team is eligible to be part of a submitted project?",
    "contact_checked": "2026-12-14",
    "added": "2026-12-14",
-   "checked": "2026-12-18"
+   "checked": "2026-12-19"
   },
   {
    "id": "yip-policy-fellowship",
@@ -988,7 +988,7 @@
    "act": "Email fellowship@yipinstitute.org about the cost and whether U.S.-based H-4 students qualify, then apply by Dec 23, 2026 if it is free.",
    "url": "https://yipinstitute.org/fellowship",
    "added": "2026-11-25",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "contact": "fellowship@yipinstitute.org",
    "question": "I'm a U.S. high school junior living in Arkansas on an H-4 dependent visa; do I count as a U.S. (not international) applicant for the Winter 2027 fellowship, and is there any fee?",
    "contact_checked": "2026-11-28"
@@ -1014,7 +1014,7 @@
    "act": "Apply before Dec 24, 2026 with up to 3 classmates from your school (robotics teammates would fit), and email Fiserv about eligibility at the same time.",
    "url": "https://www.fiserv.com/en/lp/futuretechies/high-school-program.html",
    "added": "2026-12-17",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "contact": "FutureTechies@Fiserv.com",
    "question": "Is a high school junior attending a U.S. public school on an H-4 dependent visa eligible to take part in the Future Techies program and to receive any prizes?",
    "contact_checked": "2026-12-17"
@@ -1037,7 +1037,7 @@
    "act": "Save 3 careers and 3 colleges in BigFuture before Dec 31, 2026 to enter the December drawing; later entries roll into later monthly drawings.",
    "url": "https://bigfuture.collegeboard.org/pay-for-college/bigfuture-scholarships/official-rules-class-2028",
    "added": "2026-11-27",
-   "checked": "2026-12-18"
+   "checked": "2026-12-19"
   },
   {
    "id": "sar-hs-essay",
@@ -1086,7 +1086,7 @@
    "act": "Ask a CS or math teacher to register a Senior-division team at acsl.org before Dec 31, 2026.",
    "url": "https://www.acsl.org/get-started/schedule",
    "added": "2026-11-26",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "contact": "info@acsl.org",
    "question": "Is there any citizenship or residency requirement for students on an ACSL team, for example a junior at a U.S. public school on an H-4 dependent visa?",
    "contact_checked": "2026-11-28"
@@ -1111,7 +1111,7 @@
    "act": "Ask through the contact page whether H-4 holders qualify, then submit the personal statement by Dec 31.",
    "url": "https://www.genkellyscholarship.com/scholarship-details",
    "added": "2026-11-27",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "contact_url": "https://www.genkellyscholarship.com/contact",
    "question": "Does a high school junior living in the U.S. on an H-4 dependent visa count as a 'legal resident of the U.S.' for the Gen and Kelly Tanabe Scholarship?",
    "contact_checked": "2026-11-27"
@@ -1159,7 +1159,7 @@
    "act": "Find a teammate (for example a Public Forum partner) and register free through the Institute of Competition Sciences page before Dec 31, 2026.",
    "url": "https://harlaninstitute.org/virtual-supreme-court/",
    "added": "2026-11-28",
-   "checked": "2026-12-18"
+   "checked": "2026-12-19"
   },
   {
    "id": "math-kangaroo-2027",
@@ -1181,7 +1181,7 @@
    "act": "Find an Arkansas or online public center on the Math Kangaroo map and register by Dec 31, 2026 (late registration to Feb 1 at a higher fee).",
    "url": "https://mathkangaroo.org/mks/registration/",
    "added": "2026-11-28",
-   "checked": "2026-12-18"
+   "checked": "2026-12-19"
   },
   {
    "id": "college-jumpstart",
@@ -1192,7 +1192,7 @@
    ],
    "kind": "Short-essay scholarship",
    "deadline": "2026-12-31",
-   "dlabel": "Dec 31, 2026 (Love of Learning cycle); next Mar 31, 2027",
+   "dlabel": "Dec 31, 2026 (Love of Learning cycle); next Mar 31, 2027 (Show Grit cycle)",
    "status": "ask",
    "tier": "C",
    "prestige": 1,
@@ -1203,7 +1203,7 @@
    "act": "Ask the fund whether an H-4 visa holder counts as a 'legal resident' before writing the short essay.",
    "url": "https://www.jumpstart-scholarship.net/faq",
    "added": "2026-12-15",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "contact_url": "https://www.jumpstart-scholarship.net/contact",
    "question": "Does a high school junior who lives in the U.S. lawfully on an H-4 dependent visa (green card pending) count as a 'legal resident' for the College JumpStart Scholarship?",
    "contact_checked": "2026-12-15"
@@ -1240,19 +1240,19 @@
    ],
    "kind": "Research competition",
    "deadline": "2027-01-01",
-   "dlabel": "Jan 1, 2027, 11:59 pm ET (confirm)",
+   "dlabel": "Jan 1, 2027 (2026-27 site gives no time; last cycle was 11:59 pm EST)",
    "status": "ok",
    "tier": "B",
    "prestige": 7,
    "diff": "Very hard · up to 6 finalists",
    "hours": "30–50 h",
    "cost": "Free · up to $1,000 project funding",
-   "note": "You submit a proposal of up to 10 pages for a STEM project you haven't built yet. Finalists get weekly MIT mentorship and a trip to MIT. The official guidelines say applicants 'must have permanent U.S. residency during the academic year' and that 'U.S. citizenship is not required'; international students are not eligible.",
-   "act": "Submit the proposal by Jan 1, 2027 (11:59 pm ET). If unsure whether H-4 counts as 'permanent U.S. residency', email think@mit.edu (printed in the official guidelines) right away.",
+   "note": "You submit a proposal of up to 10 pages for a STEM project you haven't built yet. Finalists get weekly MIT mentorship and a trip to MIT. The program guidelines say applicants 'must have permanent U.S. residency during the academic year' and that 'U.S. citizenship is not required'; the site FAQ says it accepts only high school students with a permanent address in the United States, and international students are not eligible.",
+   "act": "Submit the proposal by Jan 1, 2027 (plan for 11:59 pm ET at the latest). If unsure whether H-4 counts as 'permanent U.S. residency', email think@mit.edu (printed in the official guidelines) right away.",
    "url": "https://think.mit.edu/",
    "added": "2026-11-23",
    "seed": true,
-   "checked": "2026-12-18"
+   "checked": "2026-12-19"
   },
   {
    "id": "rube-goldberg-2027",
@@ -1274,7 +1274,7 @@
    "act": "Find a coach and register before Jan 1, 2027 to get a live regional (final registration Apr 1, 2027).",
    "url": "https://www.rubegoldberg.org/rube-goldberg-contests/the-rube-goldberg-machine-contest/",
    "added": "2026-12-01",
-   "checked": "2026-12-18"
+   "checked": "2026-12-19"
   },
   {
    "id": "stanford-stars",
@@ -1298,7 +1298,7 @@
    "act": "Email starsprogram@stanford.edu right away to ask about H-4 eligibility, and line up the recommendation letter, because the application and letter are due Jan 1, 2027.",
    "url": "https://med.stanford.edu/plasticsurgery/research/stars/Apply.html",
    "added": "2026-12-14",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "contact": "starsprogram@stanford.edu",
    "question": "Is a high school junior who lives and attends school in Arkansas on an H-4 dependent visa (not a citizen or green-card holder) eligible to apply, or does 'international applicants' include U.S.-resident visa holders?",
    "contact_checked": "2026-12-14"
@@ -1323,7 +1323,7 @@
    "act": "Register on Devpost (with parent consent) by Dec 31, 2026, then submit a tech-for-good project by Jan 31, 2027.",
    "url": "https://hackout-branchout.devpost.com/rules",
    "added": "2026-12-17",
-   "checked": "2026-12-18"
+   "checked": "2026-12-19"
   },
   {
    "id": "ocar-essay-2027",
@@ -1678,6 +1678,32 @@
    "contact_checked": "2026-12-18"
   },
   {
+   "id": "durham-cavalier-2027",
+   "name": "Cavalier Invitational at Durham Academy 2027",
+   "org": "Durham Academy",
+   "fields": [
+    "policy",
+    "writing"
+   ],
+   "kind": "competition",
+   "deadline": "2027-01-08",
+   "dlabel": "Jan 8, 2027 (registration closes 5 PM; tournament Jan 15-18, 2027)",
+   "status": "ask",
+   "tier": "B",
+   "prestige": 6,
+   "diff": "high",
+   "hours": "25",
+   "cost": "Entry fees not listed; travel to Durham, NC",
+   "note": "A national-circuit tournament with TOC bids in Public Forum (quarterfinals) and in speech events. Speech events also qualify students to NIETOC. An independent-entry option is linked, but general eligibility rules are not stated.",
+   "act": "Ask your coach right away, because registration closes Jan 8, 2027. Otherwise ask the director about independent entry.",
+   "url": "https://www.tabroom.com/index/tourn/main.mhtml?tourn_id=39720",
+   "contact": "crawford.leavoy@da.org",
+   "question": "Can a student on an H-4 visa who attends a U.S. public school enter Public Forum or Original Oratory, including as an independent entry if his school does not attend?",
+   "contact_checked": "2026-12-19",
+   "added": "2026-12-19",
+   "checked": "2026-12-19"
+  },
+  {
    "id": "ncfl-grand-nationals",
    "name": "NCFL Grand National Tournament",
    "org": "National Catholic Forensic League",
@@ -1772,6 +1798,28 @@
    "url": "https://www.theearthprize.org/competition",
    "added": "2026-11-29",
    "checked": "2026-11-29"
+  },
+  {
+   "id": "komal-points-2027",
+   "name": "KöMaL Points Contest 2026-27 (Mathematics A/B problems)",
+   "org": "KöMaL (Középiskolai Matematikai és Fizikai Lapok), Hungary",
+   "fields": [
+    "math"
+   ],
+   "kind": "competition",
+   "deadline": "2027-01-10",
+   "dlabel": "Jan 10, 2027 (December problem set; then the 10th of every month through June 2027)",
+   "status": "ok",
+   "tier": "B",
+   "prestige": 5,
+   "diff": "hard",
+   "hours": "5-15 per month",
+   "cost": "Free",
+   "note": "A long-running Hungarian proof-based correspondence contest: new problems in English are posted on the 28th of each month and solutions are uploaded by the 10th of the next month. Grade 11 has its own ranking in the B contest, and the A contest is olympiad level for all grades. The official rules say 'Any primary or secondary school student may enter' with no nationality limit; it is free in 2026/27, and AI use is banned.",
+   "act": "Register in the KöMaL Electronic Workbook (komal.hu, Points contest > Registration), choose grade 11, then solve and upload some December B problems by Jan 10, 2027.",
+   "url": "https://www.komal.hu/oldal?lap=contestrules2026",
+   "added": "2026-12-19",
+   "checked": "2026-12-19"
   },
   {
    "id": "jfk",
@@ -2206,6 +2254,32 @@
    "url": "https://www.alcsi.org/innovation-challenge",
    "added": "2026-11-29",
    "checked": "2026-11-29"
+  },
+  {
+   "id": "cabot-classic-2027",
+   "name": "Cabot Classic (Capital Classic Forensics & Debate Tournament)",
+   "org": "Cabot High School / ACTAA",
+   "fields": [
+    "policy",
+    "writing"
+   ],
+   "kind": "competition",
+   "deadline": "2027-01-15",
+   "dlabel": "Jan 15, 2027 (registration closes 7 PM CST; tournament Jan 22-23, 2027)",
+   "status": "ask",
+   "tier": "B",
+   "prestige": 4,
+   "diff": "medium",
+   "hours": "15",
+   "cost": "Fees in invitation (not listed)",
+   "note": "An Arkansas invitational at Cabot High School with Public Forum and Original Oratory. It advertises TOC-qualifying opportunities in Congress and Speech. Eligibility is not stated beyond high school and junior high divisions.",
+   "act": "Ask your coach to register you in PF and OO on Tabroom by Jan 15, 2027.",
+   "url": "https://www.tabroom.com/index/tourn/main.mhtml?tourn_id=42309",
+   "contact": "tiffany.tucker@cps.k12.ar.us",
+   "question": "Which speech events at the Cabot Classic carry TOC qualifying bids, and can a student on an H-4 visa from an Arkansas public school earn them?",
+   "contact_checked": "2026-12-19",
+   "added": "2026-12-19",
+   "checked": "2026-12-19"
   },
   {
    "id": "ai-human-impact-2027",
@@ -2763,6 +2837,32 @@
    "contact_checked": "2026-12-17"
   },
   {
+   "id": "gmu-wyse",
+   "name": "Washington Youth Summit on the Environment (WYSE)",
+   "org": "George Mason University",
+   "fields": [
+    "policy",
+    "research"
+   ],
+   "kind": "summer program",
+   "deadline": "2027-01-25",
+   "dlabel": "Jan 25, 2027 (scholarship application; summit is Jun 27–Jul 2, 2027)",
+   "status": "ask",
+   "tier": "C",
+   "prestige": 3,
+   "diff": "medium",
+   "hours": "50",
+   "cost": "$3,100 tuition; partial ($1,100–$2,100) and full need-based scholarships",
+   "note": "A 6-day residential summit at George Mason for 10th and 11th graders interested in environmental science, conservation, policy, law or engineering. Students are nominated by an educator, or self-nominate for a few spaces. The site lists no citizenship rule.",
+   "act": "Ask a teacher to nominate you (or self-nominate) and submit the scholarship application by Jan 25, 2027. Call 703-993-5010 to ask about H-4 eligibility.",
+   "url": "https://wyse.gmu.edu/",
+   "added": "2026-12-19",
+   "checked": "2026-12-19",
+   "contact_url": "https://wyse.gmu.edu/faq/",
+   "question": "Is a high school junior on an H-4 dependent visa who attends a public school in Arkansas eligible to be nominated and to receive a WYSE scholarship?",
+   "contact_checked": "2026-12-19"
+  },
+  {
    "id": "wharton-hs-data-sci-2027",
    "name": "Wharton High School Data Science Competition 2027",
    "org": "Wharton Sports Analytics and Business Initiative (UPenn)",
@@ -3024,6 +3124,31 @@
    "contact": "abell@atu.edu",
    "question": "Is the 2027 application deadline January 29, 2027, and can a team from Bentonville High School that includes a student on an H-4 dependent visa take part?",
    "contact_checked": "2026-12-17"
+  },
+  {
+   "id": "gatech-hsmd-2027",
+   "name": "Georgia Tech High School Math Day 2027",
+   "org": "Georgia Institute of Technology School of Mathematics",
+   "fields": [
+    "math"
+   ],
+   "kind": "competition",
+   "deadline": "2027-01-29",
+   "dlabel": "Jan 29, 2027 (registration; event Mar 6, 2027)",
+   "status": "ask",
+   "tier": "C",
+   "prestige": 3,
+   "diff": "medium",
+   "hours": "1 day plus travel",
+   "cost": "$20 per student, plus travel to Atlanta",
+   "note": "An in-person math festival at Georgia Tech with a multiple-choice Competitive round; the top 20% advance to an Olympiad-style Proof round with prizes, plus a team round, a talk and a faculty panel. A school coach registers up to 20 students. The site does not say whether out-of-state schools may enter or mention any citizenship rule.",
+   "act": "Email the organizers to confirm that out-of-state schools are welcome. If so, have a teacher register by Jan 29, 2027.",
+   "url": "https://hsmd.math.gatech.edu/registration/",
+   "added": "2026-12-19",
+   "checked": "2026-12-19",
+   "contact": "hsmd@math.gatech.edu",
+   "question": "Can a public high school in Arkansas (or a single student with a teacher sponsor) register for HSMD 2027, and is there any citizenship requirement for a student on an H-4 visa?",
+   "contact_checked": "2026-12-19"
   },
   {
    "id": "digresp-27",
@@ -3411,6 +3536,32 @@
    "contact_checked": "2026-12-18"
   },
   {
+   "id": "penn-liberty-bell-2027",
+   "name": "University of Pennsylvania Liberty Bell Classic 2027",
+   "org": "University of Pennsylvania (Penn for Youth Debate)",
+   "fields": [
+    "policy",
+    "writing"
+   ],
+   "kind": "competition",
+   "deadline": "2027-01-31",
+   "dlabel": "Jan 31, 2027 (registration closes 8 PM EST; tournament Feb 5-7, 2027)",
+   "status": "ask",
+   "tier": "B",
+   "prestige": 6,
+   "diff": "high",
+   "hours": "25",
+   "cost": "$40 per speech entry plus travel",
+   "note": "A national-circuit tournament in Philadelphia that offers Varsity Public Forum (TOC Gold bid at quarterfinals, Silver at octofinals, per the bid tracker) and Original Oratory, along with other events. Eligibility rules are not stated on the page.",
+   "act": "Ask your coach about entering Varsity PF and OO before Jan 31, 2027, and plan travel to Philadelphia.",
+   "url": "https://www.tabroom.com/index/tourn/main.mhtml?tourn_id=40599",
+   "contact": "penn.tournament@gmail.com",
+   "question": "Is a high school student on an H-4 visa who attends a U.S. public school eligible to enter Varsity Public Forum and Original Oratory, and do you accept independent entries if the school is not attending?",
+   "contact_checked": "2026-12-19",
+   "added": "2026-12-19",
+   "checked": "2026-12-19"
+  },
+  {
    "id": "ags",
    "name": "Arkansas Governor's School",
    "org": "State of Arkansas · Arkansas Tech University",
@@ -3690,6 +3841,29 @@
    "url": "https://info.umkc.edu/stahr/scholars/high-school/",
    "added": "2026-12-17",
    "checked": "2026-12-17"
+  },
+  {
+   "id": "jhu-ei-2027",
+   "name": "Johns Hopkins Engineering Innovation Pre-College Programs (Summer 2027)",
+   "org": "Johns Hopkins University Whiting School of Engineering",
+   "fields": [
+    "eng",
+    "research"
+   ],
+   "kind": "summer program",
+   "deadline": "2027-02-01",
+   "dlabel": "Feb 1, 2027 (Early Action; final deadline May 26, 2027)",
+   "status": "ok",
+   "tier": "C",
+   "prestige": 3,
+   "diff": "medium",
+   "hours": "4-week summer program",
+   "cost": "$4,015 tuition; about $4,355 commuter to $10,585 residential; need-based scholarships; $70 fee (waiver by request)",
+   "note": "A paid four-week pre-college engineering program (commuter, residential, hybrid or online), including Explore EI, Energy EI and a Hopkins Engineering Research Experience. Applications are reviewed on a rolling basis, and Early Action decisions come out Feb 26, 2027. Non-citizens can apply: applicants who are not citizens or permanent residents give proof of English, and F-1 visa applicants have a separate deadline.",
+   "act": "Apply by Feb 1, 2027 for Early Action (essay, teacher recommendation, transcript) and request need-based scholarship money at the same time.",
+   "url": "https://ei.jhu.edu/admissions/application-dates-and-deadlines/",
+   "added": "2026-12-19",
+   "checked": "2026-12-19"
   },
   {
    "id": "cemc-fermat-2027",
@@ -5293,6 +5467,57 @@
    "contact_checked": "2026-12-18"
   },
   {
+   "id": "bentonville-wild-west-2027",
+   "name": "Bentonville Wild West Invitational 2027",
+   "org": "Bentonville West High School / ACTAA",
+   "fields": [
+    "policy",
+    "writing"
+   ],
+   "kind": "competition",
+   "deadline": "2027-02-26",
+   "dlabel": "Feb 26, 2027 (tournament Feb 26-27; registration closes earlier, confirm)",
+   "status": "ask",
+   "tier": "C",
+   "prestige": 3,
+   "diff": "medium",
+   "hours": "15",
+   "cost": "Not listed",
+   "note": "A local ACTAA invitational at Bentonville West High School, listed on the ACTAA calendar for Feb 26-27, 2027. The event page and Tabroom page could not be opened, so events and the registration deadline are unconfirmed.",
+   "act": "Ask your coach for the Wild West invitation and registration deadline.",
+   "url": "https://actaa.org/Tournament-Calendar?EventViewMode=1&EventListViewMode=1",
+   "contact_url": "https://actaa.org/Tournament-Calendar?EventViewMode=1&EventListViewMode=1",
+   "question": "Could you share the registration deadline and confirm that Public Forum and Original Oratory are offered at the 2027 Wild West, and that any student at an Arkansas public school (including one on an H-4 visa) may compete?",
+   "contact_checked": "2026-12-19",
+   "added": "2026-12-19",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "uta-calc-bowl-2027",
+   "name": "UTA Calculus Bowl 2027",
+   "org": "University of Texas at Arlington Department of Mathematics",
+   "fields": [
+    "math"
+   ],
+   "kind": "competition",
+   "deadline": "2027-02-26",
+   "dlabel": "Feb 26, 2027 event day; registration deadline not posted (confirm)",
+   "status": "ask",
+   "tier": "C",
+   "prestige": 2,
+   "diff": "medium",
+   "hours": "1 day plus travel",
+   "cost": "Free (travel to Arlington, TX)",
+   "note": "A free, team-based buzzer-style precalculus and calculus contest for teams of 3-5 high school calculus students, held in person at UT Arlington. Every past participating school has been in Texas, and the page says nothing on out-of-state teams or citizenship.",
+   "act": "Email the organizers to ask whether an Arkansas school team may enter; only pursue this if his school can field a calculus team and travel.",
+   "url": "https://www.uta.edu/academics/schools-colleges/science/departments/mathematics/events/calcbowl",
+   "added": "2026-12-19",
+   "checked": "2026-12-19",
+   "contact": "CalculusBowl@uta.edu",
+   "question": "Would a team of calculus students from a public high school in Bentonville, Arkansas be eligible for the Feb 26, 2027 Calculus Bowl, and is there a registration deadline or any citizenship requirement (one student holds an H-4 visa)?",
+   "contact_checked": "2026-12-19"
+  },
+  {
    "id": "usaebo-2027",
    "name": "USA Economics and Business Olympiad (USAEBO) 2027",
    "org": "USA Economics and Business Olympiad",
@@ -5801,6 +6026,55 @@
    "checked": "2026-12-15"
   },
   {
+   "id": "toc-dsds3-2027",
+   "name": "TOC Digital Speech & Debate Series Tournament #3 (online)",
+   "org": "University of Kentucky Tournament of Champions",
+   "fields": [
+    "policy",
+    "writing"
+   ],
+   "kind": "competition",
+   "deadline": "2027-03-01",
+   "dlabel": "Mar 1, 2027 (registration closes 11:59 PM; tournament Mar 5-7, 2027)",
+   "status": "ok",
+   "tier": "A",
+   "prestige": 7,
+   "diff": "high",
+   "hours": "25",
+   "cost": "$40 per speech entry; PF fee not listed",
+   "note": "A virtual national-circuit tournament run by the TOC. It gives Public Forum Gold bids to quarterfinals and Silver bids to octofinals, and offers Original Oratory as a TOC bid event. It is open to all students in grades 6-12 'across the country and world'.",
+   "act": "Ask your coach to register you in Varsity PF and OO TOC Bid events on Tabroom before Mar 1, 2027. Entries stay waitlisted until judge obligations are met.",
+   "url": "https://www.tabroom.com/index/tourn/main.mhtml?tourn_id=41846",
+   "added": "2026-12-19",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "isd-unc-aid-2027",
+   "name": "Institute for Speech and Debate (ISD) 2027 – Public Forum & Original Oratory, financial aid",
+   "org": "Institute for Speech and Debate (at UNC-Chapel Hill)",
+   "fields": [
+    "policy",
+    "writing"
+   ],
+   "kind": "summer program",
+   "deadline": "2027-03-01",
+   "dlabel": "Mar 1, 2027 (financial aid priority; aid awarded by Apr 15)",
+   "status": "ask",
+   "tier": "B",
+   "prestige": 5,
+   "diff": "medium",
+   "hours": "80",
+   "cost": "$2,999-$3,999 residential before aid ($300 off two-week tuition if enrolled by Dec 31, 2026)",
+   "note": "A residential summer institute at UNC-Chapel Hill with Public Forum and Original Oratory/Informative labs in both sessions (June 26-July 9 and July 11-24, 2027). Need-based aid requires letters from the student, a parent and the coach, and requests finished by Mar 1, 2027 get primary consideration. Eligibility and international rules are not stated.",
+   "act": "Email the three aid letters (student, parent with budget, coach) to ISD before Mar 1, 2027.",
+   "url": "https://ispeechanddebate.com/programs/",
+   "contact": "staff@ispeechanddebate.com",
+   "question": "Is a high school junior on an H-4 visa who attends a U.S. public school eligible to enroll and to receive need-based financial aid for ISD 2027?",
+   "contact_checked": "2026-12-19",
+   "added": "2026-12-19",
+   "checked": "2026-12-19"
+  },
+  {
    "id": "uw-madison-esp-2027",
    "name": "UW-Madison Engineering Summer Program (ESP)",
    "org": "University of Wisconsin-Madison College of Engineering",
@@ -5942,6 +6216,32 @@
    "contact_url": "https://www.arkbar.com/?pg=contact-us",
    "question": "I'm a junior at a Bentonville public high school on an H-4 dependent visa; is there any citizenship requirement to compete on a team in the Arkansas High School Mock Trial Competition?",
    "contact_checked": "2026-11-27"
+  },
+  {
+   "id": "nsda-ar-district-2027",
+   "name": "NSDA Arkansas District Tournament 2027 (Nationals qualifier)",
+   "org": "National Speech & Debate Association – Arkansas District",
+   "fields": [
+    "policy",
+    "writing"
+   ],
+   "kind": "competition",
+   "deadline": "2027-03-05",
+   "dlabel": "Mar 5, 2027 (registration closes 8:00 AM CST; tournament Mar 12-13, 2027)",
+   "status": "ask",
+   "tier": "A",
+   "prestige": 6,
+   "diff": "high",
+   "hours": "20",
+   "cost": "$0 entry fee",
+   "note": "This is the Arkansas NSDA district tournament, the path to the 2027 NSDA National Tournament (June 13-18, 2027, Phoenix). Events include Public Forum and speech events, with up to 4 entries per school and no entry fee. Eligibility is not stated beyond school entry and NSDA membership.",
+   "act": "Confirm with your coach that you're an NSDA member and that the school will enter you in PF and/or Original Oratory before registration closes Mar 5, 2027.",
+   "url": "https://www.tabroom.com/index/tourn/events.mhtml?event_id=405619&tourn_id=42371",
+   "contact": "mcampbell2@episcopalcollegiate.org",
+   "question": "Could you confirm that a student on an H-4 visa who attends an Arkansas public school and is an NSDA member is eligible to compete at the Arkansas District Tournament and qualify to NSDA Nationals?",
+   "contact_checked": "2026-12-19",
+   "added": "2026-12-19",
+   "checked": "2026-12-19"
   },
   {
    "id": "actm-ar-2027",
@@ -6384,6 +6684,31 @@
    "checked": "2026-12-17"
   },
   {
+   "id": "clemson-calc-challenge-2027",
+   "name": "Clemson Calculus Challenge 2027",
+   "org": "Clemson University School of Mathematical and Statistical Sciences",
+   "fields": [
+    "math"
+   ],
+   "kind": "competition",
+   "deadline": "2027-03-12",
+   "dlabel": "Mar 12, 2027, 11:59 pm (registration; contest Apr 16, 2027) (confirm)",
+   "status": "ask",
+   "tier": "C",
+   "prestige": 3,
+   "diff": "medium",
+   "hours": "Half day plus prep",
+   "cost": "$15 per student + $15 per school",
+   "note": "A one-day calculus contest for high school students: a 90-minute individual multiple-choice exam plus a team free-response round. Remote schools can enter any number of students for the individual exam only, so he could take part from Bentonville. No citizenship rule is stated, and he would need to be taking calculus.",
+   "act": "Ask a math teacher to register Bentonville High as a remote school when 2027 registration opens in January, before Mar 12, 2027.",
+   "url": "https://mthsc.clemson.edu/ccc/challenge.php",
+   "added": "2026-12-19",
+   "checked": "2026-12-19",
+   "contact": "clemson-calculus-challenge@lists.clemson.edu",
+   "question": "Could a public high school in Arkansas register one or two students as a remote school for the 2027 individual exam, and is there any citizenship or residency requirement (the student holds an H-4 visa)?",
+   "contact_checked": "2026-12-19"
+  },
+  {
    "id": "fleischer",
    "name": "Walton College Fleischer Scholars Program",
    "org": "University of Arkansas · Walton College of Business",
@@ -6651,6 +6976,28 @@
    "contact_checked": "2026-12-17"
   },
   {
+   "id": "mathcon-2027",
+   "name": "MathCON 2027 (Online Test and National Finals)",
+   "org": "MathCON",
+   "fields": [
+    "math"
+   ],
+   "kind": "competition",
+   "deadline": "2027-03-17",
+   "dlabel": "Mar 17, 2027 (online test window Jan 13 to Mar 17; Finals May 29, 2027 in Chicago)",
+   "status": "ok",
+   "tier": "C",
+   "prestige": 2,
+   "diff": "medium",
+   "hours": "2-3 for the test",
+   "cost": "$75 individual registration; $115 Final Test if he qualifies, plus travel",
+   "note": "A fee-based national online math test for grades 4-12; the top 628 scorers across grades qualify for an in-person final in Chicago. It is open to public, private, charter and home-school students and unaffiliated individuals in the United States and Canada, with no citizenship rule. Prestige is low because it is paid and open-enrollment.",
+   "act": "Only if he wants extra practice: register as an individual at mathcon.org and take the online test before Mar 17, 2027.",
+   "url": "https://www.mathcon.org/apps/pages/registration",
+   "added": "2026-12-19",
+   "checked": "2026-12-19"
+  },
+  {
    "id": "mit-llrise-27",
    "name": "MIT Lincoln Laboratory LLRISE 2027",
    "org": "MIT Lincoln Laboratory",
@@ -6839,6 +7186,31 @@
    "url": "https://www.fire.org/free-speech-forum",
    "added": "2026-11-28",
    "checked": "2026-11-28"
+  },
+  {
+   "id": "asbe-hs-design-2027",
+   "name": "ASBE Foundation High School Design Challenge 2027",
+   "org": "ASBE Foundation",
+   "fields": [
+    "eng"
+   ],
+   "kind": "competition",
+   "deadline": "2027-03-25",
+   "dlabel": "Mar 25, 2027 (entries mailed; confirm)",
+   "status": "ask",
+   "tier": "C",
+   "prestige": 2,
+   "diff": "medium",
+   "hours": "15-30",
+   "cost": "Free to enter (mailing cost)",
+   "note": "A high school automotive design problem with Design Concept (sketches, renderings, models) and Engineering Design (CAD orthographic drawing) categories. Paper entries must arrive by mail at the Macomb ISD, Michigan address by Mar 25, 2027. The page does not state grade, geographic or citizenship rules or prize amounts.",
+   "act": "Use the contact page to confirm that out-of-state, non-citizen students can enter, then register through the form on the challenge page.",
+   "url": "https://www.asbefoundation.org/design-challenge",
+   "added": "2026-12-19",
+   "checked": "2026-12-19",
+   "contact_url": "https://www.asbefoundation.org/contact",
+   "question": "Is the 2027 High School Design Challenge open to a high school junior in Arkansas who is on an H-4 visa (not a U.S. citizen or permanent resident)?",
+   "contact_checked": "2026-12-19"
   },
   {
    "id": "ncl-spring-2027",
@@ -7326,6 +7698,28 @@
    "url": "https://www.socialstudies.org/membership/awards/1787-prize",
    "added": "2026-12-16",
    "checked": "2026-12-16"
+  },
+  {
+   "id": "apaics-yla",
+   "name": "APAICS Youth Leadership Academy (with Close Up Foundation)",
+   "org": "Asian Pacific American Institute for Congressional Studies",
+   "fields": [
+    "policy"
+   ],
+   "kind": "summer program",
+   "deadline": "2027-03-31",
+   "dlabel": "~Mar 31, 2027 (confirm; the 2026 extended deadline was Mar 31, 2026)",
+   "status": "ok",
+   "tier": "B",
+   "prestige": 4,
+   "diff": "medium",
+   "hours": "45",
+   "cost": "$1,717 in 2026, plus travel to D.C.; need-based scholarships",
+   "note": "A week-long civic leadership program in Washington, D.C., focused on government and policy issues affecting AA and NH/PI communities, including a mock Congress. Students must be enrolled at a U.S. high school for the program year. The only exclusion listed is international students on F-1 or J-1 visas, so an H-4 student at a U.S. school appears eligible.",
+   "act": "Watch apaics.org for the 2027 application (it usually opens in winter). Apply in Section 4 for a need-based scholarship, and email programs@apaics.org to confirm the 2027 dates.",
+   "url": "https://www.apaics.org/youth-leadership-academy",
+   "added": "2026-12-19",
+   "checked": "2026-12-19"
   },
   {
    "id": "state",
@@ -8185,6 +8579,51 @@
    "contact_checked": "2026-12-16"
   },
   {
+   "id": "aoh-irish-history-essay-2027",
+   "name": "AOH Irish History Essay Contest 2027",
+   "org": "Ancient Order of Hibernians in America",
+   "fields": [
+    "writing",
+    "policy"
+   ],
+   "kind": "essay contest",
+   "deadline": "2027-04-15",
+   "dlabel": "Apr 15, 2027",
+   "status": "ok",
+   "tier": "B",
+   "prestige": 4,
+   "diff": "medium",
+   "hours": "20",
+   "cost": "Free",
+   "note": "National history essay contest for grades 11–12 only; the 2027 topic is \"The 'Fighting Irish' Abroad: The Irish Soldier in Exile\" (1,000–1,200 words, MLA, bibliography), with $3,000 for 1st place (McCormack Prize) and $1,500 for 2nd. It is open to all juniors and seniors in any U.S. public, private, parochial or home school \"without regard to race, religion, sex or national origin\" and has no citizenship rule.",
+   "act": "Pick an angle (e.g., the Wild Geese or the Irish in Latin American independence armies), draft 1,000–1,200 words with primary sources, and email the Word file plus the signed official entry form to dmtaylorjr@gmail.com by Apr 15, 2027 (11:59 pm ET).",
+   "url": "https://aoh.com/2026/12/02/2027-history-essay-contest/",
+   "added": "2026-12-19",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "mst-explosives-2027",
+   "name": "Missouri S&T Explosives Camp 2027",
+   "org": "Missouri University of Science and Technology",
+   "fields": [
+    "eng"
+   ],
+   "kind": "summer camp",
+   "deadline": "2027-04-15",
+   "dlabel": "Apr 15, 2027",
+   "status": "no",
+   "tier": "X",
+   "prestige": 3,
+   "diff": "medium",
+   "hours": "6-day residential camp",
+   "cost": "$1,500 after acceptance; $50 fee",
+   "note": "A selective 15-student camp for ages 16-18 (June 6-11, 2027) that requires an essay, a resume and a recommendation. Applicants must be U.S. citizens or permanent residents.",
+   "act": "Not eligible while on an H-4 visa; recheck once he has a green card.",
+   "url": "https://summer.mst.edu/browse/explosivescamp/",
+   "added": "2026-12-19",
+   "checked": "2026-12-19"
+  },
+  {
    "id": "nsda-lcq-2027",
    "name": "NSDA Last-Chance Qualifier (online)",
    "org": "National Speech & Debate Association",
@@ -8715,6 +9154,31 @@
    "contact_checked": "2026-12-17"
   },
   {
+   "id": "fiids-hs-intern",
+   "name": "FIIDS High School Internship (Certificate Program in Civic Engagement and Leadership)",
+   "org": "Foundation for India and Indian Diaspora Studies (FIIDS)",
+   "fields": [
+    "policy"
+   ],
+   "kind": "online program",
+   "deadline": "2027-04-30",
+   "dlabel": "~Apr 30, 2027 (confirm; the 2026 deadline was Apr 30, 2026)",
+   "status": "ask",
+   "tier": "C",
+   "prestige": 2,
+   "diff": "low",
+   "hours": "50",
+   "cost": "Not stated",
+   "note": "An 8-week online cohort (Saturdays, 1.5 hours each, about 50 hours in all) on civic engagement, public policy analysis and the U.S. lawmaking process, for 10th–12th graders. Top-performing students in 11th grade and above are invited to a Capitol Hill advocacy day. The page gives no citizenship rule; FIIDS's separate college internship requires citizenship or permanent residency.",
+   "act": "Email FIIDS to ask about the 2027 dates, cost and visa eligibility, then apply through the Zoho form on the page once the 2027 cycle opens.",
+   "url": "https://fiids-usa.org/high-school-internship/",
+   "added": "2026-12-19",
+   "checked": "2026-12-19",
+   "contact": "info@fiids-usa.org",
+   "question": "Is a high school junior on an H-4 dependent visa (not a citizen or green card holder) eligible for the 2027 High School Internship and the Capitol Hill advocacy day, and is there a fee?",
+   "contact_checked": "2026-12-19"
+  },
+  {
    "id": "carleton-clae",
    "name": "Carleton Liberal Arts Experience (CLAE)",
    "org": "Carleton College",
@@ -8929,6 +9393,32 @@
    "url": "https://uaustin.org/uatx-summer-fellowship/",
    "added": "2026-12-17",
    "checked": "2026-12-17"
+  },
+  {
+   "id": "nsps-trigstar-2027",
+   "name": "NSPS Trig-Star High School Trigonometry Contest 2027",
+   "org": "National Society of Professional Surveyors (NSPS)",
+   "fields": [
+    "math",
+    "eng"
+   ],
+   "kind": "competition",
+   "deadline": "2027-05-01",
+   "dlabel": "May 1, 2027 (confirm; state winners due to NSPS, local school contest earlier)",
+   "status": "ask",
+   "tier": "C",
+   "prestige": 3,
+   "diff": "medium",
+   "hours": "2-5",
+   "cost": "Free",
+   "note": "A free 60-minute applied trigonometry and surveying test given at a high school by a local surveyor sponsor; winners go on to state and national rounds, with national prizes of $4,000, $2,000 and $1,000. The guide does not state citizenship rules or whether Arkansas has a state coordinator.",
+   "act": "Ask NSPS or the coordinator directory whether an Arkansas sponsor can host the test at his school.",
+   "url": "https://trig-star.com/contest/",
+   "added": "2026-12-19",
+   "checked": "2026-12-19",
+   "contact_url": "https://trig-star.com/contest/",
+   "question": "Is there an Arkansas Trig-Star coordinator who could host the 2027 test at a Bentonville public high school, and can a student on an H-4 visa compete for the state and national awards?",
+   "contact_checked": "2026-12-19"
   },
   {
    "id": "mssc-video27",
@@ -9194,6 +9684,29 @@
    "checked": "2026-11-30"
   },
   {
+   "id": "makeable-2027",
+   "name": "Make:able 3D Printing Challenge 2027 (ages 14-18 category)",
+   "org": "PrintLab & Autodesk",
+   "fields": [
+    "eng",
+    "med"
+   ],
+   "kind": "competition",
+   "deadline": "2027-05-15",
+   "dlabel": "May 15, 2027",
+   "status": "ok",
+   "tier": "B",
+   "prestige": 3,
+   "diff": "medium",
+   "hours": "20-40",
+   "cost": "Free",
+   "note": "A free global challenge to design and 3D-print a product that makes daily life easier for someone with a disability or an older person, using Tinkercad or Fusion, and share the design process in a short video. It has an age 14-18 category, individuals or teams of up to 5 can enter, and there are no country or citizenship limits.",
+   "act": "Register free at makeablechallenge.com, find a real user to design for, and submit the design and video before May 15, 2027.",
+   "url": "https://www.makeablechallenge.com/",
+   "added": "2026-12-19",
+   "checked": "2026-12-19"
+  },
+  {
    "id": "usc-cpf-hs-internship-2027",
    "name": "USC Dornsife Center for the Political Future High School Summer Internship 2027",
    "org": "USC Dornsife Center for the Political Future (Jesse M. Unruh Institute of Politics)",
@@ -9268,6 +9781,32 @@
    "contact": "youthengagement@nlc.org",
    "question": "Is a high school student on an H-4 dependent visa who serves on the Bentonville, Arkansas Mayor's Youth Council eligible for appointment to the NLC Youth Advisory Council?",
    "contact_checked": "2026-11-30"
+  },
+  {
+   "id": "npr-student-podcast-2027",
+   "name": "NPR Student Podcast Challenge 2027",
+   "org": "NPR",
+   "fields": [
+    "writing",
+    "policy"
+   ],
+   "kind": "audio journalism contest",
+   "deadline": "2027-05-30",
+   "dlabel": "May 30, 2027",
+   "status": "ask",
+   "tier": "B",
+   "prestige": 5,
+   "diff": "medium",
+   "hours": "25",
+   "cost": "Free",
+   "note": "NPR's national audio storytelling and journalism contest (9th year) for grades 4–12, with a separate grand prize for grades 9–12. Submissions open Jan 4, 2027 and close May 30, 2027, and winners are announced in September. NPR's announcement gives no citizenship or residency rule, and the official rules page could not be opened.",
+   "act": "Email NPR to confirm eligibility, then plan a short reported podcast (e.g., a local policy issue in NWA) and submit through NPR's form between Jan 4 and May 30, 2027.",
+   "url": "https://www.npr.org/2026/11/16/nx-s1-6028826/student-podcast-challenge-2027-information-deadline",
+   "added": "2026-12-19",
+   "checked": "2026-12-19",
+   "contact": "studentpodcastchallenge@npr.org",
+   "question": "Is a high school junior attending a public school in Arkansas on an H-4 dependent visa (not a U.S. citizen or permanent resident) eligible to enter the 2027 Student Podcast Challenge, and does an entry need to be submitted by a teacher?",
+   "contact_checked": "2026-12-19"
   },
   {
    "id": "we-the-future",
@@ -9594,6 +10133,32 @@
    "checked": "2026-11-27"
   },
   {
+   "id": "utnif-speech-2027",
+   "name": "UTNIF 2027 Speech Events (Original Oratory major)",
+   "org": "University of Texas National Institute in Forensics",
+   "fields": [
+    "writing",
+    "policy"
+   ],
+   "kind": "summer program",
+   "deadline": "2027-06-16",
+   "dlabel": "Jun 16, 2027 (registration closes; tuition due May 26, 2027; first come, first served)",
+   "status": "ask",
+   "tier": "C",
+   "prestige": 5,
+   "diff": "medium",
+   "hours": "90",
+   "cost": "$2,800-$3,100 (no financial aid listed)",
+   "note": "A two-week residential speech institute at UT Austin (June 27-July 10, 2027) where Original Oratory can be the major event. It is open to students entering grades 8-12, and students need a UT EID. No scholarships are listed, and the page does not say whether visa holders can enroll. Public Forum is not offered.",
+   "act": "Only if cost is workable: register early through Ideal Logic with a $250 deposit, then ask about discounts.",
+   "url": "https://commstudies.utexas.edu/forensics/utnif/camps/ie/utnif-camps-individual-events",
+   "contact": "ryan.tinlin@utexas.edu",
+   "question": "Can a high school student on an H-4 visa get the UT EID needed to enroll in UTNIF 2027 Speech Events, and is any need-based aid available?",
+   "contact_checked": "2026-12-19",
+   "added": "2026-12-19",
+   "checked": "2026-12-19"
+  },
+  {
    "id": "usa-debate-team",
    "name": "USA Debate National Team (World Schools) tryouts",
    "org": "National Speech & Debate Association",
@@ -9668,6 +10233,32 @@
    "checked": "2026-11-25"
   },
   {
+   "id": "ilstu-summer-speech-2027",
+   "name": "Illinois State Summer Speech and Debate Institute 2027 (Johnson Tuition Assistance)",
+   "org": "Illinois State University Forensics Union",
+   "fields": [
+    "writing",
+    "policy"
+   ],
+   "kind": "summer program",
+   "deadline": "2027-06-30",
+   "dlabel": "Jun 30, 2027 (aid materials; application and deposit due Jul 2, 2027)",
+   "status": "ask",
+   "tier": "C",
+   "prestige": 4,
+   "diff": "low",
+   "hours": "60",
+   "cost": "$995 residential / $450 commuter before aid",
+   "note": "An 8-day camp (July 17-24, 2027) with Public Address labs including Original Oratory, plus debate, interp and limited prep. Johnson Speech and Debate Tuition Assistance covers tuition and needs a 1-2 page essay and a coach or counselor letter. Eligibility rules are not stated.",
+   "act": "Apply, ticking the tuition-assistance option, and send the essay and coach letter before Jun 30, 2027.",
+   "url": "https://about.illinoisstate.edu/forensics/welcome-2/forensics-team/speech/summer-speech-institute/",
+   "contact": "forensics@ilstu.edu",
+   "question": "Is an out-of-state high school student on an H-4 visa eligible for the Summer Speech Institute and for Johnson Tuition Assistance?",
+   "contact_checked": "2026-12-19",
+   "added": "2026-12-19",
+   "checked": "2026-12-19"
+  },
+  {
    "id": "columbia-political-review-hs",
    "name": "Columbia Political Review High School Essay Contest",
    "org": "Columbia Political Review (Columbia University)",
@@ -9688,7 +10279,7 @@
    "act": "Check the contest page in spring 2027 for the new prompt and confirm the deadline.",
    "url": "http://www.cpreview.org/essay-contest",
    "added": "2026-11-28",
-   "checked": "2026-11-28"
+   "checked": "2026-12-19"
   },
   {
    "id": "public-forum-summer-essay-2027",
@@ -9712,6 +10303,31 @@
    "url": "https://readpublicforum.com/contest",
    "added": "2026-12-16",
    "checked": "2026-12-16"
+  },
+  {
+   "id": "mst-recf-vex-schol",
+   "name": "Missouri S&T RECF Mobile Robotics Scholarship (at VEX Worlds)",
+   "org": "Missouri University of Science and Technology via REC Foundation",
+   "fields": [
+    "eng"
+   ],
+   "kind": "scholarship",
+   "deadline": "2027-07-31",
+   "dlabel": "Jul 31, 2027 (confirm; apply in person at the S&T booth at VEX Worlds)",
+   "status": "ask",
+   "tier": "C",
+   "prestige": 2,
+   "diff": "medium",
+   "hours": "1",
+   "cost": "Free",
+   "note": "A $1,500 scholarship for high school juniors and seniors who compete at the VEX World Championship and are interested in attending Missouri S&T; you apply in person at the Missouri S&T booth in College Row at Worlds. The page lists no citizenship rule, and it only matters if his team qualifies for Worlds.",
+   "act": "If his VEX team qualifies for Worlds, visit the Missouri S&T booth in College Row to apply; before then, ask whether non-citizens are eligible.",
+   "url": "https://recf.org/scholarship/missouri-university-of-science-technology/",
+   "added": "2026-12-19",
+   "checked": "2026-12-19",
+   "contact_url": "https://futurestudents.mst.edu",
+   "question": "Is a high school junior on an H-4 visa (not a U.S. citizen or permanent resident) eligible for the Missouri S&T RECF mobile robotics scholarship awarded at the VEX World Championship?",
+   "contact_checked": "2026-12-19"
   },
   {
    "id": "imho-usmho-2027",
@@ -12151,17 +12767,93 @@
    "url": "https://help.raise.me/hc/en-us/articles/115001992267-Is-Raise-Me-only-for-US-students",
    "added": "2026-12-18",
    "checked": "2026-12-18"
+  },
+  {
+   "id": "mst-adv-robotics-2027",
+   "name": "Missouri S&T Advanced Robotics Camp 2027",
+   "org": "Missouri University of Science and Technology (Kummer Center for STEM Education)",
+   "fields": [
+    "eng"
+   ],
+   "kind": "summer camp",
+   "deadline": null,
+   "dlabel": "Rolling (first-come; camp Jul 11-15, 2027)",
+   "status": "ask",
+   "tier": "C",
+   "prestige": 2,
+   "diff": "low",
+   "hours": "5-day residential camp",
+   "cost": "$750 (meals, housing, materials); $50 non-refundable fee",
+   "note": "A 5-day residential camp in Rolla, MO for ages 15-18, with 30 spots: teams design, 3D-print, build and program (in Java) a robot with an engineering notebook, ending in a demo-day competition. Registration is open-enrollment and the page does not mention citizenship.",
+   "act": "Email the camp to confirm eligibility, then register early since spots are first-come.",
+   "url": "https://summer.mst.edu/browse/advancedrobotics/",
+   "added": "2026-12-19",
+   "checked": "2026-12-19",
+   "contact": "stemcenter@mst.edu",
+   "question": "Is a high school student on an H-4 visa (not a U.S. citizen or permanent resident) eligible to register for the 2027 Advanced Robotics Camp?",
+   "contact_checked": "2026-12-19"
+  },
+  {
+   "id": "mst-drones-2027",
+   "name": "Missouri S&T Drones: Design, Print, Take Flight Camp 2027",
+   "org": "Missouri University of Science and Technology (Kummer Center for STEM Education)",
+   "fields": [
+    "eng"
+   ],
+   "kind": "summer camp",
+   "deadline": null,
+   "dlabel": "Rolling (first-come; camp Jun 20-24, 2027)",
+   "status": "ask",
+   "tier": "C",
+   "prestige": 2,
+   "diff": "low",
+   "hours": "5-day camp",
+   "cost": "$925 (meals, housing, materials); $50 non-refundable fee",
+   "note": "A 5-day drone design and 3D-printing camp in Rolla, MO for ages 15-18, with 30 spots. Registration is first-come, and the page does not mention citizenship.",
+   "act": "Email to confirm eligibility, then register early.",
+   "url": "https://summer.mst.edu/browse/dronesdesignprinttakeflight/",
+   "added": "2026-12-19",
+   "checked": "2026-12-19",
+   "contact": "stemcenter@mst.edu",
+   "question": "Is a high school student on an H-4 visa (not a U.S. citizen or permanent resident) eligible to register for the 2027 Drones: Design, Print, Take Flight camp?",
+   "contact_checked": "2026-12-19"
+  },
+  {
+   "id": "ans-accelerators",
+   "name": "ANS Accelerators High School Student Program",
+   "org": "American Nuclear Society",
+   "fields": [
+    "eng",
+    "research"
+   ],
+   "kind": "club/program",
+   "deadline": null,
+   "dlabel": "Rolling",
+   "status": "ask",
+   "tier": "C",
+   "prestige": 2,
+   "diff": "low",
+   "hours": "1-2/month",
+   "cost": "Free (not stated)",
+   "note": "High school students interested in nuclear science and engineering sign up individually for monthly virtual meetings with peers and industry professionals, and schools can start local chapters. The page does not state grade, citizenship or cost rules.",
+   "act": "Use the contact link on the program page to sign up and confirm eligibility.",
+   "url": "https://www.ans.org/nuclear/k12programs/accelerators/",
+   "added": "2026-12-19",
+   "checked": "2026-12-19",
+   "contact_url": "https://www.ans.org/nuclear/k12programs/accelerators/",
+   "question": "Can a high school junior on an H-4 visa who attends a U.S. public school join the ANS Accelerators program, and is there any cost?",
+   "contact_checked": "2026-12-19"
   }
  ],
  "coverage": {
   "National merit and leadership scholarships": "2026-12-18",
   "Scholarships open to juniors (essay, speech, video, art)": "2026-12-18",
   "Arkansas and Northwest Arkansas": "2026-12-18",
-  "Public policy, government, law and civics programs and competitions": "2026-12-16",
-  "Speech, debate and oratory contests and scholarships": "2026-12-16",
-  "Essay and writing contests (policy, history, philosophy, economics, journalism)": "2026-12-16",
-  "Engineering, robotics and technology competitions and programs": "2026-12-16",
-  "Math olympiads and competitions": "2026-12-16",
+  "Public policy, government, law and civics programs and competitions": "2026-12-19",
+  "Speech, debate and oratory contests and scholarships": "2026-12-19",
+  "Essay and writing contests (policy, history, philosophy, economics, journalism)": "2026-12-19",
+  "Engineering, robotics and technology competitions and programs": "2026-12-19",
+  "Math olympiads and competitions": "2026-12-19",
   "Computer science, AI, cybersecurity and app competitions": "2026-12-17",
   "Science research competitions and summer research programs": "2026-12-17",
   "Medicine, health and biology programs and competitions": "2026-12-17",
